@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1796573698340,
+  "updatedAt": 1796576026203,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -3055,8 +3055,8 @@
             "id": "120",
             "name": "Filmes | Classicos",
             "originalName": "Filmes | Classicos",
-            "alias": "Classicos",
-            "displayName": "Classicos",
+            "alias": "Clássicos",
+            "displayName": "Clássicos",
             "hidden": false
           },
           {
@@ -3065,8 +3065,8 @@
             "id": "125",
             "name": "Filmes | Comedia",
             "originalName": "Filmes | Comedia",
-            "alias": "Comedia",
-            "displayName": "Comedia",
+            "alias": "Comédia",
+            "displayName": "Comédia",
             "hidden": false
           },
           {
@@ -3179,8 +3179,8 @@
             "id": "134",
             "name": "Filmes | Historia",
             "originalName": "Filmes | Historia",
-            "alias": "Historia",
-            "displayName": "Historia",
+            "alias": "História",
+            "displayName": "História",
             "hidden": false
           },
           {
@@ -3189,8 +3189,8 @@
             "id": "132",
             "name": "Filmes | Misterio",
             "originalName": "Filmes | Misterio",
-            "alias": "Misterio",
-            "displayName": "Misterio",
+            "alias": "Mistério",
+            "displayName": "Mistério",
             "hidden": false
           },
           {
@@ -3296,25 +3296,25 @@
         "series": [
           {
             "order": 0,
-            "key": "f_xfg49s14l6",
-            "id": "173",
-            "name": "Series | Acao",
-            "originalName": "Series | Acao",
-            "alias": "Ação",
-            "displayName": "Ação",
+            "key": "f_ty4qa914l6",
+            "id": "168",
+            "name": "Series | Lancamentos",
+            "originalName": "Series | Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
             "hidden": false,
-            "mergedGroupId": "grp_822jhb4ln6"
+            "mergedGroupId": "grp_k5s8ifxsop"
           },
           {
             "order": 1,
-            "key": "f_mrmhwn14l6",
-            "id": "164",
-            "name": "Series | Action & Adventure",
-            "originalName": "Series | Action & Adventure",
-            "alias": "Ação",
-            "displayName": "Ação",
+            "key": "f_539zxj14l6",
+            "id": "190",
+            "name": "Series | Lancamentos 2025",
+            "originalName": "Series | Lancamentos 2025",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
             "hidden": false,
-            "mergedGroupId": "grp_822jhb4ln6"
+            "mergedGroupId": "grp_k5s8ifxsop"
           },
           {
             "order": 2,
@@ -3328,26 +3328,6 @@
           },
           {
             "order": 3,
-            "key": "f_ph85er14l6",
-            "id": "181",
-            "name": "Series | Animacao",
-            "originalName": "Series | Animacao",
-            "alias": "Animacao",
-            "displayName": "Animacao",
-            "hidden": false
-          },
-          {
-            "order": 4,
-            "key": "f_o79vkd14l6",
-            "id": "184",
-            "name": "Series | Animes",
-            "originalName": "Series | Animes",
-            "alias": "Animes",
-            "displayName": "Animes",
-            "hidden": false
-          },
-          {
-            "order": 5,
             "key": "f_cm492614l6",
             "id": "163",
             "name": "Series | Apple Tv+",
@@ -3357,37 +3337,7 @@
             "hidden": false
           },
           {
-            "order": 6,
-            "key": "f_wxnavz14l6",
-            "id": "172",
-            "name": "Series | Aventura",
-            "originalName": "Series | Aventura",
-            "alias": "Aventura",
-            "displayName": "Aventura",
-            "hidden": false
-          },
-          {
-            "order": 7,
-            "key": "f_9509v314l6",
-            "id": "180",
-            "name": "Series | Comedia",
-            "originalName": "Series | Comedia",
-            "alias": "Comedia",
-            "displayName": "Comedia",
-            "hidden": false
-          },
-          {
-            "order": 8,
-            "key": "f_wcfbk614l6",
-            "id": "176",
-            "name": "Series | Crime",
-            "originalName": "Series | Crime",
-            "alias": "Crime",
-            "displayName": "Crime",
-            "hidden": false
-          },
-          {
-            "order": 9,
+            "order": 4,
             "key": "f_2po0th14l6",
             "id": "166",
             "name": "Series | Crunchyroll",
@@ -3397,7 +3347,7 @@
             "hidden": false
           },
           {
-            "order": 10,
+            "order": 5,
             "key": "f_s1ikct14l6",
             "id": "165",
             "name": "Series | Disney",
@@ -3407,87 +3357,7 @@
             "hidden": false
           },
           {
-            "order": 11,
-            "key": "f_7ygh3m14l6",
-            "id": "175",
-            "name": "Series | Documentario",
-            "originalName": "Series | Documentario",
-            "alias": "Documentario",
-            "displayName": "Documentario",
-            "hidden": false
-          },
-          {
-            "order": 12,
-            "key": "f_xl25h914l6",
-            "id": "160",
-            "name": "Series | Doramas",
-            "originalName": "Series | Doramas",
-            "alias": "Doramas",
-            "displayName": "Doramas",
-            "hidden": false
-          },
-          {
-            "order": 13,
-            "key": "f_2id5mv14l6",
-            "id": "171",
-            "name": "Series | Drama",
-            "originalName": "Series | Drama",
-            "alias": "Drama",
-            "displayName": "Drama",
-            "hidden": false
-          },
-          {
-            "order": 14,
-            "key": "f_dqv4ib14l6",
-            "id": "191",
-            "name": "Series | Dramas Shorts",
-            "originalName": "Series | Dramas Shorts",
-            "alias": "Dramas Shorts",
-            "displayName": "Dramas Shorts",
-            "hidden": false
-          },
-          {
-            "order": 15,
-            "key": "f_mknokv14l6",
-            "id": "155",
-            "name": "Series | Familia",
-            "originalName": "Series | Familia",
-            "alias": "Familia",
-            "displayName": "Familia",
-            "hidden": false
-          },
-          {
-            "order": 16,
-            "key": "f_tx2q1s14l6",
-            "id": "178",
-            "name": "Series | Fantasia",
-            "originalName": "Series | Fantasia",
-            "alias": "Fantasia",
-            "displayName": "Fantasia",
-            "hidden": false
-          },
-          {
-            "order": 17,
-            "key": "f_cwh0fi14l6",
-            "id": "158",
-            "name": "Series | Faroeste",
-            "originalName": "Series | Faroeste",
-            "alias": "Faroeste",
-            "displayName": "Faroeste",
-            "hidden": false
-          },
-          {
-            "order": 18,
-            "key": "f_mh38gc14l6",
-            "id": "179",
-            "name": "Series | Ficcao",
-            "originalName": "Series | Ficcao",
-            "alias": "Ficcao",
-            "displayName": "Ficcao",
-            "hidden": false
-          },
-          {
-            "order": 19,
+            "order": 6,
             "key": "f_qoqjun14l6",
             "id": "187",
             "name": "Series | Globoplay",
@@ -3497,57 +3367,17 @@
             "hidden": false
           },
           {
-            "order": 20,
-            "key": "f_67871214l6",
-            "id": "199",
-            "name": "Séries | Golive Teste",
-            "originalName": "Séries | Golive Teste",
-            "alias": "Golive Teste",
-            "displayName": "Golive Teste",
-            "hidden": false
-          },
-          {
-            "order": 21,
+            "order": 7,
             "key": "f_gdbm1c14l6",
             "id": "154",
             "name": "Series | Hbomax",
             "originalName": "Series | Hbo Max",
-            "alias": "Hbomax",
-            "displayName": "Hbomax",
+            "alias": "HBO",
+            "displayName": "HBO",
             "hidden": false
           },
           {
-            "order": 22,
-            "key": "f_09h65h14l6",
-            "id": "159",
-            "name": "Series | Kids",
-            "originalName": "Series | Kids",
-            "alias": "Kids",
-            "displayName": "Kids",
-            "hidden": false
-          },
-          {
-            "order": 23,
-            "key": "f_ty4qa914l6",
-            "id": "168",
-            "name": "Series | Lancamentos",
-            "originalName": "Series | Lancamentos",
-            "alias": "Lancamentos",
-            "displayName": "Lancamentos",
-            "hidden": false
-          },
-          {
-            "order": 24,
-            "key": "f_539zxj14l6",
-            "id": "190",
-            "name": "Series | Lancamentos 2025",
-            "originalName": "Series | Lancamentos 2025",
-            "alias": "Lancamentos 2025",
-            "displayName": "Lancamentos 2025",
-            "hidden": false
-          },
-          {
-            "order": 25,
+            "order": 8,
             "key": "f_0e4led14l6",
             "id": "162",
             "name": "Series | Looke",
@@ -3557,17 +3387,7 @@
             "hidden": false
           },
           {
-            "order": 26,
-            "key": "f_1z7fwj14l6",
-            "id": "177",
-            "name": "Series | Misterio",
-            "originalName": "Series | Misterio",
-            "alias": "Misterio",
-            "displayName": "Misterio",
-            "hidden": false
-          },
-          {
-            "order": 27,
+            "order": 9,
             "key": "f_3cj9hz14l6",
             "id": "186",
             "name": "Series | Netflix",
@@ -3577,27 +3397,7 @@
             "hidden": false
           },
           {
-            "order": 28,
-            "key": "f_q6kj1l14l6",
-            "id": "182",
-            "name": "Series | Novelas Brasileiras",
-            "originalName": "Series | Novelas Brasileiras",
-            "alias": "Novelas Brasileiras",
-            "displayName": "Novelas Brasileiras",
-            "hidden": false
-          },
-          {
-            "order": 29,
-            "key": "f_uji12o14l6",
-            "id": "157",
-            "name": "Series | Novelas Turcas",
-            "originalName": "Series | Novelas Turcas",
-            "alias": "Novelas Turcas",
-            "displayName": "Novelas Turcas",
-            "hidden": false
-          },
-          {
-            "order": 30,
+            "order": 10,
             "key": "f_5uf5py14l6",
             "id": "183",
             "name": "Series | Paramount",
@@ -3607,17 +3407,7 @@
             "hidden": false
           },
           {
-            "order": 31,
-            "key": "f_kd2ha314l6",
-            "id": "193",
-            "name": "Séries | Pedidos",
-            "originalName": "Séries | Pedidos",
-            "alias": "Pedidos",
-            "displayName": "Pedidos",
-            "hidden": true
-          },
-          {
-            "order": 32,
+            "order": 11,
             "key": "f_cj14o714l6",
             "id": "156",
             "name": "Series | Prime Video",
@@ -3627,7 +3417,241 @@
             "hidden": false
           },
           {
+            "order": 12,
+            "key": "f_xfg49s14l6",
+            "id": "173",
+            "name": "Series | Acao",
+            "originalName": "Series | Acao",
+            "alias": "Ação",
+            "displayName": "Ação",
+            "hidden": false,
+            "mergedGroupId": "grp_822jhb4ln6"
+          },
+          {
+            "order": 13,
+            "key": "f_mrmhwn14l6",
+            "id": "164",
+            "name": "Series | Action & Adventure",
+            "originalName": "Series | Action & Adventure",
+            "alias": "Ação",
+            "displayName": "Ação",
+            "hidden": false,
+            "mergedGroupId": "grp_822jhb4ln6"
+          },
+          {
+            "order": 14,
+            "key": "f_ph85er14l6",
+            "id": "181",
+            "name": "Series | Animacao",
+            "originalName": "Series | Animacao",
+            "alias": "Animação",
+            "displayName": "Animação",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_o79vkd14l6",
+            "id": "184",
+            "name": "Series | Animes",
+            "originalName": "Series | Animes",
+            "alias": "Animes",
+            "displayName": "Animes",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_wxnavz14l6",
+            "id": "172",
+            "name": "Series | Aventura",
+            "originalName": "Series | Aventura",
+            "alias": "Aventura",
+            "displayName": "Aventura",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_9509v314l6",
+            "id": "180",
+            "name": "Series | Comedia",
+            "originalName": "Series | Comedia",
+            "alias": "Comédia",
+            "displayName": "Comédia",
+            "hidden": false
+          },
+          {
+            "order": 18,
+            "key": "f_wcfbk614l6",
+            "id": "176",
+            "name": "Series | Crime",
+            "originalName": "Series | Crime",
+            "alias": "Crime",
+            "displayName": "Crime",
+            "hidden": false
+          },
+          {
+            "order": 19,
+            "key": "f_7ygh3m14l6",
+            "id": "175",
+            "name": "Series | Documentario",
+            "originalName": "Series | Documentario",
+            "alias": "Documentario",
+            "displayName": "Documentario",
+            "hidden": false
+          },
+          {
+            "order": 20,
+            "key": "f_xl25h914l6",
+            "id": "160",
+            "name": "Series | Doramas",
+            "originalName": "Series | Doramas",
+            "alias": "Doramas",
+            "displayName": "Doramas",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_2id5mv14l6",
+            "id": "171",
+            "name": "Series | Drama",
+            "originalName": "Series | Drama",
+            "alias": "Drama",
+            "displayName": "Drama",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_dqv4ib14l6",
+            "id": "191",
+            "name": "Series | Dramas Shorts",
+            "originalName": "Series | Dramas Shorts",
+            "alias": "Dramas Shorts",
+            "displayName": "Dramas Shorts",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_mknokv14l6",
+            "id": "155",
+            "name": "Series | Familia",
+            "originalName": "Series | Familia",
+            "alias": "Família",
+            "displayName": "Família",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_tx2q1s14l6",
+            "id": "178",
+            "name": "Series | Fantasia",
+            "originalName": "Series | Fantasia",
+            "alias": "Fantasia",
+            "displayName": "Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 25,
+            "key": "f_cwh0fi14l6",
+            "id": "158",
+            "name": "Series | Faroeste",
+            "originalName": "Series | Faroeste",
+            "alias": "Faroeste",
+            "displayName": "Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 26,
+            "key": "f_mh38gc14l6",
+            "id": "179",
+            "name": "Series | Ficcao",
+            "originalName": "Series | Ficcao",
+            "alias": "Ficção",
+            "displayName": "Ficção",
+            "hidden": false,
+            "mergedGroupId": "grp_zzqssevukf"
+          },
+          {
+            "order": 27,
+            "key": "f_4r4cb314l6",
+            "id": "167",
+            "name": "Series | Sci-Fi & Fantasy",
+            "originalName": "Series | Sci-Fi & Fantasy",
+            "alias": "Ficção",
+            "displayName": "Ficção",
+            "hidden": false,
+            "mergedGroupId": "grp_zzqssevukf"
+          },
+          {
+            "order": 28,
+            "key": "f_67871214l6",
+            "id": "199",
+            "name": "Séries | Golive Teste",
+            "originalName": "Séries | Golive Teste",
+            "alias": "Golive Teste",
+            "displayName": "Golive Teste",
+            "hidden": false
+          },
+          {
+            "order": 29,
+            "key": "f_thsggx14l6",
+            "id": "161",
+            "name": "Series | War & Politics",
+            "originalName": "Series | War & Politics",
+            "alias": "Guerra",
+            "displayName": "Guerra",
+            "hidden": false
+          },
+          {
+            "order": 30,
+            "key": "f_09h65h14l6",
+            "id": "159",
+            "name": "Series | Kids",
+            "originalName": "Series | Kids",
+            "alias": "Kids",
+            "displayName": "Kids",
+            "hidden": false
+          },
+          {
+            "order": 31,
+            "key": "f_1z7fwj14l6",
+            "id": "177",
+            "name": "Series | Misterio",
+            "originalName": "Series | Misterio",
+            "alias": "Mistério",
+            "displayName": "Mistério",
+            "hidden": false
+          },
+          {
+            "order": 32,
+            "key": "f_q6kj1l14l6",
+            "id": "182",
+            "name": "Series | Novelas Brasileiras",
+            "originalName": "Series | Novelas Brasileiras",
+            "alias": "Novelas Brasileiras",
+            "displayName": "Novelas Brasileiras",
+            "hidden": false
+          },
+          {
             "order": 33,
+            "key": "f_uji12o14l6",
+            "id": "157",
+            "name": "Series | Novelas Turcas",
+            "originalName": "Series | Novelas Turcas",
+            "alias": "Novelas Turcas",
+            "displayName": "Novelas Turcas",
+            "hidden": false
+          },
+          {
+            "order": 34,
+            "key": "f_kd2ha314l6",
+            "id": "193",
+            "name": "Séries | Pedidos",
+            "originalName": "Séries | Pedidos",
+            "alias": "Pedidos",
+            "displayName": "Pedidos",
+            "hidden": true
+          },
+          {
+            "order": 35,
             "key": "f_xrh0o414l6",
             "id": "174",
             "name": "Series | Reality",
@@ -3637,7 +3661,7 @@
             "hidden": false
           },
           {
-            "order": 34,
+            "order": 36,
             "key": "f_bouyzr14l6",
             "id": "169",
             "name": "Series | Reality Show",
@@ -3647,7 +3671,7 @@
             "hidden": false
           },
           {
-            "order": 35,
+            "order": 37,
             "key": "f_ubwox914l6",
             "id": "189",
             "name": "Series | Romance",
@@ -3657,23 +3681,13 @@
             "hidden": false
           },
           {
-            "order": 36,
-            "key": "f_4r4cb314l6",
-            "id": "167",
-            "name": "Series | Sci-Fi & Fantasy",
-            "originalName": "Series | Sci-Fi & Fantasy",
-            "alias": "Sci-Fi & Fantasy",
-            "displayName": "Sci-Fi & Fantasy",
-            "hidden": false
-          },
-          {
-            "order": 37,
-            "key": "f_thsggx14l6",
-            "id": "161",
-            "name": "Series | War & Politics",
-            "originalName": "Series | War & Politics",
-            "alias": "War & Politics",
-            "displayName": "War & Politics",
+            "order": 38,
+            "key": "f_8psradn9yu",
+            "id": "201",
+            "name": "Series | Legendada",
+            "originalName": "Series | Legendada",
+            "alias": "Legendado",
+            "displayName": "Legendado",
             "hidden": false
           }
         ],
@@ -4104,6 +4118,15 @@
             "alias": "Variedades",
             "displayName": "Variedades",
             "hidden": false
+          },
+          {
+            "order": 42,
+            "key": "f_uspsnmn9yv",
+            "id": "194",
+            "name": "Canais | Jogos do Dia",
+            "originalName": "Canais | Jogos do Dia",
+            "displayName": "Canais | Jogos do Dia",
+            "hidden": true
           }
         ]
       },
@@ -4130,7 +4153,8 @@
         "Max",
         "Nba",
         "Runtime",
-        "SportyNet"
+        "SportyNet",
+        "Canais | Jogos do Dia"
       ],
       "orderedMovieCategories": [
         "Lançamentos",
@@ -4150,8 +4174,8 @@
         "Anime",
         "Aventura",
         "Cinema",
-        "Classicos",
-        "Comedia",
+        "Clássicos",
+        "Comédia",
         "Crimes",
         "Crimes",
         "Documentário",
@@ -4162,8 +4186,8 @@
         "Ficção Científica",
         "Ficção Científica",
         "Guerra",
-        "Historia",
-        "Misterio",
+        "História",
+        "Mistério",
         "Música",
         "Pedidos",
         "Religiosos",
@@ -4176,44 +4200,45 @@
         "XXX FILMES ADULTOS"
       ],
       "orderedSeriesCategories": [
-        "Ação",
-        "Ação",
+        "Lançamentos",
+        "Lançamentos",
         "Amazon Prime",
-        "Animacao",
-        "Animes",
         "Apple Tv+",
-        "Aventura",
-        "Comedia",
-        "Crime",
         "Crunchyroll",
         "Disney",
+        "Globoplay",
+        "HBO",
+        "Looke",
+        "Netflix",
+        "Paramount",
+        "Prime Video",
+        "Ação",
+        "Ação",
+        "Animação",
+        "Animes",
+        "Aventura",
+        "Comédia",
+        "Crime",
         "Documentario",
         "Doramas",
         "Drama",
         "Dramas Shorts",
-        "Familia",
+        "Família",
         "Fantasia",
         "Faroeste",
-        "Ficcao",
-        "Globoplay",
+        "Ficção",
+        "Ficção",
         "Golive Teste",
-        "Hbomax",
+        "Guerra",
         "Kids",
-        "Lancamentos",
-        "Lancamentos 2025",
-        "Looke",
-        "Misterio",
-        "Netflix",
+        "Mistério",
         "Novelas Brasileiras",
         "Novelas Turcas",
-        "Paramount",
         "Pedidos",
-        "Prime Video",
         "Reality",
         "Reality Show",
         "Romance",
-        "Sci-Fi & Fantasy",
-        "War & Politics"
+        "Legendado"
       ],
       "orderedLiveCategories": [
         "24h Animes",
@@ -4257,13 +4282,14 @@
         "Sbt",
         "SportyNet",
         "Telecine",
-        "Variedades"
+        "Variedades",
+        "Canais | Jogos do Dia"
       ]
     }
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1796573698340,
+    "updatedAt": 1796576026203,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -4280,6 +4306,7 @@
       "logoPreset": "custom",
       "customLogoUrl": "https://i.ibb.co/fVyW0YLr/logo-i9player-1.png"
     },
+    "tmdbApiKey": "1f35cf648074790c261ed946a2c309a7",
     "otaPublicRepo": "inovecabo/i9-player-ota",
     "otaPublicBaseUrl": "https://raw.githubusercontent.com/inovecabo/i9-player-ota/main/remote/v4",
     "defaultServerUrl": "http://gboom.sbs",
@@ -4296,7 +4323,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796573698340,
+      "updatedAt": 1796576026203,
       "folders": {
         "movies": [
           {
@@ -6568,7 +6595,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796573698340,
+      "updatedAt": 1796576026203,
       "folders": {
         "movies": [
           {
@@ -6904,7 +6931,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796573698340,
+      "updatedAt": 1796576026203,
       "folders": {
         "movies": [
           {
@@ -7084,8 +7111,8 @@
             "id": "120",
             "name": "Filmes | Classicos",
             "originalName": "Filmes | Classicos",
-            "alias": "Classicos",
-            "displayName": "Classicos",
+            "alias": "Clássicos",
+            "displayName": "Clássicos",
             "hidden": false
           },
           {
@@ -7094,8 +7121,8 @@
             "id": "125",
             "name": "Filmes | Comedia",
             "originalName": "Filmes | Comedia",
-            "alias": "Comedia",
-            "displayName": "Comedia",
+            "alias": "Comédia",
+            "displayName": "Comédia",
             "hidden": false
           },
           {
@@ -7208,8 +7235,8 @@
             "id": "134",
             "name": "Filmes | Historia",
             "originalName": "Filmes | Historia",
-            "alias": "Historia",
-            "displayName": "Historia",
+            "alias": "História",
+            "displayName": "História",
             "hidden": false
           },
           {
@@ -7218,8 +7245,8 @@
             "id": "132",
             "name": "Filmes | Misterio",
             "originalName": "Filmes | Misterio",
-            "alias": "Misterio",
-            "displayName": "Misterio",
+            "alias": "Mistério",
+            "displayName": "Mistério",
             "hidden": false
           },
           {
@@ -7325,25 +7352,25 @@
         "series": [
           {
             "order": 0,
-            "key": "f_xfg49s14l6",
-            "id": "173",
-            "name": "Series | Acao",
-            "originalName": "Series | Acao",
-            "alias": "Ação",
-            "displayName": "Ação",
+            "key": "f_ty4qa914l6",
+            "id": "168",
+            "name": "Series | Lancamentos",
+            "originalName": "Series | Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
             "hidden": false,
-            "mergedGroupId": "grp_822jhb4ln6"
+            "mergedGroupId": "grp_k5s8ifxsop"
           },
           {
             "order": 1,
-            "key": "f_mrmhwn14l6",
-            "id": "164",
-            "name": "Series | Action & Adventure",
-            "originalName": "Series | Action & Adventure",
-            "alias": "Ação",
-            "displayName": "Ação",
+            "key": "f_539zxj14l6",
+            "id": "190",
+            "name": "Series | Lancamentos 2025",
+            "originalName": "Series | Lancamentos 2025",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
             "hidden": false,
-            "mergedGroupId": "grp_822jhb4ln6"
+            "mergedGroupId": "grp_k5s8ifxsop"
           },
           {
             "order": 2,
@@ -7357,26 +7384,6 @@
           },
           {
             "order": 3,
-            "key": "f_ph85er14l6",
-            "id": "181",
-            "name": "Series | Animacao",
-            "originalName": "Series | Animacao",
-            "alias": "Animacao",
-            "displayName": "Animacao",
-            "hidden": false
-          },
-          {
-            "order": 4,
-            "key": "f_o79vkd14l6",
-            "id": "184",
-            "name": "Series | Animes",
-            "originalName": "Series | Animes",
-            "alias": "Animes",
-            "displayName": "Animes",
-            "hidden": false
-          },
-          {
-            "order": 5,
             "key": "f_cm492614l6",
             "id": "163",
             "name": "Series | Apple Tv+",
@@ -7386,37 +7393,7 @@
             "hidden": false
           },
           {
-            "order": 6,
-            "key": "f_wxnavz14l6",
-            "id": "172",
-            "name": "Series | Aventura",
-            "originalName": "Series | Aventura",
-            "alias": "Aventura",
-            "displayName": "Aventura",
-            "hidden": false
-          },
-          {
-            "order": 7,
-            "key": "f_9509v314l6",
-            "id": "180",
-            "name": "Series | Comedia",
-            "originalName": "Series | Comedia",
-            "alias": "Comedia",
-            "displayName": "Comedia",
-            "hidden": false
-          },
-          {
-            "order": 8,
-            "key": "f_wcfbk614l6",
-            "id": "176",
-            "name": "Series | Crime",
-            "originalName": "Series | Crime",
-            "alias": "Crime",
-            "displayName": "Crime",
-            "hidden": false
-          },
-          {
-            "order": 9,
+            "order": 4,
             "key": "f_2po0th14l6",
             "id": "166",
             "name": "Series | Crunchyroll",
@@ -7426,7 +7403,7 @@
             "hidden": false
           },
           {
-            "order": 10,
+            "order": 5,
             "key": "f_s1ikct14l6",
             "id": "165",
             "name": "Series | Disney",
@@ -7436,87 +7413,7 @@
             "hidden": false
           },
           {
-            "order": 11,
-            "key": "f_7ygh3m14l6",
-            "id": "175",
-            "name": "Series | Documentario",
-            "originalName": "Series | Documentario",
-            "alias": "Documentario",
-            "displayName": "Documentario",
-            "hidden": false
-          },
-          {
-            "order": 12,
-            "key": "f_xl25h914l6",
-            "id": "160",
-            "name": "Series | Doramas",
-            "originalName": "Series | Doramas",
-            "alias": "Doramas",
-            "displayName": "Doramas",
-            "hidden": false
-          },
-          {
-            "order": 13,
-            "key": "f_2id5mv14l6",
-            "id": "171",
-            "name": "Series | Drama",
-            "originalName": "Series | Drama",
-            "alias": "Drama",
-            "displayName": "Drama",
-            "hidden": false
-          },
-          {
-            "order": 14,
-            "key": "f_dqv4ib14l6",
-            "id": "191",
-            "name": "Series | Dramas Shorts",
-            "originalName": "Series | Dramas Shorts",
-            "alias": "Dramas Shorts",
-            "displayName": "Dramas Shorts",
-            "hidden": false
-          },
-          {
-            "order": 15,
-            "key": "f_mknokv14l6",
-            "id": "155",
-            "name": "Series | Familia",
-            "originalName": "Series | Familia",
-            "alias": "Familia",
-            "displayName": "Familia",
-            "hidden": false
-          },
-          {
-            "order": 16,
-            "key": "f_tx2q1s14l6",
-            "id": "178",
-            "name": "Series | Fantasia",
-            "originalName": "Series | Fantasia",
-            "alias": "Fantasia",
-            "displayName": "Fantasia",
-            "hidden": false
-          },
-          {
-            "order": 17,
-            "key": "f_cwh0fi14l6",
-            "id": "158",
-            "name": "Series | Faroeste",
-            "originalName": "Series | Faroeste",
-            "alias": "Faroeste",
-            "displayName": "Faroeste",
-            "hidden": false
-          },
-          {
-            "order": 18,
-            "key": "f_mh38gc14l6",
-            "id": "179",
-            "name": "Series | Ficcao",
-            "originalName": "Series | Ficcao",
-            "alias": "Ficcao",
-            "displayName": "Ficcao",
-            "hidden": false
-          },
-          {
-            "order": 19,
+            "order": 6,
             "key": "f_qoqjun14l6",
             "id": "187",
             "name": "Series | Globoplay",
@@ -7526,57 +7423,17 @@
             "hidden": false
           },
           {
-            "order": 20,
-            "key": "f_67871214l6",
-            "id": "199",
-            "name": "Séries | Golive Teste",
-            "originalName": "Séries | Golive Teste",
-            "alias": "Golive Teste",
-            "displayName": "Golive Teste",
-            "hidden": false
-          },
-          {
-            "order": 21,
+            "order": 7,
             "key": "f_gdbm1c14l6",
             "id": "154",
             "name": "Series | Hbomax",
             "originalName": "Series | Hbo Max",
-            "alias": "Hbomax",
-            "displayName": "Hbomax",
+            "alias": "HBO",
+            "displayName": "HBO",
             "hidden": false
           },
           {
-            "order": 22,
-            "key": "f_09h65h14l6",
-            "id": "159",
-            "name": "Series | Kids",
-            "originalName": "Series | Kids",
-            "alias": "Kids",
-            "displayName": "Kids",
-            "hidden": false
-          },
-          {
-            "order": 23,
-            "key": "f_ty4qa914l6",
-            "id": "168",
-            "name": "Series | Lancamentos",
-            "originalName": "Series | Lancamentos",
-            "alias": "Lancamentos",
-            "displayName": "Lancamentos",
-            "hidden": false
-          },
-          {
-            "order": 24,
-            "key": "f_539zxj14l6",
-            "id": "190",
-            "name": "Series | Lancamentos 2025",
-            "originalName": "Series | Lancamentos 2025",
-            "alias": "Lancamentos 2025",
-            "displayName": "Lancamentos 2025",
-            "hidden": false
-          },
-          {
-            "order": 25,
+            "order": 8,
             "key": "f_0e4led14l6",
             "id": "162",
             "name": "Series | Looke",
@@ -7586,17 +7443,7 @@
             "hidden": false
           },
           {
-            "order": 26,
-            "key": "f_1z7fwj14l6",
-            "id": "177",
-            "name": "Series | Misterio",
-            "originalName": "Series | Misterio",
-            "alias": "Misterio",
-            "displayName": "Misterio",
-            "hidden": false
-          },
-          {
-            "order": 27,
+            "order": 9,
             "key": "f_3cj9hz14l6",
             "id": "186",
             "name": "Series | Netflix",
@@ -7606,27 +7453,7 @@
             "hidden": false
           },
           {
-            "order": 28,
-            "key": "f_q6kj1l14l6",
-            "id": "182",
-            "name": "Series | Novelas Brasileiras",
-            "originalName": "Series | Novelas Brasileiras",
-            "alias": "Novelas Brasileiras",
-            "displayName": "Novelas Brasileiras",
-            "hidden": false
-          },
-          {
-            "order": 29,
-            "key": "f_uji12o14l6",
-            "id": "157",
-            "name": "Series | Novelas Turcas",
-            "originalName": "Series | Novelas Turcas",
-            "alias": "Novelas Turcas",
-            "displayName": "Novelas Turcas",
-            "hidden": false
-          },
-          {
-            "order": 30,
+            "order": 10,
             "key": "f_5uf5py14l6",
             "id": "183",
             "name": "Series | Paramount",
@@ -7636,17 +7463,7 @@
             "hidden": false
           },
           {
-            "order": 31,
-            "key": "f_kd2ha314l6",
-            "id": "193",
-            "name": "Séries | Pedidos",
-            "originalName": "Séries | Pedidos",
-            "alias": "Pedidos",
-            "displayName": "Pedidos",
-            "hidden": true
-          },
-          {
-            "order": 32,
+            "order": 11,
             "key": "f_cj14o714l6",
             "id": "156",
             "name": "Series | Prime Video",
@@ -7656,7 +7473,241 @@
             "hidden": false
           },
           {
+            "order": 12,
+            "key": "f_xfg49s14l6",
+            "id": "173",
+            "name": "Series | Acao",
+            "originalName": "Series | Acao",
+            "alias": "Ação",
+            "displayName": "Ação",
+            "hidden": false,
+            "mergedGroupId": "grp_822jhb4ln6"
+          },
+          {
+            "order": 13,
+            "key": "f_mrmhwn14l6",
+            "id": "164",
+            "name": "Series | Action & Adventure",
+            "originalName": "Series | Action & Adventure",
+            "alias": "Ação",
+            "displayName": "Ação",
+            "hidden": false,
+            "mergedGroupId": "grp_822jhb4ln6"
+          },
+          {
+            "order": 14,
+            "key": "f_ph85er14l6",
+            "id": "181",
+            "name": "Series | Animacao",
+            "originalName": "Series | Animacao",
+            "alias": "Animação",
+            "displayName": "Animação",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_o79vkd14l6",
+            "id": "184",
+            "name": "Series | Animes",
+            "originalName": "Series | Animes",
+            "alias": "Animes",
+            "displayName": "Animes",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_wxnavz14l6",
+            "id": "172",
+            "name": "Series | Aventura",
+            "originalName": "Series | Aventura",
+            "alias": "Aventura",
+            "displayName": "Aventura",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_9509v314l6",
+            "id": "180",
+            "name": "Series | Comedia",
+            "originalName": "Series | Comedia",
+            "alias": "Comédia",
+            "displayName": "Comédia",
+            "hidden": false
+          },
+          {
+            "order": 18,
+            "key": "f_wcfbk614l6",
+            "id": "176",
+            "name": "Series | Crime",
+            "originalName": "Series | Crime",
+            "alias": "Crime",
+            "displayName": "Crime",
+            "hidden": false
+          },
+          {
+            "order": 19,
+            "key": "f_7ygh3m14l6",
+            "id": "175",
+            "name": "Series | Documentario",
+            "originalName": "Series | Documentario",
+            "alias": "Documentario",
+            "displayName": "Documentario",
+            "hidden": false
+          },
+          {
+            "order": 20,
+            "key": "f_xl25h914l6",
+            "id": "160",
+            "name": "Series | Doramas",
+            "originalName": "Series | Doramas",
+            "alias": "Doramas",
+            "displayName": "Doramas",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_2id5mv14l6",
+            "id": "171",
+            "name": "Series | Drama",
+            "originalName": "Series | Drama",
+            "alias": "Drama",
+            "displayName": "Drama",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_dqv4ib14l6",
+            "id": "191",
+            "name": "Series | Dramas Shorts",
+            "originalName": "Series | Dramas Shorts",
+            "alias": "Dramas Shorts",
+            "displayName": "Dramas Shorts",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_mknokv14l6",
+            "id": "155",
+            "name": "Series | Familia",
+            "originalName": "Series | Familia",
+            "alias": "Família",
+            "displayName": "Família",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_tx2q1s14l6",
+            "id": "178",
+            "name": "Series | Fantasia",
+            "originalName": "Series | Fantasia",
+            "alias": "Fantasia",
+            "displayName": "Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 25,
+            "key": "f_cwh0fi14l6",
+            "id": "158",
+            "name": "Series | Faroeste",
+            "originalName": "Series | Faroeste",
+            "alias": "Faroeste",
+            "displayName": "Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 26,
+            "key": "f_mh38gc14l6",
+            "id": "179",
+            "name": "Series | Ficcao",
+            "originalName": "Series | Ficcao",
+            "alias": "Ficção",
+            "displayName": "Ficção",
+            "hidden": false,
+            "mergedGroupId": "grp_zzqssevukf"
+          },
+          {
+            "order": 27,
+            "key": "f_4r4cb314l6",
+            "id": "167",
+            "name": "Series | Sci-Fi & Fantasy",
+            "originalName": "Series | Sci-Fi & Fantasy",
+            "alias": "Ficção",
+            "displayName": "Ficção",
+            "hidden": false,
+            "mergedGroupId": "grp_zzqssevukf"
+          },
+          {
+            "order": 28,
+            "key": "f_67871214l6",
+            "id": "199",
+            "name": "Séries | Golive Teste",
+            "originalName": "Séries | Golive Teste",
+            "alias": "Golive Teste",
+            "displayName": "Golive Teste",
+            "hidden": false
+          },
+          {
+            "order": 29,
+            "key": "f_thsggx14l6",
+            "id": "161",
+            "name": "Series | War & Politics",
+            "originalName": "Series | War & Politics",
+            "alias": "Guerra",
+            "displayName": "Guerra",
+            "hidden": false
+          },
+          {
+            "order": 30,
+            "key": "f_09h65h14l6",
+            "id": "159",
+            "name": "Series | Kids",
+            "originalName": "Series | Kids",
+            "alias": "Kids",
+            "displayName": "Kids",
+            "hidden": false
+          },
+          {
+            "order": 31,
+            "key": "f_1z7fwj14l6",
+            "id": "177",
+            "name": "Series | Misterio",
+            "originalName": "Series | Misterio",
+            "alias": "Mistério",
+            "displayName": "Mistério",
+            "hidden": false
+          },
+          {
+            "order": 32,
+            "key": "f_q6kj1l14l6",
+            "id": "182",
+            "name": "Series | Novelas Brasileiras",
+            "originalName": "Series | Novelas Brasileiras",
+            "alias": "Novelas Brasileiras",
+            "displayName": "Novelas Brasileiras",
+            "hidden": false
+          },
+          {
             "order": 33,
+            "key": "f_uji12o14l6",
+            "id": "157",
+            "name": "Series | Novelas Turcas",
+            "originalName": "Series | Novelas Turcas",
+            "alias": "Novelas Turcas",
+            "displayName": "Novelas Turcas",
+            "hidden": false
+          },
+          {
+            "order": 34,
+            "key": "f_kd2ha314l6",
+            "id": "193",
+            "name": "Séries | Pedidos",
+            "originalName": "Séries | Pedidos",
+            "alias": "Pedidos",
+            "displayName": "Pedidos",
+            "hidden": true
+          },
+          {
+            "order": 35,
             "key": "f_xrh0o414l6",
             "id": "174",
             "name": "Series | Reality",
@@ -7666,7 +7717,7 @@
             "hidden": false
           },
           {
-            "order": 34,
+            "order": 36,
             "key": "f_bouyzr14l6",
             "id": "169",
             "name": "Series | Reality Show",
@@ -7676,7 +7727,7 @@
             "hidden": false
           },
           {
-            "order": 35,
+            "order": 37,
             "key": "f_ubwox914l6",
             "id": "189",
             "name": "Series | Romance",
@@ -7686,23 +7737,13 @@
             "hidden": false
           },
           {
-            "order": 36,
-            "key": "f_4r4cb314l6",
-            "id": "167",
-            "name": "Series | Sci-Fi & Fantasy",
-            "originalName": "Series | Sci-Fi & Fantasy",
-            "alias": "Sci-Fi & Fantasy",
-            "displayName": "Sci-Fi & Fantasy",
-            "hidden": false
-          },
-          {
-            "order": 37,
-            "key": "f_thsggx14l6",
-            "id": "161",
-            "name": "Series | War & Politics",
-            "originalName": "Series | War & Politics",
-            "alias": "War & Politics",
-            "displayName": "War & Politics",
+            "order": 38,
+            "key": "f_8psradn9yu",
+            "id": "201",
+            "name": "Series | Legendada",
+            "originalName": "Series | Legendada",
+            "alias": "Legendado",
+            "displayName": "Legendado",
             "hidden": false
           }
         ],
@@ -8133,6 +8174,15 @@
             "alias": "Variedades",
             "displayName": "Variedades",
             "hidden": false
+          },
+          {
+            "order": 42,
+            "key": "f_uspsnmn9yv",
+            "id": "194",
+            "name": "Canais | Jogos do Dia",
+            "originalName": "Canais | Jogos do Dia",
+            "displayName": "Canais | Jogos do Dia",
+            "hidden": true
           }
         ]
       }
