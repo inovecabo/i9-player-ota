@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796569402225,
+  "updatedAt": 1796569454294,
   "filterOwnerHost": "ooo.fo",
   "filtersByServer": {
     "ooo.fo": {
@@ -5201,7 +5201,8 @@
             "id": "135",
             "name": "Filmes | Lancamentos",
             "originalName": "Filmes | Lancamentos",
-            "displayName": "Filmes | Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
             "hidden": false
           },
           {
@@ -5413,8 +5414,8 @@
             "id": "137",
             "name": "Filmes | Documentario",
             "originalName": "Filmes | Documentario",
-            "alias": "Documentario",
-            "displayName": "Documentario",
+            "alias": "Documentário",
+            "displayName": "Documentário",
             "hidden": false
           },
           {
@@ -6342,7 +6343,7 @@
       "hiddenSeriesCategories": [],
       "hiddenLiveCategories": [],
       "orderedMovieCategories": [
-        "Filmes | Lancamentos",
+        "Lançamentos",
         "Filmes | Lancamentos 2025",
         "Apple Tv+",
         "Disney",
@@ -6363,7 +6364,7 @@
         "Comedia",
         "Crimes",
         "Crimes",
-        "Documentario",
+        "Documentário",
         "Drama",
         "Família",
         "Fantasia",
@@ -6481,7 +6482,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569402225,
+      "updatedAt": 1796569454294,
       "folders": {
         "movies": [
           {
@@ -8753,7 +8754,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796569402225,
+      "updatedAt": 1796569454294,
       "folders": {
         "movies": [
           {
@@ -9088,7 +9089,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569402225,
+      "updatedAt": 1796569454294,
       "folders": {
         "movies": [
           {
@@ -10035,7 +10036,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569402225,
+      "updatedAt": 1796569454294,
       "folders": {
         "movies": [
           {
@@ -11173,7 +11174,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569402225,
+      "updatedAt": 1796569454294,
       "folders": {
         "movies": [
           {
@@ -11182,7 +11183,8 @@
             "id": "135",
             "name": "Filmes | Lancamentos",
             "originalName": "Filmes | Lancamentos",
-            "displayName": "Filmes | Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
             "hidden": false
           },
           {
@@ -11394,8 +11396,8 @@
             "id": "137",
             "name": "Filmes | Documentario",
             "originalName": "Filmes | Documentario",
-            "alias": "Documentario",
-            "displayName": "Documentario",
+            "alias": "Documentário",
+            "displayName": "Documentário",
             "hidden": false
           },
           {
