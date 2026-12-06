@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796573494737,
+  "updatedAt": 1796573698340,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -3834,12 +3834,79 @@
             "id": "44",
             "name": "Canais |  Danz",
             "originalName": "Canais |  Danz",
-            "alias": "Danz",
-            "displayName": "Danz",
-            "hidden": false
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
             "order": 16,
+            "key": "f_tuy4li14l6",
+            "id": "18",
+            "name": "Canais | Esportes",
+            "originalName": "Canais | Esportes",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 17,
+            "key": "f_v8dun314l6",
+            "id": "20",
+            "name": "Canais | Espn",
+            "originalName": "Canais | Espn",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 18,
+            "key": "f_8dft5v14l6",
+            "id": "45",
+            "name": "Canais |  NSports",
+            "originalName": "Canais |  NSports",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 19,
+            "key": "f_26fsjf14l6",
+            "id": "23",
+            "name": "Canais | Premiere",
+            "originalName": "Canais | Premiere",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 20,
+            "key": "f_s3ay1f14l6",
+            "id": "19",
+            "name": "Canais | SporTV",
+            "originalName": "Canais | SporTV",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 21,
+            "key": "f_5epo3l14l6",
+            "id": "21",
+            "name": "Canais | X Sports",
+            "originalName": "Canais | X Sports",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 22,
             "key": "f_i4ov8s14l6",
             "id": "28",
             "name": "Canais | Disney+",
@@ -3849,7 +3916,7 @@
             "hidden": false
           },
           {
-            "order": 17,
+            "order": 23,
             "key": "f_p6d4la14l6",
             "id": "13",
             "name": "Canais | Documentários",
@@ -3859,27 +3926,7 @@
             "hidden": false
           },
           {
-            "order": 18,
-            "key": "f_tuy4li14l6",
-            "id": "18",
-            "name": "Canais | Esportes",
-            "originalName": "Canais | Esportes",
-            "alias": "Esportes",
-            "displayName": "Esportes",
-            "hidden": false
-          },
-          {
-            "order": 19,
-            "key": "f_v8dun314l6",
-            "id": "20",
-            "name": "Canais | Espn",
-            "originalName": "Canais | Espn",
-            "alias": "Espn",
-            "displayName": "Espn",
-            "hidden": false
-          },
-          {
-            "order": 20,
+            "order": 24,
             "key": "f_e4murh14l6",
             "id": "14",
             "name": "Canais | Filmes e Séries",
@@ -3889,17 +3936,17 @@
             "hidden": false
           },
           {
-            "order": 21,
+            "order": 25,
             "key": "f_r6w40314l6",
             "id": "22",
             "name": "Canais | Ge TV",
             "originalName": "Canais | Ge TV",
             "alias": "Ge TV",
             "displayName": "Ge TV",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 22,
+            "order": 26,
             "key": "f_244yyn14l6",
             "id": "4",
             "name": "Canais | Globos",
@@ -3909,7 +3956,7 @@
             "hidden": false
           },
           {
-            "order": 23,
+            "order": 27,
             "key": "f_bfhcz914l6",
             "id": "30",
             "name": "Canais | Goat",
@@ -3919,17 +3966,17 @@
             "hidden": false
           },
           {
-            "order": 24,
+            "order": 28,
             "key": "f_av2knx14l6",
             "id": "16",
             "name": "Canais | Hbo",
             "originalName": "Canais | Hbo",
-            "alias": "Hbo",
-            "displayName": "Hbo",
+            "alias": "HBO",
+            "displayName": "HBO",
             "hidden": false
           },
           {
-            "order": 25,
+            "order": 29,
             "key": "f_y3gyko14l6",
             "id": "17",
             "name": "Canais | Infantis",
@@ -3939,7 +3986,7 @@
             "hidden": false
           },
           {
-            "order": 26,
+            "order": 30,
             "key": "f_i1gvw714l6",
             "id": "31",
             "name": "Canais | Lutas Combate & Ufc",
@@ -3949,27 +3996,27 @@
             "hidden": false
           },
           {
-            "order": 27,
+            "order": 31,
             "key": "f_r38bgr14l6",
             "id": "29",
             "name": "Canais | Max",
             "originalName": "Canais | Max",
             "alias": "Max",
             "displayName": "Max",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 28,
+            "order": 32,
             "key": "f_mgdzi314l6",
             "id": "32",
             "name": "Canais | Nba",
             "originalName": "Canais | Nba",
             "alias": "Nba",
             "displayName": "Nba",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 29,
+            "order": 33,
             "key": "f_iy78qu14l6",
             "id": "10",
             "name": "Canais | Notícias",
@@ -3979,17 +4026,7 @@
             "hidden": false
           },
           {
-            "order": 30,
-            "key": "f_8dft5v14l6",
-            "id": "45",
-            "name": "Canais |  NSports",
-            "originalName": "Canais |  NSports",
-            "alias": "NSports",
-            "displayName": "NSports",
-            "hidden": false
-          },
-          {
-            "order": 31,
+            "order": 34,
             "key": "f_cozva814l6",
             "id": "26",
             "name": "Canais | Paramount+",
@@ -3999,17 +4036,7 @@
             "hidden": false
           },
           {
-            "order": 32,
-            "key": "f_26fsjf14l6",
-            "id": "23",
-            "name": "Canais | Premiere",
-            "originalName": "Canais | Premiere",
-            "alias": "Premiere",
-            "displayName": "Premiere",
-            "hidden": false
-          },
-          {
-            "order": 33,
+            "order": 35,
             "key": "f_7fw0b514l6",
             "id": "6",
             "name": "Canais | Record TV",
@@ -4019,7 +4046,7 @@
             "hidden": false
           },
           {
-            "order": 34,
+            "order": 36,
             "key": "f_x6uloi14l6",
             "id": "11",
             "name": "Canais | Religiosos",
@@ -4029,17 +4056,17 @@
             "hidden": false
           },
           {
-            "order": 35,
+            "order": 37,
             "key": "f_a2a4pb14l6",
             "id": "34",
             "name": "Canais | Runtime",
             "originalName": "Canais | Runtime",
             "alias": "Runtime",
             "displayName": "Runtime",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 36,
+            "order": 38,
             "key": "f_zirlac14l6",
             "id": "8",
             "name": "Canais | Sbt",
@@ -4049,27 +4076,17 @@
             "hidden": false
           },
           {
-            "order": 37,
-            "key": "f_s3ay1f14l6",
-            "id": "19",
-            "name": "Canais | SporTV",
-            "originalName": "Canais | SporTV",
-            "alias": "SporTV",
-            "displayName": "SporTV",
-            "hidden": false
-          },
-          {
-            "order": 38,
+            "order": 39,
             "key": "f_egg8h414l6",
             "id": "24",
             "name": "Canais | SportyNet",
             "originalName": "Canais | SportyNet",
             "alias": "SportyNet",
             "displayName": "SportyNet",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 39,
+            "order": 40,
             "key": "f_9you3j14l6",
             "id": "15",
             "name": "Canais | Telecine",
@@ -4079,23 +4096,13 @@
             "hidden": false
           },
           {
-            "order": 40,
+            "order": 41,
             "key": "f_6mhedx14l6",
             "id": "12",
             "name": "Canais | Variedades",
             "originalName": "Canais | Variedades",
             "alias": "Variedades",
             "displayName": "Variedades",
-            "hidden": false
-          },
-          {
-            "order": 41,
-            "key": "f_5epo3l14l6",
-            "id": "21",
-            "name": "Canais | X Sports",
-            "originalName": "Canais | X Sports",
-            "alias": "X Sports",
-            "displayName": "X Sports",
             "hidden": false
           }
         ]
@@ -4118,7 +4125,12 @@
         "Adultos OnlyFans +18 XXX",
         "Amazon Prime",
         "Area do Cliente",
-        "Cazé TV"
+        "Cazé TV",
+        "Ge TV",
+        "Max",
+        "Nba",
+        "Runtime",
+        "SportyNet"
       ],
       "orderedMovieCategories": [
         "Lançamentos",
@@ -4219,33 +4231,33 @@
         "Band",
         "Cazé TV",
         "Cine Sky",
-        "Danz",
+        "Esportes",
+        "Esportes",
+        "Esportes",
+        "Esportes",
+        "Esportes",
+        "Esportes",
+        "Esportes",
         "Disney+",
         "Documentários",
-        "Esportes",
-        "Espn",
         "Filmes e Séries",
         "Ge TV",
         "Globos",
         "Goat",
-        "Hbo",
+        "HBO",
         "Infantis",
         "Lutas Combate & Ufc",
         "Max",
         "Nba",
         "Notícias",
-        "NSports",
         "Paramount+",
-        "Premiere",
         "Record TV",
         "Religiosos",
         "Runtime",
         "Sbt",
-        "SporTV",
         "SportyNet",
         "Telecine",
-        "Variedades",
-        "X Sports"
+        "Variedades"
       ]
     }
   },
@@ -4260,7 +4272,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796573494737,
+      "updatedAt": 1796573698340,
       "folders": {
         "movies": [
           {
@@ -6532,7 +6544,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796573494737,
+      "updatedAt": 1796573698340,
       "folders": {
         "movies": [
           {
@@ -6868,7 +6880,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796573494737,
+      "updatedAt": 1796573698340,
       "folders": {
         "movies": [
           {
@@ -7827,12 +7839,79 @@
             "id": "44",
             "name": "Canais |  Danz",
             "originalName": "Canais |  Danz",
-            "alias": "Danz",
-            "displayName": "Danz",
-            "hidden": false
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
             "order": 16,
+            "key": "f_tuy4li14l6",
+            "id": "18",
+            "name": "Canais | Esportes",
+            "originalName": "Canais | Esportes",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 17,
+            "key": "f_v8dun314l6",
+            "id": "20",
+            "name": "Canais | Espn",
+            "originalName": "Canais | Espn",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 18,
+            "key": "f_8dft5v14l6",
+            "id": "45",
+            "name": "Canais |  NSports",
+            "originalName": "Canais |  NSports",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 19,
+            "key": "f_26fsjf14l6",
+            "id": "23",
+            "name": "Canais | Premiere",
+            "originalName": "Canais | Premiere",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 20,
+            "key": "f_s3ay1f14l6",
+            "id": "19",
+            "name": "Canais | SporTV",
+            "originalName": "Canais | SporTV",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 21,
+            "key": "f_5epo3l14l6",
+            "id": "21",
+            "name": "Canais | X Sports",
+            "originalName": "Canais | X Sports",
+            "alias": "Esportes",
+            "displayName": "Esportes",
+            "hidden": false,
+            "mergedGroupId": "grp_d5sccvjuxy"
+          },
+          {
+            "order": 22,
             "key": "f_i4ov8s14l6",
             "id": "28",
             "name": "Canais | Disney+",
@@ -7842,7 +7921,7 @@
             "hidden": false
           },
           {
-            "order": 17,
+            "order": 23,
             "key": "f_p6d4la14l6",
             "id": "13",
             "name": "Canais | Documentários",
@@ -7852,27 +7931,7 @@
             "hidden": false
           },
           {
-            "order": 18,
-            "key": "f_tuy4li14l6",
-            "id": "18",
-            "name": "Canais | Esportes",
-            "originalName": "Canais | Esportes",
-            "alias": "Esportes",
-            "displayName": "Esportes",
-            "hidden": false
-          },
-          {
-            "order": 19,
-            "key": "f_v8dun314l6",
-            "id": "20",
-            "name": "Canais | Espn",
-            "originalName": "Canais | Espn",
-            "alias": "Espn",
-            "displayName": "Espn",
-            "hidden": false
-          },
-          {
-            "order": 20,
+            "order": 24,
             "key": "f_e4murh14l6",
             "id": "14",
             "name": "Canais | Filmes e Séries",
@@ -7882,17 +7941,17 @@
             "hidden": false
           },
           {
-            "order": 21,
+            "order": 25,
             "key": "f_r6w40314l6",
             "id": "22",
             "name": "Canais | Ge TV",
             "originalName": "Canais | Ge TV",
             "alias": "Ge TV",
             "displayName": "Ge TV",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 22,
+            "order": 26,
             "key": "f_244yyn14l6",
             "id": "4",
             "name": "Canais | Globos",
@@ -7902,7 +7961,7 @@
             "hidden": false
           },
           {
-            "order": 23,
+            "order": 27,
             "key": "f_bfhcz914l6",
             "id": "30",
             "name": "Canais | Goat",
@@ -7912,17 +7971,17 @@
             "hidden": false
           },
           {
-            "order": 24,
+            "order": 28,
             "key": "f_av2knx14l6",
             "id": "16",
             "name": "Canais | Hbo",
             "originalName": "Canais | Hbo",
-            "alias": "Hbo",
-            "displayName": "Hbo",
+            "alias": "HBO",
+            "displayName": "HBO",
             "hidden": false
           },
           {
-            "order": 25,
+            "order": 29,
             "key": "f_y3gyko14l6",
             "id": "17",
             "name": "Canais | Infantis",
@@ -7932,7 +7991,7 @@
             "hidden": false
           },
           {
-            "order": 26,
+            "order": 30,
             "key": "f_i1gvw714l6",
             "id": "31",
             "name": "Canais | Lutas Combate & Ufc",
@@ -7942,27 +8001,27 @@
             "hidden": false
           },
           {
-            "order": 27,
+            "order": 31,
             "key": "f_r38bgr14l6",
             "id": "29",
             "name": "Canais | Max",
             "originalName": "Canais | Max",
             "alias": "Max",
             "displayName": "Max",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 28,
+            "order": 32,
             "key": "f_mgdzi314l6",
             "id": "32",
             "name": "Canais | Nba",
             "originalName": "Canais | Nba",
             "alias": "Nba",
             "displayName": "Nba",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 29,
+            "order": 33,
             "key": "f_iy78qu14l6",
             "id": "10",
             "name": "Canais | Notícias",
@@ -7972,17 +8031,7 @@
             "hidden": false
           },
           {
-            "order": 30,
-            "key": "f_8dft5v14l6",
-            "id": "45",
-            "name": "Canais |  NSports",
-            "originalName": "Canais |  NSports",
-            "alias": "NSports",
-            "displayName": "NSports",
-            "hidden": false
-          },
-          {
-            "order": 31,
+            "order": 34,
             "key": "f_cozva814l6",
             "id": "26",
             "name": "Canais | Paramount+",
@@ -7992,17 +8041,7 @@
             "hidden": false
           },
           {
-            "order": 32,
-            "key": "f_26fsjf14l6",
-            "id": "23",
-            "name": "Canais | Premiere",
-            "originalName": "Canais | Premiere",
-            "alias": "Premiere",
-            "displayName": "Premiere",
-            "hidden": false
-          },
-          {
-            "order": 33,
+            "order": 35,
             "key": "f_7fw0b514l6",
             "id": "6",
             "name": "Canais | Record TV",
@@ -8012,7 +8051,7 @@
             "hidden": false
           },
           {
-            "order": 34,
+            "order": 36,
             "key": "f_x6uloi14l6",
             "id": "11",
             "name": "Canais | Religiosos",
@@ -8022,17 +8061,17 @@
             "hidden": false
           },
           {
-            "order": 35,
+            "order": 37,
             "key": "f_a2a4pb14l6",
             "id": "34",
             "name": "Canais | Runtime",
             "originalName": "Canais | Runtime",
             "alias": "Runtime",
             "displayName": "Runtime",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 36,
+            "order": 38,
             "key": "f_zirlac14l6",
             "id": "8",
             "name": "Canais | Sbt",
@@ -8042,27 +8081,17 @@
             "hidden": false
           },
           {
-            "order": 37,
-            "key": "f_s3ay1f14l6",
-            "id": "19",
-            "name": "Canais | SporTV",
-            "originalName": "Canais | SporTV",
-            "alias": "SporTV",
-            "displayName": "SporTV",
-            "hidden": false
-          },
-          {
-            "order": 38,
+            "order": 39,
             "key": "f_egg8h414l6",
             "id": "24",
             "name": "Canais | SportyNet",
             "originalName": "Canais | SportyNet",
             "alias": "SportyNet",
             "displayName": "SportyNet",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 39,
+            "order": 40,
             "key": "f_9you3j14l6",
             "id": "15",
             "name": "Canais | Telecine",
@@ -8072,23 +8101,13 @@
             "hidden": false
           },
           {
-            "order": 40,
+            "order": 41,
             "key": "f_6mhedx14l6",
             "id": "12",
             "name": "Canais | Variedades",
             "originalName": "Canais | Variedades",
             "alias": "Variedades",
             "displayName": "Variedades",
-            "hidden": false
-          },
-          {
-            "order": 41,
-            "key": "f_5epo3l14l6",
-            "id": "21",
-            "name": "Canais | X Sports",
-            "originalName": "Canais | X Sports",
-            "alias": "X Sports",
-            "displayName": "X Sports",
             "hidden": false
           }
         ]
