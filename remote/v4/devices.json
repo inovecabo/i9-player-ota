@@ -1,5 +1,20 @@
 {
   "schema": 4,
-  "updatedAt": 1795544245729,
-  "devices": []
+  "updatedAt": 1796569378490,
+  "devices": [
+    {
+      "mac": "00:DB:DB:FA:E2:FF",
+      "status": "allowed",
+      "serverHost": "ooo.fo",
+      "remoteCacheClearAt": 1796144469032,
+      "updatedAt": 1795576793903
+    },
+    {
+      "mac": "E8:35:59:A9:59:3E",
+      "status": "allowed",
+      "serverHost": "ooo.fo",
+      "remoteCacheClearAt": 1796144469032,
+      "updatedAt": 1795966222945
+    }
+  ]
 }
