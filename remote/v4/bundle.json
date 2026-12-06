@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1796569378490,
+  "updatedAt": 1796569402225,
   "filterOwnerHost": "ooo.fo",
   "filtersByServer": {
     "ooo.fo": {
@@ -5515,8 +5515,8 @@
             "id": "119",
             "name": "Filmes | Musica",
             "originalName": "Filmes | Musica",
-            "alias": "Musica",
-            "displayName": "Musica",
+            "alias": "Música",
+            "displayName": "Música",
             "hidden": false
           },
           {
@@ -5527,7 +5527,7 @@
             "originalName": "Filmes | Pedidos",
             "alias": "Pedidos",
             "displayName": "Pedidos",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 33,
@@ -6336,6 +6336,7 @@
       },
       "hiddenMovieCategories": [
         "Filmes | Lancamentos 2025",
+        "Pedidos",
         "XXX FILMES ADULTOS"
       ],
       "hiddenSeriesCategories": [],
@@ -6372,7 +6373,7 @@
         "Guerra",
         "Historia",
         "Misterio",
-        "Musica",
+        "Música",
         "Pedidos",
         "Religiosos",
         "Romance",
@@ -6471,7 +6472,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1796569378490,
+    "updatedAt": 1796569402225,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -6488,7 +6489,6 @@
       "logoPreset": "custom",
       "customLogoUrl": "https://i.ibb.co/fVyW0YLr/logo-i9player-1.png"
     },
-    "tmdbApiKey": "1f35cf648074790c261ed946a2c309a7",
     "otaPublicRepo": "inovecabo/i9-player-ota",
     "otaPublicBaseUrl": "https://raw.githubusercontent.com/inovecabo/i9-player-ota/main/remote/v4",
     "remoteCacheClearAt": 1796144469032
@@ -6504,7 +6504,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569378490,
+      "updatedAt": 1796569402225,
       "folders": {
         "movies": [
           {
@@ -8776,7 +8776,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796569378490,
+      "updatedAt": 1796569402225,
       "folders": {
         "movies": [
           {
@@ -9111,7 +9111,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569378490,
+      "updatedAt": 1796569402225,
       "folders": {
         "movies": [
           {
@@ -10058,7 +10058,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569378490,
+      "updatedAt": 1796569402225,
       "folders": {
         "movies": [
           {
@@ -11196,7 +11196,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796569378490,
+      "updatedAt": 1796569402225,
       "folders": {
         "movies": [
           {
@@ -11519,8 +11519,8 @@
             "id": "119",
             "name": "Filmes | Musica",
             "originalName": "Filmes | Musica",
-            "alias": "Musica",
-            "displayName": "Musica",
+            "alias": "Música",
+            "displayName": "Música",
             "hidden": false
           },
           {
@@ -11531,7 +11531,7 @@
             "originalName": "Filmes | Pedidos",
             "alias": "Pedidos",
             "displayName": "Pedidos",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 33,
