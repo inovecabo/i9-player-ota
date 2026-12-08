@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796696098263,
+  "updatedAt": 1796696325825,
   "appName": "i9 Player",
   "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
   "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -20,6 +20,6 @@
   "tmdbApiKey": "1f35cf648074790c261ed946a2c309a7",
   "otaPublicRepo": "inovecabo/i9-player-ota",
   "otaPublicBaseUrl": "https://raw.githubusercontent.com/inovecabo/i9-player-ota/main/remote/v4",
-  "defaultServerUrl": "http://gboom.sbs",
+  "defaultServerUrl": "http://onez1.site",
   "remoteCacheClearAt": 1796144469032
 }
