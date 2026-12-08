@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1796696325825,
+  "updatedAt": 1796696660729,
   "filterOwnerHost": "onez1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -4525,15 +4525,6 @@
         "series": [
           {
             "order": 0,
-            "key": "f_yefkfb7zhk",
-            "name": "〽️ Star Plus",
-            "originalName": "〽️ Star Plus",
-            "alias": "Star Plus",
-            "displayName": "Star Plus",
-            "hidden": false
-          },
-          {
-            "order": 1,
             "key": "f_le1i1p7zhk",
             "name": "〽️ Amazon Prime Video",
             "originalName": "〽️ Amazon Prime Video",
@@ -4542,61 +4533,36 @@
             "hidden": false
           },
           {
-            "order": 2,
-            "key": "f_i5iia97zhk",
-            "name": "〽️ AMC Plus",
-            "originalName": "〽️ AMC Plus",
-            "alias": "AMC Plus",
-            "displayName": "AMC Plus",
-            "hidden": false
-          },
-          {
-            "order": 3,
+            "order": 1,
             "key": "f_pc6ie27zhk",
             "name": "〽️ Apple TV Plus",
             "originalName": "〽️ Apple TV Plus",
-            "alias": "Apple TV Plus",
-            "displayName": "Apple TV Plus",
+            "alias": "Apple TV",
+            "displayName": "Apple TV",
             "hidden": false
           },
           {
-            "order": 4,
-            "key": "f_e99z7v7zhk",
-            "name": "〽️ Brasil Paralelo",
-            "originalName": "〽️ Brasil Paralelo",
-            "alias": "Brasil Paralelo",
-            "displayName": "Brasil Paralelo",
-            "hidden": false
-          },
-          {
-            "order": 5,
-            "key": "f_uprqni7zhk",
-            "name": "〽️ Claro video",
-            "originalName": "〽️ Claro video",
-            "alias": "Claro video",
-            "displayName": "Claro video",
-            "hidden": false
-          },
-          {
-            "order": 6,
+            "order": 2,
             "key": "f_5s0lmy7zhk",
             "name": "〽️ Crunchyroll",
             "originalName": "〽️ Crunchyroll",
             "alias": "Crunchyroll",
             "displayName": "Crunchyroll",
-            "hidden": false
+            "hidden": false,
+            "mergedGroupId": "grp_fiett5pono"
           },
           {
-            "order": 7,
-            "key": "f_hc6m9t7zhk",
-            "name": "〽️ DirecTV",
-            "originalName": "〽️ DirecTV",
-            "alias": "DirecTV",
-            "displayName": "DirecTV",
-            "hidden": false
+            "order": 3,
+            "key": "f_g3xc3w7zhk",
+            "name": "〽️ Funimation Now",
+            "originalName": "〽️ Funimation Now",
+            "alias": "Crunchyroll",
+            "displayName": "Crunchyroll",
+            "hidden": false,
+            "mergedGroupId": "grp_fiett5pono"
           },
           {
-            "order": 8,
+            "order": 4,
             "key": "f_i90zd97zhk",
             "name": "〽️ Discovery Plus",
             "originalName": "〽️ Discovery Plus",
@@ -4605,7 +4571,7 @@
             "hidden": false
           },
           {
-            "order": 9,
+            "order": 5,
             "key": "f_l64tar7zhk",
             "name": "〽️ Disney Plus",
             "originalName": "〽️ Disney Plus",
@@ -4614,25 +4580,7 @@
             "hidden": false
           },
           {
-            "order": 10,
-            "key": "f_g4t41t7zhk",
-            "name": "〽️ Dorama",
-            "originalName": "〽️ Dorama",
-            "alias": "Dorama",
-            "displayName": "Dorama",
-            "hidden": false
-          },
-          {
-            "order": 11,
-            "key": "f_g3xc3w7zhk",
-            "name": "〽️ Funimation Now",
-            "originalName": "〽️ Funimation Now",
-            "alias": "Funimation Now",
-            "displayName": "Funimation Now",
-            "hidden": false
-          },
-          {
-            "order": 12,
+            "order": 6,
             "key": "f_1j3gpp7zhk",
             "name": "〽️ Globoplay",
             "originalName": "〽️ Globoplay",
@@ -4641,16 +4589,7 @@
             "hidden": false
           },
           {
-            "order": 13,
-            "key": "f_lfu6ye7zhk",
-            "name": "〽️ Legendadas",
-            "originalName": "〽️ Legendadas",
-            "alias": "Legendadas",
-            "displayName": "Legendadas",
-            "hidden": false
-          },
-          {
-            "order": 14,
+            "order": 7,
             "key": "f_occonz7zhk",
             "name": "〽️ Lionsgate",
             "originalName": "〽️ Lionsgate",
@@ -4659,12 +4598,75 @@
             "hidden": false
           },
           {
-            "order": 15,
+            "order": 8,
             "key": "f_hn877i7zhk",
             "name": "〽️ Max",
             "originalName": "〽️ Max",
-            "alias": "Max",
-            "displayName": "Max",
+            "alias": "HBO Max",
+            "displayName": "HBO Max",
+            "hidden": false
+          },
+          {
+            "order": 9,
+            "key": "f_4nph0y7zhk",
+            "name": "〽️ Netflix",
+            "originalName": "〽️ Netflix",
+            "alias": "Netflix",
+            "displayName": "Netflix",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_j71bs77zhk",
+            "name": "〽️ Paramount",
+            "originalName": "〽️ Paramount",
+            "alias": "Paramount",
+            "displayName": "Paramount",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_h7kvis7zhk",
+            "name": "〽️ PlutoTV",
+            "originalName": "〽️ PlutoTV",
+            "alias": "PlutoTV",
+            "displayName": "PlutoTV",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_yefkfb7zhk",
+            "name": "〽️ Star Plus",
+            "originalName": "〽️ Star Plus",
+            "alias": "Star Plus",
+            "displayName": "Star Plus",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_i5iia97zhk",
+            "name": "〽️ AMC Plus",
+            "originalName": "〽️ AMC Plus",
+            "alias": "AMC Plus",
+            "displayName": "AMC Plus",
+            "hidden": true
+          },
+          {
+            "order": 14,
+            "key": "f_e99z7v7zhk",
+            "name": "〽️ Brasil Paralelo",
+            "originalName": "〽️ Brasil Paralelo",
+            "alias": "Brasil Paralelo",
+            "displayName": "Brasil Paralelo",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_g4t41t7zhk",
+            "name": "〽️ Dorama",
+            "originalName": "〽️ Dorama",
+            "alias": "Dorama",
+            "displayName": "Dorama",
             "hidden": false
           },
           {
@@ -4678,15 +4680,6 @@
           },
           {
             "order": 17,
-            "key": "f_4nph0y7zhk",
-            "name": "〽️ Netflix",
-            "originalName": "〽️ Netflix",
-            "alias": "Netflix",
-            "displayName": "Netflix",
-            "hidden": false
-          },
-          {
-            "order": 18,
             "key": "f_wd7otl7zhk",
             "name": "〽️ Novelas",
             "originalName": "〽️ Novelas",
@@ -4695,22 +4688,34 @@
             "hidden": false
           },
           {
+            "order": 18,
+            "key": "f_uprqni7zhk",
+            "name": "〽️ Claro video",
+            "originalName": "〽️ Claro video",
+            "alias": "Outras Produtoras",
+            "displayName": "Outras Produtoras",
+            "hidden": false,
+            "mergedGroupId": "grp_7gi6pjr5rh"
+          },
+          {
             "order": 19,
+            "key": "f_hc6m9t7zhk",
+            "name": "〽️ DirecTV",
+            "originalName": "〽️ DirecTV",
+            "alias": "Outras Produtoras",
+            "displayName": "Outras Produtoras",
+            "hidden": false,
+            "mergedGroupId": "grp_7gi6pjr5rh"
+          },
+          {
+            "order": 20,
             "key": "f_psliol7zhk",
             "name": "〽️ Outras Produtoras",
             "originalName": "〽️ Outras Produtoras",
             "alias": "Outras Produtoras",
             "displayName": "Outras Produtoras",
-            "hidden": false
-          },
-          {
-            "order": 20,
-            "key": "f_j71bs77zhk",
-            "name": "〽️ Paramount",
-            "originalName": "〽️ Paramount",
-            "alias": "Paramount",
-            "displayName": "Paramount",
-            "hidden": false
+            "hidden": false,
+            "mergedGroupId": "grp_7gi6pjr5rh"
           },
           {
             "order": 21,
@@ -4723,29 +4728,29 @@
           },
           {
             "order": 22,
-            "key": "f_h7kvis7zhk",
-            "name": "〽️ PlutoTV",
-            "originalName": "〽️ PlutoTV",
-            "alias": "PlutoTV",
-            "displayName": "PlutoTV",
-            "hidden": false
-          },
-          {
-            "order": 23,
             "key": "f_3398wt7zhk",
             "name": "〽️ SBT",
             "originalName": "〽️ SBT",
             "alias": "SBT",
             "displayName": "SBT",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 24,
+            "order": 23,
             "key": "f_an2osr7zhk",
             "name": "〽️ Turcas",
             "originalName": "〽️ Turcas",
             "alias": "Turcas",
             "displayName": "Turcas",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_lfu6ye7zhk",
+            "name": "〽️ Legendadas",
+            "originalName": "〽️ Legendadas",
+            "alias": "Legendadas",
+            "displayName": "Legendadas",
             "hidden": false
           }
         ],
@@ -5153,7 +5158,9 @@
         "Reels Shorts"
       ],
       "hiddenSeriesCategories": [
-        "Pedidos"
+        "AMC Plus",
+        "Pedidos",
+        "SBT"
       ],
       "hiddenLiveCategories": [],
       "orderedMovieCategories": [
@@ -5184,31 +5191,31 @@
         "Legendado"
       ],
       "orderedSeriesCategories": [
-        "Star Plus",
         "Amazon Prime Video",
-        "AMC Plus",
-        "Apple TV Plus",
-        "Brasil Paralelo",
-        "Claro video",
+        "Apple TV",
         "Crunchyroll",
-        "DirecTV",
+        "Crunchyroll",
         "Discovery Plus",
         "Disney Plus",
-        "Dorama",
-        "Funimation Now",
         "Globoplay",
-        "Legendadas",
         "Lionsgate",
-        "Max",
-        "Mexicanas",
+        "HBO Max",
         "Netflix",
+        "Paramount",
+        "PlutoTV",
+        "Star Plus",
+        "AMC Plus",
+        "Brasil Paralelo",
+        "Dorama",
+        "Mexicanas",
         "Novelas",
         "Outras Produtoras",
-        "Paramount",
+        "Outras Produtoras",
+        "Outras Produtoras",
         "Pedidos",
-        "PlutoTV",
         "SBT",
-        "Turcas"
+        "Turcas",
+        "Legendadas"
       ],
       "orderedLiveCategories": [
         "〽️ A FAZENDA",
@@ -5265,7 +5272,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1796696325825,
+    "updatedAt": 1796696660729,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -5299,7 +5306,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696325825,
+      "updatedAt": 1796696660729,
       "folders": {
         "movies": [
           {
@@ -7571,7 +7578,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796696325825,
+      "updatedAt": 1796696660729,
       "folders": {
         "movies": [
           {
@@ -7906,7 +7913,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696325825,
+      "updatedAt": 1796696660729,
       "folders": {
         "movies": [
           {
@@ -9175,7 +9182,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696325825,
+      "updatedAt": 1796696660729,
       "folders": {
         "movies": [
           {
@@ -9407,15 +9414,6 @@
         "series": [
           {
             "order": 0,
-            "key": "f_yefkfb7zhk",
-            "name": "〽️ Star Plus",
-            "originalName": "〽️ Star Plus",
-            "alias": "Star Plus",
-            "displayName": "Star Plus",
-            "hidden": false
-          },
-          {
-            "order": 1,
             "key": "f_le1i1p7zhk",
             "name": "〽️ Amazon Prime Video",
             "originalName": "〽️ Amazon Prime Video",
@@ -9424,61 +9422,36 @@
             "hidden": false
           },
           {
-            "order": 2,
-            "key": "f_i5iia97zhk",
-            "name": "〽️ AMC Plus",
-            "originalName": "〽️ AMC Plus",
-            "alias": "AMC Plus",
-            "displayName": "AMC Plus",
-            "hidden": false
-          },
-          {
-            "order": 3,
+            "order": 1,
             "key": "f_pc6ie27zhk",
             "name": "〽️ Apple TV Plus",
             "originalName": "〽️ Apple TV Plus",
-            "alias": "Apple TV Plus",
-            "displayName": "Apple TV Plus",
+            "alias": "Apple TV",
+            "displayName": "Apple TV",
             "hidden": false
           },
           {
-            "order": 4,
-            "key": "f_e99z7v7zhk",
-            "name": "〽️ Brasil Paralelo",
-            "originalName": "〽️ Brasil Paralelo",
-            "alias": "Brasil Paralelo",
-            "displayName": "Brasil Paralelo",
-            "hidden": false
-          },
-          {
-            "order": 5,
-            "key": "f_uprqni7zhk",
-            "name": "〽️ Claro video",
-            "originalName": "〽️ Claro video",
-            "alias": "Claro video",
-            "displayName": "Claro video",
-            "hidden": false
-          },
-          {
-            "order": 6,
+            "order": 2,
             "key": "f_5s0lmy7zhk",
             "name": "〽️ Crunchyroll",
             "originalName": "〽️ Crunchyroll",
             "alias": "Crunchyroll",
             "displayName": "Crunchyroll",
-            "hidden": false
+            "hidden": false,
+            "mergedGroupId": "grp_fiett5pono"
           },
           {
-            "order": 7,
-            "key": "f_hc6m9t7zhk",
-            "name": "〽️ DirecTV",
-            "originalName": "〽️ DirecTV",
-            "alias": "DirecTV",
-            "displayName": "DirecTV",
-            "hidden": false
+            "order": 3,
+            "key": "f_g3xc3w7zhk",
+            "name": "〽️ Funimation Now",
+            "originalName": "〽️ Funimation Now",
+            "alias": "Crunchyroll",
+            "displayName": "Crunchyroll",
+            "hidden": false,
+            "mergedGroupId": "grp_fiett5pono"
           },
           {
-            "order": 8,
+            "order": 4,
             "key": "f_i90zd97zhk",
             "name": "〽️ Discovery Plus",
             "originalName": "〽️ Discovery Plus",
@@ -9487,7 +9460,7 @@
             "hidden": false
           },
           {
-            "order": 9,
+            "order": 5,
             "key": "f_l64tar7zhk",
             "name": "〽️ Disney Plus",
             "originalName": "〽️ Disney Plus",
@@ -9496,25 +9469,7 @@
             "hidden": false
           },
           {
-            "order": 10,
-            "key": "f_g4t41t7zhk",
-            "name": "〽️ Dorama",
-            "originalName": "〽️ Dorama",
-            "alias": "Dorama",
-            "displayName": "Dorama",
-            "hidden": false
-          },
-          {
-            "order": 11,
-            "key": "f_g3xc3w7zhk",
-            "name": "〽️ Funimation Now",
-            "originalName": "〽️ Funimation Now",
-            "alias": "Funimation Now",
-            "displayName": "Funimation Now",
-            "hidden": false
-          },
-          {
-            "order": 12,
+            "order": 6,
             "key": "f_1j3gpp7zhk",
             "name": "〽️ Globoplay",
             "originalName": "〽️ Globoplay",
@@ -9523,16 +9478,7 @@
             "hidden": false
           },
           {
-            "order": 13,
-            "key": "f_lfu6ye7zhk",
-            "name": "〽️ Legendadas",
-            "originalName": "〽️ Legendadas",
-            "alias": "Legendadas",
-            "displayName": "Legendadas",
-            "hidden": false
-          },
-          {
-            "order": 14,
+            "order": 7,
             "key": "f_occonz7zhk",
             "name": "〽️ Lionsgate",
             "originalName": "〽️ Lionsgate",
@@ -9541,12 +9487,75 @@
             "hidden": false
           },
           {
-            "order": 15,
+            "order": 8,
             "key": "f_hn877i7zhk",
             "name": "〽️ Max",
             "originalName": "〽️ Max",
-            "alias": "Max",
-            "displayName": "Max",
+            "alias": "HBO Max",
+            "displayName": "HBO Max",
+            "hidden": false
+          },
+          {
+            "order": 9,
+            "key": "f_4nph0y7zhk",
+            "name": "〽️ Netflix",
+            "originalName": "〽️ Netflix",
+            "alias": "Netflix",
+            "displayName": "Netflix",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_j71bs77zhk",
+            "name": "〽️ Paramount",
+            "originalName": "〽️ Paramount",
+            "alias": "Paramount",
+            "displayName": "Paramount",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_h7kvis7zhk",
+            "name": "〽️ PlutoTV",
+            "originalName": "〽️ PlutoTV",
+            "alias": "PlutoTV",
+            "displayName": "PlutoTV",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_yefkfb7zhk",
+            "name": "〽️ Star Plus",
+            "originalName": "〽️ Star Plus",
+            "alias": "Star Plus",
+            "displayName": "Star Plus",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_i5iia97zhk",
+            "name": "〽️ AMC Plus",
+            "originalName": "〽️ AMC Plus",
+            "alias": "AMC Plus",
+            "displayName": "AMC Plus",
+            "hidden": true
+          },
+          {
+            "order": 14,
+            "key": "f_e99z7v7zhk",
+            "name": "〽️ Brasil Paralelo",
+            "originalName": "〽️ Brasil Paralelo",
+            "alias": "Brasil Paralelo",
+            "displayName": "Brasil Paralelo",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_g4t41t7zhk",
+            "name": "〽️ Dorama",
+            "originalName": "〽️ Dorama",
+            "alias": "Dorama",
+            "displayName": "Dorama",
             "hidden": false
           },
           {
@@ -9560,15 +9569,6 @@
           },
           {
             "order": 17,
-            "key": "f_4nph0y7zhk",
-            "name": "〽️ Netflix",
-            "originalName": "〽️ Netflix",
-            "alias": "Netflix",
-            "displayName": "Netflix",
-            "hidden": false
-          },
-          {
-            "order": 18,
             "key": "f_wd7otl7zhk",
             "name": "〽️ Novelas",
             "originalName": "〽️ Novelas",
@@ -9577,22 +9577,34 @@
             "hidden": false
           },
           {
+            "order": 18,
+            "key": "f_uprqni7zhk",
+            "name": "〽️ Claro video",
+            "originalName": "〽️ Claro video",
+            "alias": "Outras Produtoras",
+            "displayName": "Outras Produtoras",
+            "hidden": false,
+            "mergedGroupId": "grp_7gi6pjr5rh"
+          },
+          {
             "order": 19,
+            "key": "f_hc6m9t7zhk",
+            "name": "〽️ DirecTV",
+            "originalName": "〽️ DirecTV",
+            "alias": "Outras Produtoras",
+            "displayName": "Outras Produtoras",
+            "hidden": false,
+            "mergedGroupId": "grp_7gi6pjr5rh"
+          },
+          {
+            "order": 20,
             "key": "f_psliol7zhk",
             "name": "〽️ Outras Produtoras",
             "originalName": "〽️ Outras Produtoras",
             "alias": "Outras Produtoras",
             "displayName": "Outras Produtoras",
-            "hidden": false
-          },
-          {
-            "order": 20,
-            "key": "f_j71bs77zhk",
-            "name": "〽️ Paramount",
-            "originalName": "〽️ Paramount",
-            "alias": "Paramount",
-            "displayName": "Paramount",
-            "hidden": false
+            "hidden": false,
+            "mergedGroupId": "grp_7gi6pjr5rh"
           },
           {
             "order": 21,
@@ -9605,29 +9617,29 @@
           },
           {
             "order": 22,
-            "key": "f_h7kvis7zhk",
-            "name": "〽️ PlutoTV",
-            "originalName": "〽️ PlutoTV",
-            "alias": "PlutoTV",
-            "displayName": "PlutoTV",
-            "hidden": false
-          },
-          {
-            "order": 23,
             "key": "f_3398wt7zhk",
             "name": "〽️ SBT",
             "originalName": "〽️ SBT",
             "alias": "SBT",
             "displayName": "SBT",
-            "hidden": false
+            "hidden": true
           },
           {
-            "order": 24,
+            "order": 23,
             "key": "f_an2osr7zhk",
             "name": "〽️ Turcas",
             "originalName": "〽️ Turcas",
             "alias": "Turcas",
             "displayName": "Turcas",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_lfu6ye7zhk",
+            "name": "〽️ Legendadas",
+            "originalName": "〽️ Legendadas",
+            "alias": "Legendadas",
+            "displayName": "Legendadas",
             "hidden": false
           }
         ],
