@@ -1,13 +1,13 @@
 {
   "schema": 4,
-  "updatedAt": 1796612706607,
+  "updatedAt": 1796696098263,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
       "status": "allowed",
-      "serverHost": "gboom.sbs",
+      "serverHost": "onez1.site",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1796612068819
+      "updatedAt": 1796695904625
     },
     {
       "mac": "E8:35:59:A9:59:3E",
