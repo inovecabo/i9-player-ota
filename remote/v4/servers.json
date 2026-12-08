@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796696828512,
+  "updatedAt": 1796696871441,
   "filterOwnerHost": "onez1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -4298,6 +4298,15 @@
         "movies": [
           {
             "order": 0,
+            "key": "f_nwv72n7zhk",
+            "name": "〽️Lancamentos",
+            "originalName": "〽️Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
+            "hidden": false
+          },
+          {
+            "order": 1,
             "key": "f_ife08f7zhk",
             "name": "〽️ 4K",
             "originalName": "〽️ 4K",
@@ -4306,7 +4315,7 @@
             "hidden": true
           },
           {
-            "order": 1,
+            "order": 2,
             "key": "f_da3pq27zhk",
             "name": "〽️Acao",
             "originalName": "〽️Acao",
@@ -4315,7 +4324,7 @@
             "hidden": false
           },
           {
-            "order": 2,
+            "order": 3,
             "key": "f_tnfe1u7zhk",
             "name": "〽️Animacao",
             "originalName": "〽️Animacao",
@@ -4324,7 +4333,7 @@
             "hidden": false
           },
           {
-            "order": 3,
+            "order": 4,
             "key": "f_c9f1fk7zhk",
             "name": "〽️Aventura",
             "originalName": "〽️Aventura",
@@ -4333,7 +4342,7 @@
             "hidden": false
           },
           {
-            "order": 4,
+            "order": 5,
             "key": "f_x63mo67zhk",
             "name": "〽️Cinema",
             "originalName": "〽️Cinema",
@@ -4342,7 +4351,7 @@
             "hidden": true
           },
           {
-            "order": 5,
+            "order": 6,
             "key": "f_mhigvj7zhk",
             "name": "〽️Comedia",
             "originalName": "〽️Comedia",
@@ -4351,7 +4360,7 @@
             "hidden": false
           },
           {
-            "order": 6,
+            "order": 7,
             "key": "f_6641rd7zhk",
             "name": "〽️Crime",
             "originalName": "〽️Crime",
@@ -4360,7 +4369,7 @@
             "hidden": false
           },
           {
-            "order": 7,
+            "order": 8,
             "key": "f_hap9pr7zhk",
             "name": "〽️Drama",
             "originalName": "〽️Drama",
@@ -4369,7 +4378,7 @@
             "hidden": false
           },
           {
-            "order": 8,
+            "order": 9,
             "key": "f_tjz0mg7zhk",
             "name": "〽️ Dramas Curtos",
             "originalName": "〽️ Dramas Curtos",
@@ -4378,7 +4387,7 @@
             "hidden": true
           },
           {
-            "order": 9,
+            "order": 10,
             "key": "f_rryhpk7zhk",
             "name": "〽️ Família",
             "originalName": "〽️ Família",
@@ -4387,7 +4396,7 @@
             "hidden": false
           },
           {
-            "order": 10,
+            "order": 11,
             "key": "f_gc4aul7zhk",
             "name": "〽️Fantasia",
             "originalName": "〽️Fantasia",
@@ -4396,7 +4405,7 @@
             "hidden": false
           },
           {
-            "order": 11,
+            "order": 12,
             "key": "f_6omsoy7zhk",
             "name": "〽️Faroeste",
             "originalName": "〽️Faroeste",
@@ -4405,7 +4414,7 @@
             "hidden": false
           },
           {
-            "order": 12,
+            "order": 13,
             "key": "f_l40t027zhk",
             "name": "〽️Ficcao",
             "originalName": "〽️Ficcao",
@@ -4414,7 +4423,7 @@
             "hidden": false
           },
           {
-            "order": 13,
+            "order": 14,
             "key": "f_crw51r7zhk",
             "name": "〽️Guerra",
             "originalName": "〽️Guerra",
@@ -4423,21 +4432,12 @@
             "hidden": false
           },
           {
-            "order": 14,
+            "order": 15,
             "key": "f_arvcqh7zhk",
             "name": "〽️Infantis",
             "originalName": "〽️Infantis",
             "alias": "Infantil",
             "displayName": "Infantil",
-            "hidden": false
-          },
-          {
-            "order": 15,
-            "key": "f_nwv72n7zhk",
-            "name": "〽️Lancamentos",
-            "originalName": "〽️Lancamentos",
-            "alias": "Lançamentos",
-            "displayName": "Lançamentos",
             "hidden": false
           },
           {
@@ -5196,6 +5196,7 @@
         "〽️  24H ANIMES"
       ],
       "orderedMovieCategories": [
+        "Lançamentos",
         "4K",
         "Ação",
         "Animação",
@@ -5211,7 +5212,6 @@
         "Ficção",
         "Guerra",
         "Infantil",
-        "Lançamentos",
         "Nacional",
         "Natalino",
         "Pedidos",
@@ -5313,7 +5313,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696828512,
+      "updatedAt": 1796696871441,
       "folders": {
         "movies": [
           {
@@ -7585,7 +7585,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796696828512,
+      "updatedAt": 1796696871441,
       "folders": {
         "movies": [
           {
@@ -7920,7 +7920,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696828512,
+      "updatedAt": 1796696871441,
       "folders": {
         "movies": [
           {
@@ -9189,11 +9189,20 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696828512,
+      "updatedAt": 1796696871441,
       "folders": {
         "movies": [
           {
             "order": 0,
+            "key": "f_nwv72n7zhk",
+            "name": "〽️Lancamentos",
+            "originalName": "〽️Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
+            "hidden": false
+          },
+          {
+            "order": 1,
             "key": "f_ife08f7zhk",
             "name": "〽️ 4K",
             "originalName": "〽️ 4K",
@@ -9202,7 +9211,7 @@
             "hidden": true
           },
           {
-            "order": 1,
+            "order": 2,
             "key": "f_da3pq27zhk",
             "name": "〽️Acao",
             "originalName": "〽️Acao",
@@ -9211,7 +9220,7 @@
             "hidden": false
           },
           {
-            "order": 2,
+            "order": 3,
             "key": "f_tnfe1u7zhk",
             "name": "〽️Animacao",
             "originalName": "〽️Animacao",
@@ -9220,7 +9229,7 @@
             "hidden": false
           },
           {
-            "order": 3,
+            "order": 4,
             "key": "f_c9f1fk7zhk",
             "name": "〽️Aventura",
             "originalName": "〽️Aventura",
@@ -9229,7 +9238,7 @@
             "hidden": false
           },
           {
-            "order": 4,
+            "order": 5,
             "key": "f_x63mo67zhk",
             "name": "〽️Cinema",
             "originalName": "〽️Cinema",
@@ -9238,7 +9247,7 @@
             "hidden": true
           },
           {
-            "order": 5,
+            "order": 6,
             "key": "f_mhigvj7zhk",
             "name": "〽️Comedia",
             "originalName": "〽️Comedia",
@@ -9247,7 +9256,7 @@
             "hidden": false
           },
           {
-            "order": 6,
+            "order": 7,
             "key": "f_6641rd7zhk",
             "name": "〽️Crime",
             "originalName": "〽️Crime",
@@ -9256,7 +9265,7 @@
             "hidden": false
           },
           {
-            "order": 7,
+            "order": 8,
             "key": "f_hap9pr7zhk",
             "name": "〽️Drama",
             "originalName": "〽️Drama",
@@ -9265,7 +9274,7 @@
             "hidden": false
           },
           {
-            "order": 8,
+            "order": 9,
             "key": "f_tjz0mg7zhk",
             "name": "〽️ Dramas Curtos",
             "originalName": "〽️ Dramas Curtos",
@@ -9274,7 +9283,7 @@
             "hidden": true
           },
           {
-            "order": 9,
+            "order": 10,
             "key": "f_rryhpk7zhk",
             "name": "〽️ Família",
             "originalName": "〽️ Família",
@@ -9283,7 +9292,7 @@
             "hidden": false
           },
           {
-            "order": 10,
+            "order": 11,
             "key": "f_gc4aul7zhk",
             "name": "〽️Fantasia",
             "originalName": "〽️Fantasia",
@@ -9292,7 +9301,7 @@
             "hidden": false
           },
           {
-            "order": 11,
+            "order": 12,
             "key": "f_6omsoy7zhk",
             "name": "〽️Faroeste",
             "originalName": "〽️Faroeste",
@@ -9301,7 +9310,7 @@
             "hidden": false
           },
           {
-            "order": 12,
+            "order": 13,
             "key": "f_l40t027zhk",
             "name": "〽️Ficcao",
             "originalName": "〽️Ficcao",
@@ -9310,7 +9319,7 @@
             "hidden": false
           },
           {
-            "order": 13,
+            "order": 14,
             "key": "f_crw51r7zhk",
             "name": "〽️Guerra",
             "originalName": "〽️Guerra",
@@ -9319,21 +9328,12 @@
             "hidden": false
           },
           {
-            "order": 14,
+            "order": 15,
             "key": "f_arvcqh7zhk",
             "name": "〽️Infantis",
             "originalName": "〽️Infantis",
             "alias": "Infantil",
             "displayName": "Infantil",
-            "hidden": false
-          },
-          {
-            "order": 15,
-            "key": "f_nwv72n7zhk",
-            "name": "〽️Lancamentos",
-            "originalName": "〽️Lancamentos",
-            "alias": "Lançamentos",
-            "displayName": "Lançamentos",
             "hidden": false
           },
           {
