@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796696660729,
+  "updatedAt": 1796696773945,
   "filterOwnerHost": "onez1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -4769,18 +4769,10 @@
             "name": "〽️ 4K",
             "originalName": "〽️ 4K",
             "displayName": "〽️ 4K",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 2,
-            "key": "f_lumw1p7zhk",
-            "name": "〽️ GLOBOS",
-            "originalName": "〽️ GLOBOS",
-            "displayName": "〽️ GLOBOS",
-            "hidden": false
-          },
-          {
-            "order": 3,
             "key": "f_t3v24l7zhk",
             "name": "〽️ ABERTOS",
             "originalName": "〽️ ABERTOS",
@@ -4788,19 +4780,28 @@
             "hidden": false
           },
           {
-            "order": 4,
-            "key": "f_7care77zhk",
-            "name": "〽️ RECORD",
-            "originalName": "〽️ RECORD",
-            "displayName": "〽️ RECORD",
-            "hidden": false
-          },
-          {
-            "order": 5,
+            "order": 3,
             "key": "f_kydrju7zhk",
             "name": "〽️ BAND",
             "originalName": "〽️ BAND",
             "displayName": "〽️ BAND",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_lumw1p7zhk",
+            "name": "〽️ GLOBOS",
+            "originalName": "〽️ GLOBOS",
+            "alias": "〽️ GLOBO",
+            "displayName": "〽️ GLOBO",
+            "hidden": false
+          },
+          {
+            "order": 5,
+            "key": "f_7care77zhk",
+            "name": "〽️ RECORD",
+            "originalName": "〽️ RECORD",
+            "displayName": "〽️ RECORD",
             "hidden": false
           },
           {
@@ -4840,31 +4841,37 @@
             "key": "f_7zmf1g7zhk",
             "name": "〽️ FILMES & SÉRIES",
             "originalName": "〽️ FILMES & SÉRIES",
+            "alias": "〽️ FILMES & SÉRIES",
             "displayName": "〽️ FILMES & SÉRIES",
-            "hidden": false
+            "hidden": false,
+            "mergedGroupId": "grp_g84tx3v29p"
           },
           {
             "order": 11,
+            "key": "f_u3i07d7zhk",
+            "name": "〽️  TELECINE",
+            "originalName": "〽️  TELECINE",
+            "alias": "〽️ FILMES & SÉRIES",
+            "displayName": "〽️ FILMES & SÉRIES",
+            "hidden": false,
+            "mergedGroupId": "grp_g84tx3v29p"
+          },
+          {
+            "order": 12,
+            "key": "f_2wemib7zhk",
+            "name": "〽️ HBO",
+            "originalName": "〽️ HBO",
+            "alias": "〽️ FILMES & SÉRIES",
+            "displayName": "〽️ FILMES & SÉRIES",
+            "hidden": false,
+            "mergedGroupId": "grp_g84tx3v29p"
+          },
+          {
+            "order": 13,
             "key": "f_vxqfde7zhk",
             "name": "〽️ DOCUMENTARIOS",
             "originalName": "〽️ DOCUMENTARIOS",
             "displayName": "〽️ DOCUMENTARIOS",
-            "hidden": false
-          },
-          {
-            "order": 12,
-            "key": "f_u3i07d7zhk",
-            "name": "〽️  TELECINE",
-            "originalName": "〽️  TELECINE",
-            "displayName": "〽️  TELECINE",
-            "hidden": false
-          },
-          {
-            "order": 13,
-            "key": "f_2wemib7zhk",
-            "name": "〽️ HBO",
-            "originalName": "〽️ HBO",
-            "displayName": "〽️ HBO",
             "hidden": false
           },
           {
@@ -4913,7 +4920,7 @@
             "name": "〽️ X SPORTS ⚽",
             "originalName": "〽️ X SPORTS ⚽",
             "displayName": "〽️ X SPORTS ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 20,
@@ -4921,7 +4928,7 @@
             "name": "〽️ GE TV ⚽",
             "originalName": "〽️ GE TV ⚽",
             "displayName": "〽️ GE TV ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 21,
@@ -4937,7 +4944,7 @@
             "name": "〽️ GOAT ⚽",
             "originalName": "〽️ GOAT ⚽",
             "displayName": "〽️ GOAT ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 23,
@@ -4977,7 +4984,7 @@
             "name": "〽️ CAZÉ TV ⚽",
             "originalName": "〽️ CAZÉ TV ⚽",
             "displayName": "〽️ CAZÉ TV ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 28,
@@ -4985,7 +4992,7 @@
             "name": "〽️ SPORTYNET ⚽",
             "originalName": "〽️ SPORTYNET ⚽",
             "displayName": "〽️ SPORTYNET ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 29,
@@ -5009,7 +5016,7 @@
             "name": "〽️ GLOBOPLAY",
             "originalName": "〽️ GLOBOPLAY",
             "displayName": "〽️ GLOBOPLAY",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 32,
@@ -5017,7 +5024,7 @@
             "name": "〽️ RUNTIME",
             "originalName": "〽️ RUNTIME",
             "displayName": "〽️ RUNTIME",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 33,
@@ -5025,7 +5032,7 @@
             "name": "〽️ PORTUGAL",
             "originalName": "〽️ PORTUGAL",
             "displayName": "〽️ PORTUGAL",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 34,
@@ -5033,7 +5040,7 @@
             "name": "〽️ ARGENTINA",
             "originalName": "〽️ ARGENTINA",
             "displayName": "〽️ ARGENTINA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 35,
@@ -5041,7 +5048,7 @@
             "name": "〽️ PARAGUAI",
             "originalName": "〽️ PARAGUAI",
             "displayName": "〽️ PARAGUAI",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 36,
@@ -5049,7 +5056,7 @@
             "name": "〽️ VENEZUELA",
             "originalName": "〽️ VENEZUELA",
             "displayName": "〽️ VENEZUELA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 37,
@@ -5057,7 +5064,7 @@
             "name": "〽️ COLOMBIA",
             "originalName": "〽️ COLOMBIA",
             "displayName": "〽️ COLOMBIA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 38,
@@ -5065,7 +5072,7 @@
             "name": "〽️ BOLIVIA",
             "originalName": "〽️ BOLIVIA",
             "displayName": "〽️ BOLIVIA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 39,
@@ -5073,7 +5080,7 @@
             "name": "〽️ ESTADOS UNIDOS",
             "originalName": "〽️ ESTADOS UNIDOS",
             "displayName": "〽️ ESTADOS UNIDOS",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 40,
@@ -5081,7 +5088,7 @@
             "name": "〽️ EQUADOR",
             "originalName": "〽️ EQUADOR",
             "displayName": "〽️ EQUADOR",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 41,
@@ -5089,7 +5096,7 @@
             "name": "〽️ CHILE",
             "originalName": "〽️ CHILE",
             "displayName": "〽️ CHILE",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 42,
@@ -5097,7 +5104,7 @@
             "name": "〽️ 24H MUSICAS",
             "originalName": "〽️ 24H MUSICAS",
             "displayName": "〽️ 24H MUSICAS",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 43,
@@ -5105,7 +5112,7 @@
             "name": "〽️ 24H CHAVES",
             "originalName": "〽️ 24H CHAVES",
             "displayName": "〽️ 24H CHAVES",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 44,
@@ -5113,7 +5120,7 @@
             "name": "〽️ 24H LOUVOR",
             "originalName": "〽️ 24H LOUVOR",
             "displayName": "〽️ 24H LOUVOR",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 45,
@@ -5121,7 +5128,7 @@
             "name": "〽️  24H UFC",
             "originalName": "〽️  24H UFC",
             "displayName": "〽️  24H UFC",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 46,
@@ -5129,7 +5136,7 @@
             "name": "〽️  24H DESENHOS",
             "originalName": "〽️  24H DESENHOS",
             "displayName": "〽️  24H DESENHOS",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 47,
@@ -5137,7 +5144,7 @@
             "name": "〽️ 24H SÉRIES",
             "originalName": "〽️ 24H SÉRIES",
             "displayName": "〽️ 24H SÉRIES",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 48,
@@ -5145,7 +5152,7 @@
             "name": "〽️  24H ANIMES",
             "originalName": "〽️  24H ANIMES",
             "displayName": "〽️  24H ANIMES",
-            "hidden": false
+            "hidden": true
           }
         ]
       },
@@ -5162,7 +5169,32 @@
         "Pedidos",
         "SBT"
       ],
-      "hiddenLiveCategories": [],
+      "hiddenLiveCategories": [
+        "〽️ 4K",
+        "〽️ X SPORTS ⚽",
+        "〽️ GE TV ⚽",
+        "〽️ GOAT ⚽",
+        "〽️ CAZÉ TV ⚽",
+        "〽️ SPORTYNET ⚽",
+        "〽️ GLOBOPLAY",
+        "〽️ RUNTIME",
+        "〽️ PORTUGAL",
+        "〽️ ARGENTINA",
+        "〽️ PARAGUAI",
+        "〽️ VENEZUELA",
+        "〽️ COLOMBIA",
+        "〽️ BOLIVIA",
+        "〽️ ESTADOS UNIDOS",
+        "〽️ EQUADOR",
+        "〽️ CHILE",
+        "〽️ 24H MUSICAS",
+        "〽️ 24H CHAVES",
+        "〽️ 24H LOUVOR",
+        "〽️  24H UFC",
+        "〽️  24H DESENHOS",
+        "〽️ 24H SÉRIES",
+        "〽️  24H ANIMES"
+      ],
       "orderedMovieCategories": [
         "4K",
         "Ação",
@@ -5220,18 +5252,18 @@
       "orderedLiveCategories": [
         "〽️ A FAZENDA",
         "〽️ 4K",
-        "〽️ GLOBOS",
         "〽️ ABERTOS",
-        "〽️ RECORD",
         "〽️ BAND",
+        "〽️ GLOBO",
+        "〽️ RECORD",
         "〽️ SBT",
         "〽️ NOTICIAS",
         "〽️ RELIGIOSOS",
         "〽️ DISCOVERY",
         "〽️ FILMES & SÉRIES",
+        "〽️ FILMES & SÉRIES",
+        "〽️ FILMES & SÉRIES",
         "〽️ DOCUMENTARIOS",
-        "〽️  TELECINE",
-        "〽️ HBO",
         "〽️ VARIEDADES",
         "〽️ INFANTIL",
         "〽️ ESPORTES ⚽",
@@ -5281,7 +5313,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696660729,
+      "updatedAt": 1796696773945,
       "folders": {
         "movies": [
           {
@@ -7553,7 +7585,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796696660729,
+      "updatedAt": 1796696773945,
       "folders": {
         "movies": [
           {
@@ -7888,7 +7920,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696660729,
+      "updatedAt": 1796696773945,
       "folders": {
         "movies": [
           {
@@ -9157,7 +9189,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696660729,
+      "updatedAt": 1796696773945,
       "folders": {
         "movies": [
           {
@@ -9633,18 +9665,10 @@
             "name": "〽️ 4K",
             "originalName": "〽️ 4K",
             "displayName": "〽️ 4K",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 2,
-            "key": "f_lumw1p7zhk",
-            "name": "〽️ GLOBOS",
-            "originalName": "〽️ GLOBOS",
-            "displayName": "〽️ GLOBOS",
-            "hidden": false
-          },
-          {
-            "order": 3,
             "key": "f_t3v24l7zhk",
             "name": "〽️ ABERTOS",
             "originalName": "〽️ ABERTOS",
@@ -9652,19 +9676,28 @@
             "hidden": false
           },
           {
-            "order": 4,
-            "key": "f_7care77zhk",
-            "name": "〽️ RECORD",
-            "originalName": "〽️ RECORD",
-            "displayName": "〽️ RECORD",
-            "hidden": false
-          },
-          {
-            "order": 5,
+            "order": 3,
             "key": "f_kydrju7zhk",
             "name": "〽️ BAND",
             "originalName": "〽️ BAND",
             "displayName": "〽️ BAND",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_lumw1p7zhk",
+            "name": "〽️ GLOBOS",
+            "originalName": "〽️ GLOBOS",
+            "alias": "〽️ GLOBO",
+            "displayName": "〽️ GLOBO",
+            "hidden": false
+          },
+          {
+            "order": 5,
+            "key": "f_7care77zhk",
+            "name": "〽️ RECORD",
+            "originalName": "〽️ RECORD",
+            "displayName": "〽️ RECORD",
             "hidden": false
           },
           {
@@ -9704,31 +9737,37 @@
             "key": "f_7zmf1g7zhk",
             "name": "〽️ FILMES & SÉRIES",
             "originalName": "〽️ FILMES & SÉRIES",
+            "alias": "〽️ FILMES & SÉRIES",
             "displayName": "〽️ FILMES & SÉRIES",
-            "hidden": false
+            "hidden": false,
+            "mergedGroupId": "grp_g84tx3v29p"
           },
           {
             "order": 11,
+            "key": "f_u3i07d7zhk",
+            "name": "〽️  TELECINE",
+            "originalName": "〽️  TELECINE",
+            "alias": "〽️ FILMES & SÉRIES",
+            "displayName": "〽️ FILMES & SÉRIES",
+            "hidden": false,
+            "mergedGroupId": "grp_g84tx3v29p"
+          },
+          {
+            "order": 12,
+            "key": "f_2wemib7zhk",
+            "name": "〽️ HBO",
+            "originalName": "〽️ HBO",
+            "alias": "〽️ FILMES & SÉRIES",
+            "displayName": "〽️ FILMES & SÉRIES",
+            "hidden": false,
+            "mergedGroupId": "grp_g84tx3v29p"
+          },
+          {
+            "order": 13,
             "key": "f_vxqfde7zhk",
             "name": "〽️ DOCUMENTARIOS",
             "originalName": "〽️ DOCUMENTARIOS",
             "displayName": "〽️ DOCUMENTARIOS",
-            "hidden": false
-          },
-          {
-            "order": 12,
-            "key": "f_u3i07d7zhk",
-            "name": "〽️  TELECINE",
-            "originalName": "〽️  TELECINE",
-            "displayName": "〽️  TELECINE",
-            "hidden": false
-          },
-          {
-            "order": 13,
-            "key": "f_2wemib7zhk",
-            "name": "〽️ HBO",
-            "originalName": "〽️ HBO",
-            "displayName": "〽️ HBO",
             "hidden": false
           },
           {
@@ -9777,7 +9816,7 @@
             "name": "〽️ X SPORTS ⚽",
             "originalName": "〽️ X SPORTS ⚽",
             "displayName": "〽️ X SPORTS ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 20,
@@ -9785,7 +9824,7 @@
             "name": "〽️ GE TV ⚽",
             "originalName": "〽️ GE TV ⚽",
             "displayName": "〽️ GE TV ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 21,
@@ -9801,7 +9840,7 @@
             "name": "〽️ GOAT ⚽",
             "originalName": "〽️ GOAT ⚽",
             "displayName": "〽️ GOAT ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 23,
@@ -9841,7 +9880,7 @@
             "name": "〽️ CAZÉ TV ⚽",
             "originalName": "〽️ CAZÉ TV ⚽",
             "displayName": "〽️ CAZÉ TV ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 28,
@@ -9849,7 +9888,7 @@
             "name": "〽️ SPORTYNET ⚽",
             "originalName": "〽️ SPORTYNET ⚽",
             "displayName": "〽️ SPORTYNET ⚽",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 29,
@@ -9873,7 +9912,7 @@
             "name": "〽️ GLOBOPLAY",
             "originalName": "〽️ GLOBOPLAY",
             "displayName": "〽️ GLOBOPLAY",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 32,
@@ -9881,7 +9920,7 @@
             "name": "〽️ RUNTIME",
             "originalName": "〽️ RUNTIME",
             "displayName": "〽️ RUNTIME",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 33,
@@ -9889,7 +9928,7 @@
             "name": "〽️ PORTUGAL",
             "originalName": "〽️ PORTUGAL",
             "displayName": "〽️ PORTUGAL",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 34,
@@ -9897,7 +9936,7 @@
             "name": "〽️ ARGENTINA",
             "originalName": "〽️ ARGENTINA",
             "displayName": "〽️ ARGENTINA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 35,
@@ -9905,7 +9944,7 @@
             "name": "〽️ PARAGUAI",
             "originalName": "〽️ PARAGUAI",
             "displayName": "〽️ PARAGUAI",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 36,
@@ -9913,7 +9952,7 @@
             "name": "〽️ VENEZUELA",
             "originalName": "〽️ VENEZUELA",
             "displayName": "〽️ VENEZUELA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 37,
@@ -9921,7 +9960,7 @@
             "name": "〽️ COLOMBIA",
             "originalName": "〽️ COLOMBIA",
             "displayName": "〽️ COLOMBIA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 38,
@@ -9929,7 +9968,7 @@
             "name": "〽️ BOLIVIA",
             "originalName": "〽️ BOLIVIA",
             "displayName": "〽️ BOLIVIA",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 39,
@@ -9937,7 +9976,7 @@
             "name": "〽️ ESTADOS UNIDOS",
             "originalName": "〽️ ESTADOS UNIDOS",
             "displayName": "〽️ ESTADOS UNIDOS",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 40,
@@ -9945,7 +9984,7 @@
             "name": "〽️ EQUADOR",
             "originalName": "〽️ EQUADOR",
             "displayName": "〽️ EQUADOR",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 41,
@@ -9953,7 +9992,7 @@
             "name": "〽️ CHILE",
             "originalName": "〽️ CHILE",
             "displayName": "〽️ CHILE",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 42,
@@ -9961,7 +10000,7 @@
             "name": "〽️ 24H MUSICAS",
             "originalName": "〽️ 24H MUSICAS",
             "displayName": "〽️ 24H MUSICAS",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 43,
@@ -9969,7 +10008,7 @@
             "name": "〽️ 24H CHAVES",
             "originalName": "〽️ 24H CHAVES",
             "displayName": "〽️ 24H CHAVES",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 44,
@@ -9977,7 +10016,7 @@
             "name": "〽️ 24H LOUVOR",
             "originalName": "〽️ 24H LOUVOR",
             "displayName": "〽️ 24H LOUVOR",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 45,
@@ -9985,7 +10024,7 @@
             "name": "〽️  24H UFC",
             "originalName": "〽️  24H UFC",
             "displayName": "〽️  24H UFC",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 46,
@@ -9993,7 +10032,7 @@
             "name": "〽️  24H DESENHOS",
             "originalName": "〽️  24H DESENHOS",
             "displayName": "〽️  24H DESENHOS",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 47,
@@ -10001,7 +10040,7 @@
             "name": "〽️ 24H SÉRIES",
             "originalName": "〽️ 24H SÉRIES",
             "displayName": "〽️ 24H SÉRIES",
-            "hidden": false
+            "hidden": true
           },
           {
             "order": 48,
@@ -10009,7 +10048,7 @@
             "name": "〽️  24H ANIMES",
             "originalName": "〽️  24H ANIMES",
             "displayName": "〽️  24H ANIMES",
-            "hidden": false
+            "hidden": true
           }
         ]
       }
