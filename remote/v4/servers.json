@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796696773945,
+  "updatedAt": 1796696828512,
   "filterOwnerHost": "onez1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -4575,8 +4575,8 @@
             "key": "f_l64tar7zhk",
             "name": "〽️ Disney Plus",
             "originalName": "〽️ Disney Plus",
-            "alias": "Disney Plus",
-            "displayName": "Disney Plus",
+            "alias": "Disney+",
+            "displayName": "Disney+",
             "hidden": false
           },
           {
@@ -5228,7 +5228,7 @@
         "Crunchyroll",
         "Crunchyroll",
         "Discovery Plus",
-        "Disney Plus",
+        "Disney+",
         "Globoplay",
         "Lionsgate",
         "HBO Max",
@@ -5313,7 +5313,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696773945,
+      "updatedAt": 1796696828512,
       "folders": {
         "movies": [
           {
@@ -7585,7 +7585,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796696773945,
+      "updatedAt": 1796696828512,
       "folders": {
         "movies": [
           {
@@ -7920,7 +7920,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696773945,
+      "updatedAt": 1796696828512,
       "folders": {
         "movies": [
           {
@@ -9189,7 +9189,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796696773945,
+      "updatedAt": 1796696828512,
       "folders": {
         "movies": [
           {
@@ -9471,8 +9471,8 @@
             "key": "f_l64tar7zhk",
             "name": "〽️ Disney Plus",
             "originalName": "〽️ Disney Plus",
-            "alias": "Disney Plus",
-            "displayName": "Disney Plus",
+            "alias": "Disney+",
+            "displayName": "Disney+",
             "hidden": false
           },
           {
