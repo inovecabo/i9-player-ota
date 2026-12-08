@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796612706607,
+  "updatedAt": 1796696098263,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -4288,6 +4288,952 @@
         "Variedades",
         "Canais | Jogos do Dia"
       ]
+    },
+    "onez1.site": {
+      "serverId": "srv_u3yc2f7zhk",
+      "host": "onez1.site",
+      "name": "onez1.site",
+      "enabled": true,
+      "folders": {
+        "movies": [
+          {
+            "order": 0,
+            "key": "f_ife08f7zhk",
+            "name": "〽️ 4K",
+            "originalName": "〽️ 4K",
+            "alias": "4K",
+            "displayName": "4K",
+            "hidden": true
+          },
+          {
+            "order": 1,
+            "key": "f_da3pq27zhk",
+            "name": "〽️Acao",
+            "originalName": "〽️Acao",
+            "alias": "Ação",
+            "displayName": "Ação",
+            "hidden": false
+          },
+          {
+            "order": 2,
+            "key": "f_tnfe1u7zhk",
+            "name": "〽️Animacao",
+            "originalName": "〽️Animacao",
+            "alias": "Animação",
+            "displayName": "Animação",
+            "hidden": false
+          },
+          {
+            "order": 3,
+            "key": "f_c9f1fk7zhk",
+            "name": "〽️Aventura",
+            "originalName": "〽️Aventura",
+            "alias": "Aventura",
+            "displayName": "Aventura",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_x63mo67zhk",
+            "name": "〽️Cinema",
+            "originalName": "〽️Cinema",
+            "alias": "Cinema",
+            "displayName": "Cinema",
+            "hidden": true
+          },
+          {
+            "order": 5,
+            "key": "f_mhigvj7zhk",
+            "name": "〽️Comedia",
+            "originalName": "〽️Comedia",
+            "alias": "Comédia",
+            "displayName": "Comédia",
+            "hidden": false
+          },
+          {
+            "order": 6,
+            "key": "f_6641rd7zhk",
+            "name": "〽️Crime",
+            "originalName": "〽️Crime",
+            "alias": "Crime",
+            "displayName": "Crime",
+            "hidden": false
+          },
+          {
+            "order": 7,
+            "key": "f_hap9pr7zhk",
+            "name": "〽️Drama",
+            "originalName": "〽️Drama",
+            "alias": "Drama",
+            "displayName": "Drama",
+            "hidden": false
+          },
+          {
+            "order": 8,
+            "key": "f_tjz0mg7zhk",
+            "name": "〽️ Dramas Curtos",
+            "originalName": "〽️ Dramas Curtos",
+            "alias": "Dramas Curtos",
+            "displayName": "Dramas Curtos",
+            "hidden": true
+          },
+          {
+            "order": 9,
+            "key": "f_rryhpk7zhk",
+            "name": "〽️ Família",
+            "originalName": "〽️ Família",
+            "alias": "Família",
+            "displayName": "Família",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_gc4aul7zhk",
+            "name": "〽️Fantasia",
+            "originalName": "〽️Fantasia",
+            "alias": "Fantasia",
+            "displayName": "Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_6omsoy7zhk",
+            "name": "〽️Faroeste",
+            "originalName": "〽️Faroeste",
+            "alias": "Faroeste",
+            "displayName": "Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_l40t027zhk",
+            "name": "〽️Ficcao",
+            "originalName": "〽️Ficcao",
+            "alias": "Ficção",
+            "displayName": "Ficção",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_crw51r7zhk",
+            "name": "〽️Guerra",
+            "originalName": "〽️Guerra",
+            "alias": "Guerra",
+            "displayName": "Guerra",
+            "hidden": false
+          },
+          {
+            "order": 14,
+            "key": "f_arvcqh7zhk",
+            "name": "〽️Infantis",
+            "originalName": "〽️Infantis",
+            "alias": "Infantil",
+            "displayName": "Infantil",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_nwv72n7zhk",
+            "name": "〽️Lancamentos",
+            "originalName": "〽️Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_riaajn7zhk",
+            "name": "〽️Nacionais",
+            "originalName": "〽️Nacionais",
+            "alias": "Nacional",
+            "displayName": "Nacional",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_41h37u7zhk",
+            "name": "〽️Natalino",
+            "originalName": "〽️Natalino",
+            "alias": "Natalino",
+            "displayName": "Natalino",
+            "hidden": true
+          },
+          {
+            "order": 18,
+            "key": "f_7sl27w7zhk",
+            "name": "〽️ Pedidos",
+            "originalName": "〽️ Pedidos",
+            "alias": "Pedidos",
+            "displayName": "Pedidos",
+            "hidden": true
+          },
+          {
+            "order": 19,
+            "key": "f_nm5mxc7zhk",
+            "name": "〽️ Reels Shorts",
+            "originalName": "〽️ Reels Shorts",
+            "alias": "Reels Shorts",
+            "displayName": "Reels Shorts",
+            "hidden": true
+          },
+          {
+            "order": 20,
+            "key": "f_3f1buu7zhk",
+            "name": "〽️ Religiosos",
+            "originalName": "〽️ Religiosos",
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_fl50ur7zhk",
+            "name": "〽️Romance",
+            "originalName": "〽️Romance",
+            "alias": "Romance",
+            "displayName": "Romance",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_5vdliv7zhk",
+            "name": "〽️Suspense",
+            "originalName": "〽️Suspense",
+            "alias": "Suspense",
+            "displayName": "Suspense",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_s82avs7zhk",
+            "name": "〽️Terror",
+            "originalName": "〽️Terror",
+            "alias": "Terror",
+            "displayName": "Terror",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_ik94on7zhk",
+            "name": "〽️Legendados",
+            "originalName": "〽️Legendados",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false
+          }
+        ],
+        "series": [
+          {
+            "order": 0,
+            "key": "f_9tu2an7zhk",
+            "name": "〽️ Pedidos",
+            "originalName": "〽️ Pedidos",
+            "displayName": "〽️ Pedidos",
+            "hidden": false
+          },
+          {
+            "order": 1,
+            "key": "f_an2osr7zhk",
+            "name": "〽️ Turcas",
+            "originalName": "〽️ Turcas",
+            "displayName": "〽️ Turcas",
+            "hidden": false
+          },
+          {
+            "order": 2,
+            "key": "f_g4t41t7zhk",
+            "name": "〽️ Dorama",
+            "originalName": "〽️ Dorama",
+            "displayName": "〽️ Dorama",
+            "hidden": false
+          },
+          {
+            "order": 3,
+            "key": "f_wd7otl7zhk",
+            "name": "〽️ Novelas",
+            "originalName": "〽️ Novelas",
+            "displayName": "〽️ Novelas",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_1jmjbj7zhk",
+            "name": "〽️ Mexicanas",
+            "originalName": "〽️ Mexicanas",
+            "displayName": "〽️ Mexicanas",
+            "hidden": false
+          },
+          {
+            "order": 5,
+            "key": "f_4nph0y7zhk",
+            "name": "〽️ Netflix",
+            "originalName": "〽️ Netflix",
+            "displayName": "〽️ Netflix",
+            "hidden": false
+          },
+          {
+            "order": 6,
+            "key": "f_1j3gpp7zhk",
+            "name": "〽️ Globoplay",
+            "originalName": "〽️ Globoplay",
+            "displayName": "〽️ Globoplay",
+            "hidden": false
+          },
+          {
+            "order": 7,
+            "key": "f_hn877i7zhk",
+            "name": "〽️ Max",
+            "originalName": "〽️ Max",
+            "displayName": "〽️ Max",
+            "hidden": false
+          },
+          {
+            "order": 8,
+            "key": "f_l64tar7zhk",
+            "name": "〽️ Disney Plus",
+            "originalName": "〽️ Disney Plus",
+            "displayName": "〽️ Disney Plus",
+            "hidden": false
+          },
+          {
+            "order": 9,
+            "key": "f_j71bs77zhk",
+            "name": "〽️ Paramount",
+            "originalName": "〽️ Paramount",
+            "displayName": "〽️ Paramount",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_occonz7zhk",
+            "name": "〽️ Lionsgate",
+            "originalName": "〽️ Lionsgate",
+            "displayName": "〽️ Lionsgate",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_i90zd97zhk",
+            "name": "〽️ Discovery Plus",
+            "originalName": "〽️ Discovery Plus",
+            "displayName": "〽️ Discovery Plus",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_h7kvis7zhk",
+            "name": "〽️ PlutoTV",
+            "originalName": "〽️ PlutoTV",
+            "displayName": "〽️ PlutoTV",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_3398wt7zhk",
+            "name": "〽️ SBT",
+            "originalName": "〽️ SBT",
+            "displayName": "〽️ SBT",
+            "hidden": false
+          },
+          {
+            "order": 14,
+            "key": "f_yefkfb7zhk",
+            "name": "〽️ Star Plus",
+            "originalName": "〽️ Star Plus",
+            "displayName": "〽️ Star Plus",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_g3xc3w7zhk",
+            "name": "〽️ Funimation Now",
+            "originalName": "〽️ Funimation Now",
+            "displayName": "〽️ Funimation Now",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_le1i1p7zhk",
+            "name": "〽️ Amazon Prime Video",
+            "originalName": "〽️ Amazon Prime Video",
+            "displayName": "〽️ Amazon Prime Video",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_pc6ie27zhk",
+            "name": "〽️ Apple TV Plus",
+            "originalName": "〽️ Apple TV Plus",
+            "displayName": "〽️ Apple TV Plus",
+            "hidden": false
+          },
+          {
+            "order": 18,
+            "key": "f_e99z7v7zhk",
+            "name": "〽️ Brasil Paralelo",
+            "originalName": "〽️ Brasil Paralelo",
+            "displayName": "〽️ Brasil Paralelo",
+            "hidden": false
+          },
+          {
+            "order": 19,
+            "key": "f_uprqni7zhk",
+            "name": "〽️ Claro video",
+            "originalName": "〽️ Claro video",
+            "displayName": "〽️ Claro video",
+            "hidden": false
+          },
+          {
+            "order": 20,
+            "key": "f_5s0lmy7zhk",
+            "name": "〽️ Crunchyroll",
+            "originalName": "〽️ Crunchyroll",
+            "displayName": "〽️ Crunchyroll",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_hc6m9t7zhk",
+            "name": "〽️ DirecTV",
+            "originalName": "〽️ DirecTV",
+            "displayName": "〽️ DirecTV",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_i5iia97zhk",
+            "name": "〽️ AMC Plus",
+            "originalName": "〽️ AMC Plus",
+            "displayName": "〽️ AMC Plus",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_lfu6ye7zhk",
+            "name": "〽️ Legendadas",
+            "originalName": "〽️ Legendadas",
+            "displayName": "〽️ Legendadas",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_psliol7zhk",
+            "name": "〽️ Outras Produtoras",
+            "originalName": "〽️ Outras Produtoras",
+            "displayName": "〽️ Outras Produtoras",
+            "hidden": false
+          }
+        ],
+        "live": [
+          {
+            "order": 0,
+            "key": "f_tkkv397zhk",
+            "name": "〽️ A FAZENDA",
+            "originalName": "〽️ A FAZENDA",
+            "displayName": "〽️ A FAZENDA",
+            "hidden": false
+          },
+          {
+            "order": 1,
+            "key": "f_qd18nc7zhk",
+            "name": "〽️ 4K",
+            "originalName": "〽️ 4K",
+            "displayName": "〽️ 4K",
+            "hidden": false
+          },
+          {
+            "order": 2,
+            "key": "f_lumw1p7zhk",
+            "name": "〽️ GLOBOS",
+            "originalName": "〽️ GLOBOS",
+            "displayName": "〽️ GLOBOS",
+            "hidden": false
+          },
+          {
+            "order": 3,
+            "key": "f_t3v24l7zhk",
+            "name": "〽️ ABERTOS",
+            "originalName": "〽️ ABERTOS",
+            "displayName": "〽️ ABERTOS",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_7care77zhk",
+            "name": "〽️ RECORD",
+            "originalName": "〽️ RECORD",
+            "displayName": "〽️ RECORD",
+            "hidden": false
+          },
+          {
+            "order": 5,
+            "key": "f_kydrju7zhk",
+            "name": "〽️ BAND",
+            "originalName": "〽️ BAND",
+            "displayName": "〽️ BAND",
+            "hidden": false
+          },
+          {
+            "order": 6,
+            "key": "f_nlmjk47zhk",
+            "name": "〽️ SBT",
+            "originalName": "〽️ SBT",
+            "displayName": "〽️ SBT",
+            "hidden": false
+          },
+          {
+            "order": 7,
+            "key": "f_548y307zhk",
+            "name": "〽️ NOTICIAS",
+            "originalName": "〽️ NOTICIAS",
+            "displayName": "〽️ NOTICIAS",
+            "hidden": false
+          },
+          {
+            "order": 8,
+            "key": "f_n6b30j7zhk",
+            "name": "〽️ RELIGIOSOS",
+            "originalName": "〽️ RELIGIOSOS",
+            "displayName": "〽️ RELIGIOSOS",
+            "hidden": false
+          },
+          {
+            "order": 9,
+            "key": "f_fvv7pc7zhk",
+            "name": "〽️ DISCOVERY",
+            "originalName": "〽️ DISCOVERY",
+            "displayName": "〽️ DISCOVERY",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_7zmf1g7zhk",
+            "name": "〽️ FILMES & SÉRIES",
+            "originalName": "〽️ FILMES & SÉRIES",
+            "displayName": "〽️ FILMES & SÉRIES",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_vxqfde7zhk",
+            "name": "〽️ DOCUMENTARIOS",
+            "originalName": "〽️ DOCUMENTARIOS",
+            "displayName": "〽️ DOCUMENTARIOS",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_u3i07d7zhk",
+            "name": "〽️  TELECINE",
+            "originalName": "〽️  TELECINE",
+            "displayName": "〽️  TELECINE",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_2wemib7zhk",
+            "name": "〽️ HBO",
+            "originalName": "〽️ HBO",
+            "displayName": "〽️ HBO",
+            "hidden": false
+          },
+          {
+            "order": 14,
+            "key": "f_5zm1po7zhk",
+            "name": "〽️ VARIEDADES",
+            "originalName": "〽️ VARIEDADES",
+            "displayName": "〽️ VARIEDADES",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_k9vonq7zhk",
+            "name": "〽️ INFANTIL",
+            "originalName": "〽️ INFANTIL",
+            "displayName": "〽️ INFANTIL",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_nulily7zhk",
+            "name": "〽️ ESPORTES ⚽",
+            "originalName": "〽️ ESPORTES ⚽",
+            "displayName": "〽️ ESPORTES ⚽",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_8ltk307zhk",
+            "name": "〽️ SPORTV ⚽",
+            "originalName": "〽️ SPORTV ⚽",
+            "displayName": "〽️ SPORTV ⚽",
+            "hidden": false
+          },
+          {
+            "order": 18,
+            "key": "f_ozd7v97zhk",
+            "name": "〽️ ESPN ⚽",
+            "originalName": "〽️ ESPN ⚽",
+            "displayName": "〽️ ESPN ⚽",
+            "hidden": false
+          },
+          {
+            "order": 19,
+            "key": "f_1adimr7zhk",
+            "name": "〽️ X SPORTS ⚽",
+            "originalName": "〽️ X SPORTS ⚽",
+            "displayName": "〽️ X SPORTS ⚽",
+            "hidden": false
+          },
+          {
+            "order": 20,
+            "key": "f_5kpb207zhk",
+            "name": "〽️ GE TV ⚽",
+            "originalName": "〽️ GE TV ⚽",
+            "displayName": "〽️ GE TV ⚽",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_gmnanh7zhk",
+            "name": "〽️ PREMIERE ⚽",
+            "originalName": "〽️ PREMIERE ⚽",
+            "displayName": "〽️ PREMIERE ⚽",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_pyp0f47zhk",
+            "name": "〽️ GOAT ⚽",
+            "originalName": "〽️ GOAT ⚽",
+            "displayName": "〽️ GOAT ⚽",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_6d34h97zhk",
+            "name": "〽️ PRIME VIDEO ⚽",
+            "originalName": "〽️ PRIME VIDEO ⚽",
+            "displayName": "〽️ PRIME VIDEO ⚽",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_7dnr137zhk",
+            "name": "〽️  PARAMOUNT+ ⚽",
+            "originalName": "〽️  PARAMOUNT+ ⚽",
+            "displayName": "〽️  PARAMOUNT+ ⚽",
+            "hidden": false
+          },
+          {
+            "order": 25,
+            "key": "f_0cm6ia7zhk",
+            "name": "〽️ DISNEY+ ⚽",
+            "originalName": "〽️ DISNEY+ ⚽",
+            "displayName": "〽️ DISNEY+ ⚽",
+            "hidden": false
+          },
+          {
+            "order": 26,
+            "key": "f_92ls2r7zhk",
+            "name": "〽️ MAX ⚽",
+            "originalName": "〽️ MAX ⚽",
+            "displayName": "〽️ MAX ⚽",
+            "hidden": false
+          },
+          {
+            "order": 27,
+            "key": "f_eqpoxc7zhk",
+            "name": "〽️ CAZÉ TV ⚽",
+            "originalName": "〽️ CAZÉ TV ⚽",
+            "displayName": "〽️ CAZÉ TV ⚽",
+            "hidden": false
+          },
+          {
+            "order": 28,
+            "key": "f_tboxa57zhk",
+            "name": "〽️ SPORTYNET ⚽",
+            "originalName": "〽️ SPORTYNET ⚽",
+            "displayName": "〽️ SPORTYNET ⚽",
+            "hidden": false
+          },
+          {
+            "order": 29,
+            "key": "f_qpoo6p7zhk",
+            "name": "〽️ NSPORTS ⚽",
+            "originalName": "〽️ NSPORTS ⚽",
+            "displayName": "〽️ NSPORTS ⚽",
+            "hidden": false
+          },
+          {
+            "order": 30,
+            "key": "f_ou81yw7zhk",
+            "name": "〽️ LUTAS",
+            "originalName": "〽️ LUTAS",
+            "displayName": "〽️ LUTAS",
+            "hidden": false
+          },
+          {
+            "order": 31,
+            "key": "f_95cn4g7zhk",
+            "name": "〽️ GLOBOPLAY",
+            "originalName": "〽️ GLOBOPLAY",
+            "displayName": "〽️ GLOBOPLAY",
+            "hidden": false
+          },
+          {
+            "order": 32,
+            "key": "f_scam9q7zhk",
+            "name": "〽️ RUNTIME",
+            "originalName": "〽️ RUNTIME",
+            "displayName": "〽️ RUNTIME",
+            "hidden": false
+          },
+          {
+            "order": 33,
+            "key": "f_0vlk5s7zhk",
+            "name": "〽️ PORTUGAL",
+            "originalName": "〽️ PORTUGAL",
+            "displayName": "〽️ PORTUGAL",
+            "hidden": false
+          },
+          {
+            "order": 34,
+            "key": "f_mkbtcz7zhk",
+            "name": "〽️ ARGENTINA",
+            "originalName": "〽️ ARGENTINA",
+            "displayName": "〽️ ARGENTINA",
+            "hidden": false
+          },
+          {
+            "order": 35,
+            "key": "f_8wy8nb7zhk",
+            "name": "〽️ PARAGUAI",
+            "originalName": "〽️ PARAGUAI",
+            "displayName": "〽️ PARAGUAI",
+            "hidden": false
+          },
+          {
+            "order": 36,
+            "key": "f_cecokk7zhk",
+            "name": "〽️ VENEZUELA",
+            "originalName": "〽️ VENEZUELA",
+            "displayName": "〽️ VENEZUELA",
+            "hidden": false
+          },
+          {
+            "order": 37,
+            "key": "f_n2xgmt7zhk",
+            "name": "〽️ COLOMBIA",
+            "originalName": "〽️ COLOMBIA",
+            "displayName": "〽️ COLOMBIA",
+            "hidden": false
+          },
+          {
+            "order": 38,
+            "key": "f_wzlafk7zhk",
+            "name": "〽️ BOLIVIA",
+            "originalName": "〽️ BOLIVIA",
+            "displayName": "〽️ BOLIVIA",
+            "hidden": false
+          },
+          {
+            "order": 39,
+            "key": "f_lqetfr7zhk",
+            "name": "〽️ ESTADOS UNIDOS",
+            "originalName": "〽️ ESTADOS UNIDOS",
+            "displayName": "〽️ ESTADOS UNIDOS",
+            "hidden": false
+          },
+          {
+            "order": 40,
+            "key": "f_604xpk7zhk",
+            "name": "〽️ EQUADOR",
+            "originalName": "〽️ EQUADOR",
+            "displayName": "〽️ EQUADOR",
+            "hidden": false
+          },
+          {
+            "order": 41,
+            "key": "f_i9ktgh7zhk",
+            "name": "〽️ CHILE",
+            "originalName": "〽️ CHILE",
+            "displayName": "〽️ CHILE",
+            "hidden": false
+          },
+          {
+            "order": 42,
+            "key": "f_h5etj07zhk",
+            "name": "〽️ 24H MUSICAS",
+            "originalName": "〽️ 24H MUSICAS",
+            "displayName": "〽️ 24H MUSICAS",
+            "hidden": false
+          },
+          {
+            "order": 43,
+            "key": "f_rg3nyk7zhk",
+            "name": "〽️ 24H CHAVES",
+            "originalName": "〽️ 24H CHAVES",
+            "displayName": "〽️ 24H CHAVES",
+            "hidden": false
+          },
+          {
+            "order": 44,
+            "key": "f_m72jl17zhk",
+            "name": "〽️ 24H LOUVOR",
+            "originalName": "〽️ 24H LOUVOR",
+            "displayName": "〽️ 24H LOUVOR",
+            "hidden": false
+          },
+          {
+            "order": 45,
+            "key": "f_pgwcvs7zhk",
+            "name": "〽️  24H UFC",
+            "originalName": "〽️  24H UFC",
+            "displayName": "〽️  24H UFC",
+            "hidden": false
+          },
+          {
+            "order": 46,
+            "key": "f_y11wsr7zhk",
+            "name": "〽️  24H DESENHOS",
+            "originalName": "〽️  24H DESENHOS",
+            "displayName": "〽️  24H DESENHOS",
+            "hidden": false
+          },
+          {
+            "order": 47,
+            "key": "f_veiols7zhk",
+            "name": "〽️ 24H SÉRIES",
+            "originalName": "〽️ 24H SÉRIES",
+            "displayName": "〽️ 24H SÉRIES",
+            "hidden": false
+          },
+          {
+            "order": 48,
+            "key": "f_eu9x8r7zhk",
+            "name": "〽️  24H ANIMES",
+            "originalName": "〽️  24H ANIMES",
+            "displayName": "〽️  24H ANIMES",
+            "hidden": false
+          }
+        ]
+      },
+      "hiddenMovieCategories": [
+        "4K",
+        "Cinema",
+        "Dramas Curtos",
+        "Natalino",
+        "Pedidos",
+        "Reels Shorts"
+      ],
+      "hiddenSeriesCategories": [],
+      "hiddenLiveCategories": [],
+      "orderedMovieCategories": [
+        "4K",
+        "Ação",
+        "Animação",
+        "Aventura",
+        "Cinema",
+        "Comédia",
+        "Crime",
+        "Drama",
+        "Dramas Curtos",
+        "Família",
+        "Fantasia",
+        "Faroeste",
+        "Ficção",
+        "Guerra",
+        "Infantil",
+        "Lançamentos",
+        "Nacional",
+        "Natalino",
+        "Pedidos",
+        "Reels Shorts",
+        "Religioso",
+        "Romance",
+        "Suspense",
+        "Terror",
+        "Legendado"
+      ],
+      "orderedSeriesCategories": [
+        "〽️ Pedidos",
+        "〽️ Turcas",
+        "〽️ Dorama",
+        "〽️ Novelas",
+        "〽️ Mexicanas",
+        "〽️ Netflix",
+        "〽️ Globoplay",
+        "〽️ Max",
+        "〽️ Disney Plus",
+        "〽️ Paramount",
+        "〽️ Lionsgate",
+        "〽️ Discovery Plus",
+        "〽️ PlutoTV",
+        "〽️ SBT",
+        "〽️ Star Plus",
+        "〽️ Funimation Now",
+        "〽️ Amazon Prime Video",
+        "〽️ Apple TV Plus",
+        "〽️ Brasil Paralelo",
+        "〽️ Claro video",
+        "〽️ Crunchyroll",
+        "〽️ DirecTV",
+        "〽️ AMC Plus",
+        "〽️ Legendadas",
+        "〽️ Outras Produtoras"
+      ],
+      "orderedLiveCategories": [
+        "〽️ A FAZENDA",
+        "〽️ 4K",
+        "〽️ GLOBOS",
+        "〽️ ABERTOS",
+        "〽️ RECORD",
+        "〽️ BAND",
+        "〽️ SBT",
+        "〽️ NOTICIAS",
+        "〽️ RELIGIOSOS",
+        "〽️ DISCOVERY",
+        "〽️ FILMES & SÉRIES",
+        "〽️ DOCUMENTARIOS",
+        "〽️  TELECINE",
+        "〽️ HBO",
+        "〽️ VARIEDADES",
+        "〽️ INFANTIL",
+        "〽️ ESPORTES ⚽",
+        "〽️ SPORTV ⚽",
+        "〽️ ESPN ⚽",
+        "〽️ X SPORTS ⚽",
+        "〽️ GE TV ⚽",
+        "〽️ PREMIERE ⚽",
+        "〽️ GOAT ⚽",
+        "〽️ PRIME VIDEO ⚽",
+        "〽️  PARAMOUNT+ ⚽",
+        "〽️ DISNEY+ ⚽",
+        "〽️ MAX ⚽",
+        "〽️ CAZÉ TV ⚽",
+        "〽️ SPORTYNET ⚽",
+        "〽️ NSPORTS ⚽",
+        "〽️ LUTAS",
+        "〽️ GLOBOPLAY",
+        "〽️ RUNTIME",
+        "〽️ PORTUGAL",
+        "〽️ ARGENTINA",
+        "〽️ PARAGUAI",
+        "〽️ VENEZUELA",
+        "〽️ COLOMBIA",
+        "〽️ BOLIVIA",
+        "〽️ ESTADOS UNIDOS",
+        "〽️ EQUADOR",
+        "〽️ CHILE",
+        "〽️ 24H MUSICAS",
+        "〽️ 24H CHAVES",
+        "〽️ 24H LOUVOR",
+        "〽️  24H UFC",
+        "〽️  24H DESENHOS",
+        "〽️ 24H SÉRIES",
+        "〽️  24H ANIMES"
+      ]
     }
   },
   "servers": [
@@ -4301,7 +5247,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796612706607,
+      "updatedAt": 1796696098263,
       "folders": {
         "movies": [
           {
@@ -6573,7 +7519,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796612706607,
+      "updatedAt": 1796696098263,
       "folders": {
         "movies": [
           {
@@ -6909,7 +7855,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796612706607,
+      "updatedAt": 1796696098263,
       "folders": {
         "movies": [
           {
@@ -8163,6 +9109,843 @@
             "originalName": "Canais | Jogos do Dia",
             "displayName": "Canais | Jogos do Dia",
             "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "srv_u3yc2f7zhk",
+      "name": "onez1.site",
+      "url": "http://onez1.site",
+      "hostKey": "onez1.site",
+      "host": "onez1.site",
+      "active": true,
+      "enabled": true,
+      "isOpenServer": false,
+      "lockFolders": true,
+      "updatedAt": 1796696098263,
+      "folders": {
+        "movies": [
+          {
+            "order": 0,
+            "key": "f_ife08f7zhk",
+            "name": "〽️ 4K",
+            "originalName": "〽️ 4K",
+            "alias": "4K",
+            "displayName": "4K",
+            "hidden": true
+          },
+          {
+            "order": 1,
+            "key": "f_da3pq27zhk",
+            "name": "〽️Acao",
+            "originalName": "〽️Acao",
+            "alias": "Ação",
+            "displayName": "Ação",
+            "hidden": false
+          },
+          {
+            "order": 2,
+            "key": "f_tnfe1u7zhk",
+            "name": "〽️Animacao",
+            "originalName": "〽️Animacao",
+            "alias": "Animação",
+            "displayName": "Animação",
+            "hidden": false
+          },
+          {
+            "order": 3,
+            "key": "f_c9f1fk7zhk",
+            "name": "〽️Aventura",
+            "originalName": "〽️Aventura",
+            "alias": "Aventura",
+            "displayName": "Aventura",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_x63mo67zhk",
+            "name": "〽️Cinema",
+            "originalName": "〽️Cinema",
+            "alias": "Cinema",
+            "displayName": "Cinema",
+            "hidden": true
+          },
+          {
+            "order": 5,
+            "key": "f_mhigvj7zhk",
+            "name": "〽️Comedia",
+            "originalName": "〽️Comedia",
+            "alias": "Comédia",
+            "displayName": "Comédia",
+            "hidden": false
+          },
+          {
+            "order": 6,
+            "key": "f_6641rd7zhk",
+            "name": "〽️Crime",
+            "originalName": "〽️Crime",
+            "alias": "Crime",
+            "displayName": "Crime",
+            "hidden": false
+          },
+          {
+            "order": 7,
+            "key": "f_hap9pr7zhk",
+            "name": "〽️Drama",
+            "originalName": "〽️Drama",
+            "alias": "Drama",
+            "displayName": "Drama",
+            "hidden": false
+          },
+          {
+            "order": 8,
+            "key": "f_tjz0mg7zhk",
+            "name": "〽️ Dramas Curtos",
+            "originalName": "〽️ Dramas Curtos",
+            "alias": "Dramas Curtos",
+            "displayName": "Dramas Curtos",
+            "hidden": true
+          },
+          {
+            "order": 9,
+            "key": "f_rryhpk7zhk",
+            "name": "〽️ Família",
+            "originalName": "〽️ Família",
+            "alias": "Família",
+            "displayName": "Família",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_gc4aul7zhk",
+            "name": "〽️Fantasia",
+            "originalName": "〽️Fantasia",
+            "alias": "Fantasia",
+            "displayName": "Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_6omsoy7zhk",
+            "name": "〽️Faroeste",
+            "originalName": "〽️Faroeste",
+            "alias": "Faroeste",
+            "displayName": "Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_l40t027zhk",
+            "name": "〽️Ficcao",
+            "originalName": "〽️Ficcao",
+            "alias": "Ficção",
+            "displayName": "Ficção",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_crw51r7zhk",
+            "name": "〽️Guerra",
+            "originalName": "〽️Guerra",
+            "alias": "Guerra",
+            "displayName": "Guerra",
+            "hidden": false
+          },
+          {
+            "order": 14,
+            "key": "f_arvcqh7zhk",
+            "name": "〽️Infantis",
+            "originalName": "〽️Infantis",
+            "alias": "Infantil",
+            "displayName": "Infantil",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_nwv72n7zhk",
+            "name": "〽️Lancamentos",
+            "originalName": "〽️Lancamentos",
+            "alias": "Lançamentos",
+            "displayName": "Lançamentos",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_riaajn7zhk",
+            "name": "〽️Nacionais",
+            "originalName": "〽️Nacionais",
+            "alias": "Nacional",
+            "displayName": "Nacional",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_41h37u7zhk",
+            "name": "〽️Natalino",
+            "originalName": "〽️Natalino",
+            "alias": "Natalino",
+            "displayName": "Natalino",
+            "hidden": true
+          },
+          {
+            "order": 18,
+            "key": "f_7sl27w7zhk",
+            "name": "〽️ Pedidos",
+            "originalName": "〽️ Pedidos",
+            "alias": "Pedidos",
+            "displayName": "Pedidos",
+            "hidden": true
+          },
+          {
+            "order": 19,
+            "key": "f_nm5mxc7zhk",
+            "name": "〽️ Reels Shorts",
+            "originalName": "〽️ Reels Shorts",
+            "alias": "Reels Shorts",
+            "displayName": "Reels Shorts",
+            "hidden": true
+          },
+          {
+            "order": 20,
+            "key": "f_3f1buu7zhk",
+            "name": "〽️ Religiosos",
+            "originalName": "〽️ Religiosos",
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_fl50ur7zhk",
+            "name": "〽️Romance",
+            "originalName": "〽️Romance",
+            "alias": "Romance",
+            "displayName": "Romance",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_5vdliv7zhk",
+            "name": "〽️Suspense",
+            "originalName": "〽️Suspense",
+            "alias": "Suspense",
+            "displayName": "Suspense",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_s82avs7zhk",
+            "name": "〽️Terror",
+            "originalName": "〽️Terror",
+            "alias": "Terror",
+            "displayName": "Terror",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_ik94on7zhk",
+            "name": "〽️Legendados",
+            "originalName": "〽️Legendados",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false
+          }
+        ],
+        "series": [
+          {
+            "order": 0,
+            "key": "f_9tu2an7zhk",
+            "name": "〽️ Pedidos",
+            "originalName": "〽️ Pedidos",
+            "displayName": "〽️ Pedidos",
+            "hidden": false
+          },
+          {
+            "order": 1,
+            "key": "f_an2osr7zhk",
+            "name": "〽️ Turcas",
+            "originalName": "〽️ Turcas",
+            "displayName": "〽️ Turcas",
+            "hidden": false
+          },
+          {
+            "order": 2,
+            "key": "f_g4t41t7zhk",
+            "name": "〽️ Dorama",
+            "originalName": "〽️ Dorama",
+            "displayName": "〽️ Dorama",
+            "hidden": false
+          },
+          {
+            "order": 3,
+            "key": "f_wd7otl7zhk",
+            "name": "〽️ Novelas",
+            "originalName": "〽️ Novelas",
+            "displayName": "〽️ Novelas",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_1jmjbj7zhk",
+            "name": "〽️ Mexicanas",
+            "originalName": "〽️ Mexicanas",
+            "displayName": "〽️ Mexicanas",
+            "hidden": false
+          },
+          {
+            "order": 5,
+            "key": "f_4nph0y7zhk",
+            "name": "〽️ Netflix",
+            "originalName": "〽️ Netflix",
+            "displayName": "〽️ Netflix",
+            "hidden": false
+          },
+          {
+            "order": 6,
+            "key": "f_1j3gpp7zhk",
+            "name": "〽️ Globoplay",
+            "originalName": "〽️ Globoplay",
+            "displayName": "〽️ Globoplay",
+            "hidden": false
+          },
+          {
+            "order": 7,
+            "key": "f_hn877i7zhk",
+            "name": "〽️ Max",
+            "originalName": "〽️ Max",
+            "displayName": "〽️ Max",
+            "hidden": false
+          },
+          {
+            "order": 8,
+            "key": "f_l64tar7zhk",
+            "name": "〽️ Disney Plus",
+            "originalName": "〽️ Disney Plus",
+            "displayName": "〽️ Disney Plus",
+            "hidden": false
+          },
+          {
+            "order": 9,
+            "key": "f_j71bs77zhk",
+            "name": "〽️ Paramount",
+            "originalName": "〽️ Paramount",
+            "displayName": "〽️ Paramount",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_occonz7zhk",
+            "name": "〽️ Lionsgate",
+            "originalName": "〽️ Lionsgate",
+            "displayName": "〽️ Lionsgate",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_i90zd97zhk",
+            "name": "〽️ Discovery Plus",
+            "originalName": "〽️ Discovery Plus",
+            "displayName": "〽️ Discovery Plus",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_h7kvis7zhk",
+            "name": "〽️ PlutoTV",
+            "originalName": "〽️ PlutoTV",
+            "displayName": "〽️ PlutoTV",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_3398wt7zhk",
+            "name": "〽️ SBT",
+            "originalName": "〽️ SBT",
+            "displayName": "〽️ SBT",
+            "hidden": false
+          },
+          {
+            "order": 14,
+            "key": "f_yefkfb7zhk",
+            "name": "〽️ Star Plus",
+            "originalName": "〽️ Star Plus",
+            "displayName": "〽️ Star Plus",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_g3xc3w7zhk",
+            "name": "〽️ Funimation Now",
+            "originalName": "〽️ Funimation Now",
+            "displayName": "〽️ Funimation Now",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_le1i1p7zhk",
+            "name": "〽️ Amazon Prime Video",
+            "originalName": "〽️ Amazon Prime Video",
+            "displayName": "〽️ Amazon Prime Video",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_pc6ie27zhk",
+            "name": "〽️ Apple TV Plus",
+            "originalName": "〽️ Apple TV Plus",
+            "displayName": "〽️ Apple TV Plus",
+            "hidden": false
+          },
+          {
+            "order": 18,
+            "key": "f_e99z7v7zhk",
+            "name": "〽️ Brasil Paralelo",
+            "originalName": "〽️ Brasil Paralelo",
+            "displayName": "〽️ Brasil Paralelo",
+            "hidden": false
+          },
+          {
+            "order": 19,
+            "key": "f_uprqni7zhk",
+            "name": "〽️ Claro video",
+            "originalName": "〽️ Claro video",
+            "displayName": "〽️ Claro video",
+            "hidden": false
+          },
+          {
+            "order": 20,
+            "key": "f_5s0lmy7zhk",
+            "name": "〽️ Crunchyroll",
+            "originalName": "〽️ Crunchyroll",
+            "displayName": "〽️ Crunchyroll",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_hc6m9t7zhk",
+            "name": "〽️ DirecTV",
+            "originalName": "〽️ DirecTV",
+            "displayName": "〽️ DirecTV",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_i5iia97zhk",
+            "name": "〽️ AMC Plus",
+            "originalName": "〽️ AMC Plus",
+            "displayName": "〽️ AMC Plus",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_lfu6ye7zhk",
+            "name": "〽️ Legendadas",
+            "originalName": "〽️ Legendadas",
+            "displayName": "〽️ Legendadas",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_psliol7zhk",
+            "name": "〽️ Outras Produtoras",
+            "originalName": "〽️ Outras Produtoras",
+            "displayName": "〽️ Outras Produtoras",
+            "hidden": false
+          }
+        ],
+        "live": [
+          {
+            "order": 0,
+            "key": "f_tkkv397zhk",
+            "name": "〽️ A FAZENDA",
+            "originalName": "〽️ A FAZENDA",
+            "displayName": "〽️ A FAZENDA",
+            "hidden": false
+          },
+          {
+            "order": 1,
+            "key": "f_qd18nc7zhk",
+            "name": "〽️ 4K",
+            "originalName": "〽️ 4K",
+            "displayName": "〽️ 4K",
+            "hidden": false
+          },
+          {
+            "order": 2,
+            "key": "f_lumw1p7zhk",
+            "name": "〽️ GLOBOS",
+            "originalName": "〽️ GLOBOS",
+            "displayName": "〽️ GLOBOS",
+            "hidden": false
+          },
+          {
+            "order": 3,
+            "key": "f_t3v24l7zhk",
+            "name": "〽️ ABERTOS",
+            "originalName": "〽️ ABERTOS",
+            "displayName": "〽️ ABERTOS",
+            "hidden": false
+          },
+          {
+            "order": 4,
+            "key": "f_7care77zhk",
+            "name": "〽️ RECORD",
+            "originalName": "〽️ RECORD",
+            "displayName": "〽️ RECORD",
+            "hidden": false
+          },
+          {
+            "order": 5,
+            "key": "f_kydrju7zhk",
+            "name": "〽️ BAND",
+            "originalName": "〽️ BAND",
+            "displayName": "〽️ BAND",
+            "hidden": false
+          },
+          {
+            "order": 6,
+            "key": "f_nlmjk47zhk",
+            "name": "〽️ SBT",
+            "originalName": "〽️ SBT",
+            "displayName": "〽️ SBT",
+            "hidden": false
+          },
+          {
+            "order": 7,
+            "key": "f_548y307zhk",
+            "name": "〽️ NOTICIAS",
+            "originalName": "〽️ NOTICIAS",
+            "displayName": "〽️ NOTICIAS",
+            "hidden": false
+          },
+          {
+            "order": 8,
+            "key": "f_n6b30j7zhk",
+            "name": "〽️ RELIGIOSOS",
+            "originalName": "〽️ RELIGIOSOS",
+            "displayName": "〽️ RELIGIOSOS",
+            "hidden": false
+          },
+          {
+            "order": 9,
+            "key": "f_fvv7pc7zhk",
+            "name": "〽️ DISCOVERY",
+            "originalName": "〽️ DISCOVERY",
+            "displayName": "〽️ DISCOVERY",
+            "hidden": false
+          },
+          {
+            "order": 10,
+            "key": "f_7zmf1g7zhk",
+            "name": "〽️ FILMES & SÉRIES",
+            "originalName": "〽️ FILMES & SÉRIES",
+            "displayName": "〽️ FILMES & SÉRIES",
+            "hidden": false
+          },
+          {
+            "order": 11,
+            "key": "f_vxqfde7zhk",
+            "name": "〽️ DOCUMENTARIOS",
+            "originalName": "〽️ DOCUMENTARIOS",
+            "displayName": "〽️ DOCUMENTARIOS",
+            "hidden": false
+          },
+          {
+            "order": 12,
+            "key": "f_u3i07d7zhk",
+            "name": "〽️  TELECINE",
+            "originalName": "〽️  TELECINE",
+            "displayName": "〽️  TELECINE",
+            "hidden": false
+          },
+          {
+            "order": 13,
+            "key": "f_2wemib7zhk",
+            "name": "〽️ HBO",
+            "originalName": "〽️ HBO",
+            "displayName": "〽️ HBO",
+            "hidden": false
+          },
+          {
+            "order": 14,
+            "key": "f_5zm1po7zhk",
+            "name": "〽️ VARIEDADES",
+            "originalName": "〽️ VARIEDADES",
+            "displayName": "〽️ VARIEDADES",
+            "hidden": false
+          },
+          {
+            "order": 15,
+            "key": "f_k9vonq7zhk",
+            "name": "〽️ INFANTIL",
+            "originalName": "〽️ INFANTIL",
+            "displayName": "〽️ INFANTIL",
+            "hidden": false
+          },
+          {
+            "order": 16,
+            "key": "f_nulily7zhk",
+            "name": "〽️ ESPORTES ⚽",
+            "originalName": "〽️ ESPORTES ⚽",
+            "displayName": "〽️ ESPORTES ⚽",
+            "hidden": false
+          },
+          {
+            "order": 17,
+            "key": "f_8ltk307zhk",
+            "name": "〽️ SPORTV ⚽",
+            "originalName": "〽️ SPORTV ⚽",
+            "displayName": "〽️ SPORTV ⚽",
+            "hidden": false
+          },
+          {
+            "order": 18,
+            "key": "f_ozd7v97zhk",
+            "name": "〽️ ESPN ⚽",
+            "originalName": "〽️ ESPN ⚽",
+            "displayName": "〽️ ESPN ⚽",
+            "hidden": false
+          },
+          {
+            "order": 19,
+            "key": "f_1adimr7zhk",
+            "name": "〽️ X SPORTS ⚽",
+            "originalName": "〽️ X SPORTS ⚽",
+            "displayName": "〽️ X SPORTS ⚽",
+            "hidden": false
+          },
+          {
+            "order": 20,
+            "key": "f_5kpb207zhk",
+            "name": "〽️ GE TV ⚽",
+            "originalName": "〽️ GE TV ⚽",
+            "displayName": "〽️ GE TV ⚽",
+            "hidden": false
+          },
+          {
+            "order": 21,
+            "key": "f_gmnanh7zhk",
+            "name": "〽️ PREMIERE ⚽",
+            "originalName": "〽️ PREMIERE ⚽",
+            "displayName": "〽️ PREMIERE ⚽",
+            "hidden": false
+          },
+          {
+            "order": 22,
+            "key": "f_pyp0f47zhk",
+            "name": "〽️ GOAT ⚽",
+            "originalName": "〽️ GOAT ⚽",
+            "displayName": "〽️ GOAT ⚽",
+            "hidden": false
+          },
+          {
+            "order": 23,
+            "key": "f_6d34h97zhk",
+            "name": "〽️ PRIME VIDEO ⚽",
+            "originalName": "〽️ PRIME VIDEO ⚽",
+            "displayName": "〽️ PRIME VIDEO ⚽",
+            "hidden": false
+          },
+          {
+            "order": 24,
+            "key": "f_7dnr137zhk",
+            "name": "〽️  PARAMOUNT+ ⚽",
+            "originalName": "〽️  PARAMOUNT+ ⚽",
+            "displayName": "〽️  PARAMOUNT+ ⚽",
+            "hidden": false
+          },
+          {
+            "order": 25,
+            "key": "f_0cm6ia7zhk",
+            "name": "〽️ DISNEY+ ⚽",
+            "originalName": "〽️ DISNEY+ ⚽",
+            "displayName": "〽️ DISNEY+ ⚽",
+            "hidden": false
+          },
+          {
+            "order": 26,
+            "key": "f_92ls2r7zhk",
+            "name": "〽️ MAX ⚽",
+            "originalName": "〽️ MAX ⚽",
+            "displayName": "〽️ MAX ⚽",
+            "hidden": false
+          },
+          {
+            "order": 27,
+            "key": "f_eqpoxc7zhk",
+            "name": "〽️ CAZÉ TV ⚽",
+            "originalName": "〽️ CAZÉ TV ⚽",
+            "displayName": "〽️ CAZÉ TV ⚽",
+            "hidden": false
+          },
+          {
+            "order": 28,
+            "key": "f_tboxa57zhk",
+            "name": "〽️ SPORTYNET ⚽",
+            "originalName": "〽️ SPORTYNET ⚽",
+            "displayName": "〽️ SPORTYNET ⚽",
+            "hidden": false
+          },
+          {
+            "order": 29,
+            "key": "f_qpoo6p7zhk",
+            "name": "〽️ NSPORTS ⚽",
+            "originalName": "〽️ NSPORTS ⚽",
+            "displayName": "〽️ NSPORTS ⚽",
+            "hidden": false
+          },
+          {
+            "order": 30,
+            "key": "f_ou81yw7zhk",
+            "name": "〽️ LUTAS",
+            "originalName": "〽️ LUTAS",
+            "displayName": "〽️ LUTAS",
+            "hidden": false
+          },
+          {
+            "order": 31,
+            "key": "f_95cn4g7zhk",
+            "name": "〽️ GLOBOPLAY",
+            "originalName": "〽️ GLOBOPLAY",
+            "displayName": "〽️ GLOBOPLAY",
+            "hidden": false
+          },
+          {
+            "order": 32,
+            "key": "f_scam9q7zhk",
+            "name": "〽️ RUNTIME",
+            "originalName": "〽️ RUNTIME",
+            "displayName": "〽️ RUNTIME",
+            "hidden": false
+          },
+          {
+            "order": 33,
+            "key": "f_0vlk5s7zhk",
+            "name": "〽️ PORTUGAL",
+            "originalName": "〽️ PORTUGAL",
+            "displayName": "〽️ PORTUGAL",
+            "hidden": false
+          },
+          {
+            "order": 34,
+            "key": "f_mkbtcz7zhk",
+            "name": "〽️ ARGENTINA",
+            "originalName": "〽️ ARGENTINA",
+            "displayName": "〽️ ARGENTINA",
+            "hidden": false
+          },
+          {
+            "order": 35,
+            "key": "f_8wy8nb7zhk",
+            "name": "〽️ PARAGUAI",
+            "originalName": "〽️ PARAGUAI",
+            "displayName": "〽️ PARAGUAI",
+            "hidden": false
+          },
+          {
+            "order": 36,
+            "key": "f_cecokk7zhk",
+            "name": "〽️ VENEZUELA",
+            "originalName": "〽️ VENEZUELA",
+            "displayName": "〽️ VENEZUELA",
+            "hidden": false
+          },
+          {
+            "order": 37,
+            "key": "f_n2xgmt7zhk",
+            "name": "〽️ COLOMBIA",
+            "originalName": "〽️ COLOMBIA",
+            "displayName": "〽️ COLOMBIA",
+            "hidden": false
+          },
+          {
+            "order": 38,
+            "key": "f_wzlafk7zhk",
+            "name": "〽️ BOLIVIA",
+            "originalName": "〽️ BOLIVIA",
+            "displayName": "〽️ BOLIVIA",
+            "hidden": false
+          },
+          {
+            "order": 39,
+            "key": "f_lqetfr7zhk",
+            "name": "〽️ ESTADOS UNIDOS",
+            "originalName": "〽️ ESTADOS UNIDOS",
+            "displayName": "〽️ ESTADOS UNIDOS",
+            "hidden": false
+          },
+          {
+            "order": 40,
+            "key": "f_604xpk7zhk",
+            "name": "〽️ EQUADOR",
+            "originalName": "〽️ EQUADOR",
+            "displayName": "〽️ EQUADOR",
+            "hidden": false
+          },
+          {
+            "order": 41,
+            "key": "f_i9ktgh7zhk",
+            "name": "〽️ CHILE",
+            "originalName": "〽️ CHILE",
+            "displayName": "〽️ CHILE",
+            "hidden": false
+          },
+          {
+            "order": 42,
+            "key": "f_h5etj07zhk",
+            "name": "〽️ 24H MUSICAS",
+            "originalName": "〽️ 24H MUSICAS",
+            "displayName": "〽️ 24H MUSICAS",
+            "hidden": false
+          },
+          {
+            "order": 43,
+            "key": "f_rg3nyk7zhk",
+            "name": "〽️ 24H CHAVES",
+            "originalName": "〽️ 24H CHAVES",
+            "displayName": "〽️ 24H CHAVES",
+            "hidden": false
+          },
+          {
+            "order": 44,
+            "key": "f_m72jl17zhk",
+            "name": "〽️ 24H LOUVOR",
+            "originalName": "〽️ 24H LOUVOR",
+            "displayName": "〽️ 24H LOUVOR",
+            "hidden": false
+          },
+          {
+            "order": 45,
+            "key": "f_pgwcvs7zhk",
+            "name": "〽️  24H UFC",
+            "originalName": "〽️  24H UFC",
+            "displayName": "〽️  24H UFC",
+            "hidden": false
+          },
+          {
+            "order": 46,
+            "key": "f_y11wsr7zhk",
+            "name": "〽️  24H DESENHOS",
+            "originalName": "〽️  24H DESENHOS",
+            "displayName": "〽️  24H DESENHOS",
+            "hidden": false
+          },
+          {
+            "order": 47,
+            "key": "f_veiols7zhk",
+            "name": "〽️ 24H SÉRIES",
+            "originalName": "〽️ 24H SÉRIES",
+            "displayName": "〽️ 24H SÉRIES",
+            "hidden": false
+          },
+          {
+            "order": 48,
+            "key": "f_eu9x8r7zhk",
+            "name": "〽️  24H ANIMES",
+            "originalName": "〽️  24H ANIMES",
+            "displayName": "〽️  24H ANIMES",
+            "hidden": false
           }
         ]
       }
