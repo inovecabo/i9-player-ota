@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1796856144425,
+  "updatedAt": 1796856197624,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -30,7 +30,7 @@
     },
     {
       "mac": "00:E0:B4:9A:CB:8E",
-      "status": "blocked",
+      "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "i9play",
