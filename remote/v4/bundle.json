@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1796855942553,
+  "updatedAt": 1796856074462,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -3776,26 +3776,6 @@
           },
           {
             "order": 8,
-            "key": "f_q46dcf14l6",
-            "id": "42",
-            "name": "Canais | Adultos +18 XXX",
-            "originalName": "Canais | Adultos +18 XXX",
-            "alias": "Adultos +18 XXX",
-            "displayName": "Adultos +18 XXX",
-            "hidden": true
-          },
-          {
-            "order": 9,
-            "key": "f_86z26114l6",
-            "id": "43",
-            "name": "Canais | Adultos OnlyFans +18 XXX",
-            "originalName": "Canais | Adultos OnlyFans +18 XXX",
-            "alias": "Adultos OnlyFans +18 XXX",
-            "displayName": "Adultos OnlyFans +18 XXX",
-            "hidden": true
-          },
-          {
-            "order": 10,
             "key": "f_3ji7bu14l6",
             "id": "25",
             "name": "Canais | Amazon Prime",
@@ -3805,7 +3785,7 @@
             "hidden": true
           },
           {
-            "order": 11,
+            "order": 9,
             "key": "f_kqbpb314l6",
             "id": "2",
             "name": "Canais | Area do Cliente",
@@ -3815,7 +3795,7 @@
             "hidden": true
           },
           {
-            "order": 12,
+            "order": 10,
             "key": "f_rqn1i314l6",
             "id": "7",
             "name": "Canais | Band",
@@ -3825,7 +3805,7 @@
             "hidden": false
           },
           {
-            "order": 13,
+            "order": 11,
             "key": "f_244yyn14l6",
             "id": "4",
             "name": "Canais | Globos",
@@ -3835,7 +3815,7 @@
             "hidden": false
           },
           {
-            "order": 14,
+            "order": 12,
             "key": "f_7fw0b514l6",
             "id": "6",
             "name": "Canais | Record TV",
@@ -3845,7 +3825,7 @@
             "hidden": false
           },
           {
-            "order": 15,
+            "order": 13,
             "key": "f_zirlac14l6",
             "id": "8",
             "name": "Canais | Sbt",
@@ -3855,7 +3835,7 @@
             "hidden": false
           },
           {
-            "order": 16,
+            "order": 14,
             "key": "f_pcujfy14l6",
             "id": "27",
             "name": "Canais | Cazé TV",
@@ -3865,7 +3845,7 @@
             "hidden": true
           },
           {
-            "order": 17,
+            "order": 15,
             "key": "f_683lzb14l6",
             "id": "33",
             "name": "Canais | Cine Sky",
@@ -3875,7 +3855,7 @@
             "hidden": false
           },
           {
-            "order": 18,
+            "order": 16,
             "key": "f_ekgf0s14l6",
             "id": "44",
             "name": "Canais |  Danz",
@@ -3886,7 +3866,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 19,
+            "order": 17,
             "key": "f_tuy4li14l6",
             "id": "18",
             "name": "Canais | Esportes",
@@ -3897,7 +3877,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 20,
+            "order": 18,
             "key": "f_v8dun314l6",
             "id": "20",
             "name": "Canais | Espn",
@@ -3908,7 +3888,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 21,
+            "order": 19,
             "key": "f_8dft5v14l6",
             "id": "45",
             "name": "Canais |  NSports",
@@ -3919,7 +3899,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 22,
+            "order": 20,
             "key": "f_26fsjf14l6",
             "id": "23",
             "name": "Canais | Premiere",
@@ -3930,7 +3910,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 23,
+            "order": 21,
             "key": "f_s3ay1f14l6",
             "id": "19",
             "name": "Canais | SporTV",
@@ -3941,7 +3921,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 24,
+            "order": 22,
             "key": "f_5epo3l14l6",
             "id": "21",
             "name": "Canais | X Sports",
@@ -3952,7 +3932,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 25,
+            "order": 23,
             "key": "f_i4ov8s14l6",
             "id": "28",
             "name": "Canais | Disney+",
@@ -3962,7 +3942,7 @@
             "hidden": false
           },
           {
-            "order": 26,
+            "order": 24,
             "key": "f_p6d4la14l6",
             "id": "13",
             "name": "Canais | Documentários",
@@ -3972,7 +3952,7 @@
             "hidden": false
           },
           {
-            "order": 27,
+            "order": 25,
             "key": "f_e4murh14l6",
             "id": "14",
             "name": "Canais | Filmes e Séries",
@@ -3982,7 +3962,7 @@
             "hidden": false
           },
           {
-            "order": 28,
+            "order": 26,
             "key": "f_r6w40314l6",
             "id": "22",
             "name": "Canais | Ge TV",
@@ -3992,7 +3972,7 @@
             "hidden": true
           },
           {
-            "order": 29,
+            "order": 27,
             "key": "f_bfhcz914l6",
             "id": "30",
             "name": "Canais | Goat",
@@ -4002,7 +3982,7 @@
             "hidden": false
           },
           {
-            "order": 30,
+            "order": 28,
             "key": "f_av2knx14l6",
             "id": "16",
             "name": "Canais | Hbo",
@@ -4012,7 +3992,7 @@
             "hidden": false
           },
           {
-            "order": 31,
+            "order": 29,
             "key": "f_y3gyko14l6",
             "id": "17",
             "name": "Canais | Infantis",
@@ -4022,7 +4002,7 @@
             "hidden": false
           },
           {
-            "order": 32,
+            "order": 30,
             "key": "f_i1gvw714l6",
             "id": "31",
             "name": "Canais | Lutas Combate & Ufc",
@@ -4032,7 +4012,7 @@
             "hidden": false
           },
           {
-            "order": 33,
+            "order": 31,
             "key": "f_r38bgr14l6",
             "id": "29",
             "name": "Canais | Max",
@@ -4042,7 +4022,7 @@
             "hidden": true
           },
           {
-            "order": 34,
+            "order": 32,
             "key": "f_mgdzi314l6",
             "id": "32",
             "name": "Canais | Nba",
@@ -4052,7 +4032,7 @@
             "hidden": true
           },
           {
-            "order": 35,
+            "order": 33,
             "key": "f_iy78qu14l6",
             "id": "10",
             "name": "Canais | Notícias",
@@ -4062,7 +4042,7 @@
             "hidden": false
           },
           {
-            "order": 36,
+            "order": 34,
             "key": "f_cozva814l6",
             "id": "26",
             "name": "Canais | Paramount+",
@@ -4072,7 +4052,7 @@
             "hidden": false
           },
           {
-            "order": 37,
+            "order": 35,
             "key": "f_x6uloi14l6",
             "id": "11",
             "name": "Canais | Religiosos",
@@ -4082,7 +4062,7 @@
             "hidden": false
           },
           {
-            "order": 38,
+            "order": 36,
             "key": "f_a2a4pb14l6",
             "id": "34",
             "name": "Canais | Runtime",
@@ -4092,7 +4072,7 @@
             "hidden": true
           },
           {
-            "order": 39,
+            "order": 37,
             "key": "f_egg8h414l6",
             "id": "24",
             "name": "Canais | SportyNet",
@@ -4102,7 +4082,7 @@
             "hidden": true
           },
           {
-            "order": 40,
+            "order": 38,
             "key": "f_9you3j14l6",
             "id": "15",
             "name": "Canais | Telecine",
@@ -4112,7 +4092,7 @@
             "hidden": false
           },
           {
-            "order": 41,
+            "order": 39,
             "key": "f_6mhedx14l6",
             "id": "12",
             "name": "Canais | Variedades",
@@ -4122,7 +4102,7 @@
             "hidden": false
           },
           {
-            "order": 42,
+            "order": 40,
             "key": "f_uspsnmn9yv",
             "id": "194",
             "name": "Canais | Jogos do Dia",
@@ -4148,8 +4128,6 @@
         "24h Séries de TV",
         "24h Ufc Fight",
         "4k",
-        "Adultos +18 XXX",
-        "Adultos OnlyFans +18 XXX",
         "Amazon Prime",
         "Area do Cliente",
         "Cazé TV",
@@ -4253,8 +4231,6 @@
         "4k",
         "A Fazenda",
         "Abertos",
-        "Adultos +18 XXX",
-        "Adultos OnlyFans +18 XXX",
         "Amazon Prime",
         "Area do Cliente",
         "Band",
@@ -5404,7 +5380,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1796855942553,
+    "updatedAt": 1796856074462,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -5439,7 +5415,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796855942553,
+      "updatedAt": 1796856074462,
       "folders": {
         "movies": [
           {
@@ -7711,7 +7687,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1796855942553,
+      "updatedAt": 1796856074462,
       "folders": {
         "movies": [
           {
@@ -8046,8 +8022,8 @@
       "enabled": true,
       "isDefault": true,
       "isOpenServer": false,
-      "lockFolders": true,
-      "updatedAt": 1796855942553,
+      "lockFolders": false,
+      "updatedAt": 1796856074462,
       "folders": {
         "movies": [
           {
@@ -8948,26 +8924,6 @@
           },
           {
             "order": 8,
-            "key": "f_q46dcf14l6",
-            "id": "42",
-            "name": "Canais | Adultos +18 XXX",
-            "originalName": "Canais | Adultos +18 XXX",
-            "alias": "Adultos +18 XXX",
-            "displayName": "Adultos +18 XXX",
-            "hidden": true
-          },
-          {
-            "order": 9,
-            "key": "f_86z26114l6",
-            "id": "43",
-            "name": "Canais | Adultos OnlyFans +18 XXX",
-            "originalName": "Canais | Adultos OnlyFans +18 XXX",
-            "alias": "Adultos OnlyFans +18 XXX",
-            "displayName": "Adultos OnlyFans +18 XXX",
-            "hidden": true
-          },
-          {
-            "order": 10,
             "key": "f_3ji7bu14l6",
             "id": "25",
             "name": "Canais | Amazon Prime",
@@ -8977,7 +8933,7 @@
             "hidden": true
           },
           {
-            "order": 11,
+            "order": 9,
             "key": "f_kqbpb314l6",
             "id": "2",
             "name": "Canais | Area do Cliente",
@@ -8987,7 +8943,7 @@
             "hidden": true
           },
           {
-            "order": 12,
+            "order": 10,
             "key": "f_rqn1i314l6",
             "id": "7",
             "name": "Canais | Band",
@@ -8997,7 +8953,7 @@
             "hidden": false
           },
           {
-            "order": 13,
+            "order": 11,
             "key": "f_244yyn14l6",
             "id": "4",
             "name": "Canais | Globos",
@@ -9007,7 +8963,7 @@
             "hidden": false
           },
           {
-            "order": 14,
+            "order": 12,
             "key": "f_7fw0b514l6",
             "id": "6",
             "name": "Canais | Record TV",
@@ -9017,7 +8973,7 @@
             "hidden": false
           },
           {
-            "order": 15,
+            "order": 13,
             "key": "f_zirlac14l6",
             "id": "8",
             "name": "Canais | Sbt",
@@ -9027,7 +8983,7 @@
             "hidden": false
           },
           {
-            "order": 16,
+            "order": 14,
             "key": "f_pcujfy14l6",
             "id": "27",
             "name": "Canais | Cazé TV",
@@ -9037,7 +8993,7 @@
             "hidden": true
           },
           {
-            "order": 17,
+            "order": 15,
             "key": "f_683lzb14l6",
             "id": "33",
             "name": "Canais | Cine Sky",
@@ -9047,7 +9003,7 @@
             "hidden": false
           },
           {
-            "order": 18,
+            "order": 16,
             "key": "f_ekgf0s14l6",
             "id": "44",
             "name": "Canais |  Danz",
@@ -9058,7 +9014,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 19,
+            "order": 17,
             "key": "f_tuy4li14l6",
             "id": "18",
             "name": "Canais | Esportes",
@@ -9069,7 +9025,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 20,
+            "order": 18,
             "key": "f_v8dun314l6",
             "id": "20",
             "name": "Canais | Espn",
@@ -9080,7 +9036,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 21,
+            "order": 19,
             "key": "f_8dft5v14l6",
             "id": "45",
             "name": "Canais |  NSports",
@@ -9091,7 +9047,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 22,
+            "order": 20,
             "key": "f_26fsjf14l6",
             "id": "23",
             "name": "Canais | Premiere",
@@ -9102,7 +9058,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 23,
+            "order": 21,
             "key": "f_s3ay1f14l6",
             "id": "19",
             "name": "Canais | SporTV",
@@ -9113,7 +9069,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 24,
+            "order": 22,
             "key": "f_5epo3l14l6",
             "id": "21",
             "name": "Canais | X Sports",
@@ -9124,7 +9080,7 @@
             "mergedGroupId": "grp_d5sccvjuxy"
           },
           {
-            "order": 25,
+            "order": 23,
             "key": "f_i4ov8s14l6",
             "id": "28",
             "name": "Canais | Disney+",
@@ -9134,7 +9090,7 @@
             "hidden": false
           },
           {
-            "order": 26,
+            "order": 24,
             "key": "f_p6d4la14l6",
             "id": "13",
             "name": "Canais | Documentários",
@@ -9144,7 +9100,7 @@
             "hidden": false
           },
           {
-            "order": 27,
+            "order": 25,
             "key": "f_e4murh14l6",
             "id": "14",
             "name": "Canais | Filmes e Séries",
@@ -9154,7 +9110,7 @@
             "hidden": false
           },
           {
-            "order": 28,
+            "order": 26,
             "key": "f_r6w40314l6",
             "id": "22",
             "name": "Canais | Ge TV",
@@ -9164,7 +9120,7 @@
             "hidden": true
           },
           {
-            "order": 29,
+            "order": 27,
             "key": "f_bfhcz914l6",
             "id": "30",
             "name": "Canais | Goat",
@@ -9174,7 +9130,7 @@
             "hidden": false
           },
           {
-            "order": 30,
+            "order": 28,
             "key": "f_av2knx14l6",
             "id": "16",
             "name": "Canais | Hbo",
@@ -9184,7 +9140,7 @@
             "hidden": false
           },
           {
-            "order": 31,
+            "order": 29,
             "key": "f_y3gyko14l6",
             "id": "17",
             "name": "Canais | Infantis",
@@ -9194,7 +9150,7 @@
             "hidden": false
           },
           {
-            "order": 32,
+            "order": 30,
             "key": "f_i1gvw714l6",
             "id": "31",
             "name": "Canais | Lutas Combate & Ufc",
@@ -9204,7 +9160,7 @@
             "hidden": false
           },
           {
-            "order": 33,
+            "order": 31,
             "key": "f_r38bgr14l6",
             "id": "29",
             "name": "Canais | Max",
@@ -9214,7 +9170,7 @@
             "hidden": true
           },
           {
-            "order": 34,
+            "order": 32,
             "key": "f_mgdzi314l6",
             "id": "32",
             "name": "Canais | Nba",
@@ -9224,7 +9180,7 @@
             "hidden": true
           },
           {
-            "order": 35,
+            "order": 33,
             "key": "f_iy78qu14l6",
             "id": "10",
             "name": "Canais | Notícias",
@@ -9234,7 +9190,7 @@
             "hidden": false
           },
           {
-            "order": 36,
+            "order": 34,
             "key": "f_cozva814l6",
             "id": "26",
             "name": "Canais | Paramount+",
@@ -9244,7 +9200,7 @@
             "hidden": false
           },
           {
-            "order": 37,
+            "order": 35,
             "key": "f_x6uloi14l6",
             "id": "11",
             "name": "Canais | Religiosos",
@@ -9254,7 +9210,7 @@
             "hidden": false
           },
           {
-            "order": 38,
+            "order": 36,
             "key": "f_a2a4pb14l6",
             "id": "34",
             "name": "Canais | Runtime",
@@ -9264,7 +9220,7 @@
             "hidden": true
           },
           {
-            "order": 39,
+            "order": 37,
             "key": "f_egg8h414l6",
             "id": "24",
             "name": "Canais | SportyNet",
@@ -9274,7 +9230,7 @@
             "hidden": true
           },
           {
-            "order": 40,
+            "order": 38,
             "key": "f_9you3j14l6",
             "id": "15",
             "name": "Canais | Telecine",
@@ -9284,7 +9240,7 @@
             "hidden": false
           },
           {
-            "order": 41,
+            "order": 39,
             "key": "f_6mhedx14l6",
             "id": "12",
             "name": "Canais | Variedades",
@@ -9294,7 +9250,7 @@
             "hidden": false
           },
           {
-            "order": 42,
+            "order": 40,
             "key": "f_uspsnmn9yv",
             "id": "194",
             "name": "Canais | Jogos do Dia",
@@ -9315,7 +9271,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1796855942553,
+      "updatedAt": 1796856074462,
       "folders": {
         "movies": [
           {
