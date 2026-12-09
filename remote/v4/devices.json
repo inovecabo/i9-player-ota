@@ -1,10 +1,12 @@
 {
   "schema": 4,
-  "updatedAt": 1796703951030,
+  "updatedAt": 1796855942553,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
       "status": "allowed",
+      "username": "i9play",
+      "serverUrl": "http://onez1.site",
       "serverHost": "onez1.site",
       "remoteCacheClearAt": 1796144469032,
       "updatedAt": 1796702287068
@@ -12,9 +14,29 @@
     {
       "mac": "E8:35:59:A9:59:3E",
       "status": "allowed",
+      "username": "julio293@i9.com",
+      "serverUrl": "http://ooo.fo",
       "serverHost": "ooo.fo",
       "remoteCacheClearAt": 1796144469032,
       "updatedAt": 1795966222945
+    },
+    {
+      "mac": "AC:43:50:27:9A:52",
+      "status": "allowed",
+      "username": "i9play",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1796727380849
+    },
+    {
+      "mac": "00:E0:B4:9A:CB:8E",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "i9play",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1796855796366
     }
   ]
 }
