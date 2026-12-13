@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797132905008,
+  "updatedAt": 1797132938609,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -13,7 +13,7 @@
     },
     {
       "mac": "E8:35:59:A9:59:3E",
-      "status": "blocked",
+      "status": "allowed",
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
