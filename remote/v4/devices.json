@@ -1,24 +1,24 @@
 {
   "schema": 4,
-  "updatedAt": 1797117757664,
+  "updatedAt": 1797132905008,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
       "status": "allowed",
-      "username": "djol@i9.com",
+      "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1796952514742
+      "updatedAt": 1797119398052
     },
     {
       "mac": "E8:35:59:A9:59:3E",
-      "status": "allowed",
-      "username": "julio293@i9.com",
-      "serverUrl": "http://ooo.fo",
-      "serverHost": "ooo.fo",
+      "status": "blocked",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1796952969252
+      "updatedAt": 1797119525012
     },
     {
       "mac": "AC:43:50:27:9A:52",
@@ -36,7 +36,7 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
-      "updatedAt": 1797116759406
+      "updatedAt": 1797132658868
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
