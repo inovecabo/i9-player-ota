@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1797117757664,
+  "updatedAt": 1797132905008,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -3339,6 +3339,494 @@
             "originalName": "〽️Legendados",
             "displayName": "〽️Legendados",
             "hidden": false
+          },
+          {
+            "order": 47,
+            "key": "f_1sj43aioix",
+            "name": "Filmes de 2025",
+            "originalName": "Filmes de 2025",
+            "displayName": "Filmes de 2025",
+            "hidden": false
+          },
+          {
+            "order": 48,
+            "key": "f_c1w6nzioix",
+            "name": "Filmes de 2024",
+            "originalName": "Filmes de 2024",
+            "displayName": "Filmes de 2024",
+            "hidden": false
+          },
+          {
+            "order": 49,
+            "key": "f_cxko49ioix",
+            "name": "Filmes de 2023",
+            "originalName": "Filmes de 2023",
+            "displayName": "Filmes de 2023",
+            "hidden": false
+          },
+          {
+            "order": 50,
+            "key": "f_6hwnjhioix",
+            "name": "Filmes de 2022",
+            "originalName": "Filmes de 2022",
+            "displayName": "Filmes de 2022",
+            "hidden": false
+          },
+          {
+            "order": 51,
+            "key": "f_xz4qekioix",
+            "name": "Filmes de 2021",
+            "originalName": "Filmes de 2021",
+            "displayName": "Filmes de 2021",
+            "hidden": false
+          },
+          {
+            "order": 52,
+            "key": "f_fi0m43ioix",
+            "name": "Biografia",
+            "originalName": "Biografia",
+            "displayName": "Biografia",
+            "hidden": false
+          },
+          {
+            "order": 53,
+            "key": "f_w6gtooioix",
+            "name": "Comédia Romântica",
+            "originalName": "Comédia Romântica",
+            "displayName": "Comédia Romântica",
+            "hidden": false
+          },
+          {
+            "order": 54,
+            "key": "f_8ng9w9ioix",
+            "name": "Erótico",
+            "originalName": "Erótico",
+            "displayName": "Erótico",
+            "hidden": false
+          },
+          {
+            "order": 55,
+            "key": "f_y6hupgioix",
+            "name": "Extras",
+            "originalName": "Extras",
+            "displayName": "Extras",
+            "hidden": false
+          },
+          {
+            "order": 56,
+            "key": "f_ec4nuxioix",
+            "name": "Histórico",
+            "originalName": "Histórico",
+            "displayName": "Histórico",
+            "hidden": false
+          },
+          {
+            "order": 57,
+            "key": "f_89db46ioix",
+            "name": "Musical",
+            "originalName": "Musical",
+            "displayName": "Musical",
+            "hidden": false
+          },
+          {
+            "order": 58,
+            "key": "f_qf373uioix",
+            "name": "Policial",
+            "originalName": "Policial",
+            "displayName": "Policial",
+            "hidden": false
+          },
+          {
+            "order": 59,
+            "key": "f_rdkugzioix",
+            "name": "Religioso",
+            "originalName": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false
+          },
+          {
+            "order": 60,
+            "key": "f_myy9oyioix",
+            "name": "Show",
+            "originalName": "Show",
+            "displayName": "Show",
+            "hidden": false
+          },
+          {
+            "order": 61,
+            "key": "f_hg7oeoioix",
+            "name": "Épico",
+            "originalName": "Épico",
+            "displayName": "Épico",
+            "hidden": false
+          },
+          {
+            "order": 62,
+            "key": "f_9wqmoaioix",
+            "name": "Legendado | Animação",
+            "originalName": "Legendado | Animação",
+            "displayName": "Legendado | Animação",
+            "hidden": false
+          },
+          {
+            "order": 63,
+            "key": "f_kikxjgioix",
+            "name": "Legendado | Anime",
+            "originalName": "Legendado | Anime",
+            "displayName": "Legendado | Anime",
+            "hidden": false
+          },
+          {
+            "order": 64,
+            "key": "f_79wgriioix",
+            "name": "Legendado | Aventura",
+            "originalName": "Legendado | Aventura",
+            "displayName": "Legendado | Aventura",
+            "hidden": false
+          },
+          {
+            "order": 65,
+            "key": "f_d0hdf9ioix",
+            "name": "Legendado | Ação",
+            "originalName": "Legendado | Ação",
+            "displayName": "Legendado | Ação",
+            "hidden": false
+          },
+          {
+            "order": 66,
+            "key": "f_klmzmyioix",
+            "name": "Legendado | Biografia",
+            "originalName": "Legendado | Biografia",
+            "displayName": "Legendado | Biografia",
+            "hidden": false
+          },
+          {
+            "order": 67,
+            "key": "f_3ztam8ioix",
+            "name": "Legendado | Comédia",
+            "originalName": "Legendado | Comédia",
+            "displayName": "Legendado | Comédia",
+            "hidden": false
+          },
+          {
+            "order": 68,
+            "key": "f_h5ycx3ioix",
+            "name": "Legendado | Comédia Romântica",
+            "originalName": "Legendado | Comédia Romântica",
+            "displayName": "Legendado | Comédia Romântica",
+            "hidden": false
+          },
+          {
+            "order": 69,
+            "key": "f_dce4jnioix",
+            "name": "Legendado | Documentário",
+            "originalName": "Legendado | Documentário",
+            "displayName": "Legendado | Documentário",
+            "hidden": false
+          },
+          {
+            "order": 70,
+            "key": "f_ycpr5oioix",
+            "name": "Legendado | Drama",
+            "originalName": "Legendado | Drama",
+            "displayName": "Legendado | Drama",
+            "hidden": false
+          },
+          {
+            "order": 71,
+            "key": "f_sz593wioix",
+            "name": "Legendado | Erótico",
+            "originalName": "Legendado | Erótico",
+            "displayName": "Legendado | Erótico",
+            "hidden": false
+          },
+          {
+            "order": 72,
+            "key": "f_wuffylioix",
+            "name": "Legendado | Fantasia",
+            "originalName": "Legendado | Fantasia",
+            "displayName": "Legendado | Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 73,
+            "key": "f_f25h00ioix",
+            "name": "Legendado | Faroeste",
+            "originalName": "Legendado | Faroeste",
+            "displayName": "Legendado | Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 74,
+            "key": "f_n7p0ruioix",
+            "name": "Legendado | Ficção Científica",
+            "originalName": "Legendado | Ficção Científica",
+            "displayName": "Legendado | Ficção Científica",
+            "hidden": false
+          },
+          {
+            "order": 75,
+            "key": "f_u7k2hdioix",
+            "name": "Legendado | Guerra",
+            "originalName": "Legendado | Guerra",
+            "displayName": "Legendado | Guerra",
+            "hidden": false
+          },
+          {
+            "order": 76,
+            "key": "f_1yjk4aioix",
+            "name": "Legendado | Histórico",
+            "originalName": "Legendado | Histórico",
+            "displayName": "Legendado | Histórico",
+            "hidden": false
+          },
+          {
+            "order": 77,
+            "key": "f_cr59jtioix",
+            "name": "Legendado | Musical",
+            "originalName": "Legendado | Musical",
+            "displayName": "Legendado | Musical",
+            "hidden": false
+          },
+          {
+            "order": 78,
+            "key": "f_bliu0tioix",
+            "name": "Legendado | Romance",
+            "originalName": "Legendado | Romance",
+            "displayName": "Legendado | Romance",
+            "hidden": false
+          },
+          {
+            "order": 79,
+            "key": "f_zdgyxdioix",
+            "name": "Legendado | Show",
+            "originalName": "Legendado | Show",
+            "displayName": "Legendado | Show",
+            "hidden": false
+          },
+          {
+            "order": 80,
+            "key": "f_zdpszpioix",
+            "name": "Legendado | Suspense",
+            "originalName": "Legendado | Suspense",
+            "displayName": "Legendado | Suspense",
+            "hidden": false
+          },
+          {
+            "order": 81,
+            "key": "f_ru0vshioix",
+            "name": "Legendado | Terror",
+            "originalName": "Legendado | Terror",
+            "displayName": "Legendado | Terror",
+            "hidden": false
+          },
+          {
+            "order": 82,
+            "key": "f_hknh11ioix",
+            "name": "Nacional | Animação",
+            "originalName": "Nacional | Animação",
+            "displayName": "Nacional | Animação",
+            "hidden": false
+          },
+          {
+            "order": 83,
+            "key": "f_7wktgkioix",
+            "name": "Nacional | Aventura",
+            "originalName": "Nacional | Aventura",
+            "displayName": "Nacional | Aventura",
+            "hidden": false
+          },
+          {
+            "order": 84,
+            "key": "f_evgzyyioix",
+            "name": "Nacional | Ação",
+            "originalName": "Nacional | Ação",
+            "displayName": "Nacional | Ação",
+            "hidden": false
+          },
+          {
+            "order": 85,
+            "key": "f_m60r77ioix",
+            "name": "Nacional | Biografia",
+            "originalName": "Nacional | Biografia",
+            "displayName": "Nacional | Biografia",
+            "hidden": false
+          },
+          {
+            "order": 86,
+            "key": "f_x67pnoioix",
+            "name": "Nacional | Comédia",
+            "originalName": "Nacional | Comédia",
+            "displayName": "Nacional | Comédia",
+            "hidden": false
+          },
+          {
+            "order": 87,
+            "key": "f_sbg1ccioix",
+            "name": "Nacional | Documentário",
+            "originalName": "Nacional | Documentário",
+            "displayName": "Nacional | Documentário",
+            "hidden": false
+          },
+          {
+            "order": 88,
+            "key": "f_iufzrwioix",
+            "name": "Nacional | Drama",
+            "originalName": "Nacional | Drama",
+            "displayName": "Nacional | Drama",
+            "hidden": false
+          },
+          {
+            "order": 89,
+            "key": "f_npap2eioix",
+            "name": "Nacional | Erótico",
+            "originalName": "Nacional | Erótico",
+            "displayName": "Nacional | Erótico",
+            "hidden": false
+          },
+          {
+            "order": 90,
+            "key": "f_95ag24ioix",
+            "name": "Nacional | Família",
+            "originalName": "Nacional | Família",
+            "displayName": "Nacional | Família",
+            "hidden": false
+          },
+          {
+            "order": 91,
+            "key": "f_40q4o2ioix",
+            "name": "Nacional | Fantasia",
+            "originalName": "Nacional | Fantasia",
+            "displayName": "Nacional | Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 92,
+            "key": "f_h77gojioix",
+            "name": "Nacional | Faroeste",
+            "originalName": "Nacional | Faroeste",
+            "displayName": "Nacional | Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 93,
+            "key": "f_u1hcbfioix",
+            "name": "Nacional | Ficção Científica",
+            "originalName": "Nacional | Ficção Científica",
+            "displayName": "Nacional | Ficção Científica",
+            "hidden": false
+          },
+          {
+            "order": 94,
+            "key": "f_wfvn3iioix",
+            "name": "Nacional | Guerra",
+            "originalName": "Nacional | Guerra",
+            "displayName": "Nacional | Guerra",
+            "hidden": false
+          },
+          {
+            "order": 95,
+            "key": "f_xg584lioix",
+            "name": "Nacional | Histórico",
+            "originalName": "Nacional | Histórico",
+            "displayName": "Nacional | Histórico",
+            "hidden": false
+          },
+          {
+            "order": 96,
+            "key": "f_5xefowioix",
+            "name": "Nacional | Musical",
+            "originalName": "Nacional | Musical",
+            "displayName": "Nacional | Musical",
+            "hidden": false
+          },
+          {
+            "order": 97,
+            "key": "f_7sgvknioix",
+            "name": "Nacional | Policial",
+            "originalName": "Nacional | Policial",
+            "displayName": "Nacional | Policial",
+            "hidden": false
+          },
+          {
+            "order": 98,
+            "key": "f_pmf9cmioix",
+            "name": "Nacional | Religioso",
+            "originalName": "Nacional | Religioso",
+            "displayName": "Nacional | Religioso",
+            "hidden": false
+          },
+          {
+            "order": 99,
+            "key": "f_e9ag20ioix",
+            "name": "Nacional | Romance",
+            "originalName": "Nacional | Romance",
+            "displayName": "Nacional | Romance",
+            "hidden": false
+          },
+          {
+            "order": 100,
+            "key": "f_ixe08rioix",
+            "name": "Nacional | Suspense",
+            "originalName": "Nacional | Suspense",
+            "displayName": "Nacional | Suspense",
+            "hidden": false
+          },
+          {
+            "order": 101,
+            "key": "f_y57qyzioix",
+            "name": "Nacional | Terror",
+            "originalName": "Nacional | Terror",
+            "displayName": "Nacional | Terror",
+            "hidden": false
+          },
+          {
+            "order": 102,
+            "key": "f_3zdc0rioix",
+            "name": "Nacional | Épico",
+            "originalName": "Nacional | Épico",
+            "displayName": "Nacional | Épico",
+            "hidden": false
+          },
+          {
+            "order": 103,
+            "key": "f_4yfd2lioix",
+            "name": "Amazon Prime Video",
+            "originalName": "Amazon Prime Video",
+            "displayName": "Amazon Prime Video",
+            "hidden": false
+          },
+          {
+            "order": 104,
+            "key": "f_an0qaqioix",
+            "name": "Discovery+",
+            "originalName": "Discovery+",
+            "displayName": "Discovery+",
+            "hidden": false
+          },
+          {
+            "order": 105,
+            "key": "f_7m6g0iioix",
+            "name": "Globoplay + Canais Globo",
+            "originalName": "Globoplay + Canais Globo",
+            "displayName": "Globoplay + Canais Globo",
+            "hidden": false
+          },
+          {
+            "order": 106,
+            "key": "f_7ginxsioix",
+            "name": "Lionsgate+",
+            "originalName": "Lionsgate+",
+            "displayName": "Lionsgate+",
+            "hidden": false
+          },
+          {
+            "order": 107,
+            "key": "f_8393t2ioix",
+            "name": "Doramas",
+            "originalName": "Doramas",
+            "displayName": "Doramas",
+            "hidden": false
           }
         ],
         "series": [
@@ -3898,6 +4386,870 @@
             "name": "〽️ Outras Produtoras",
             "originalName": "〽️ Outras Produtoras",
             "displayName": "〽️ Outras Produtoras",
+            "hidden": false
+          },
+          {
+            "order": 59,
+            "key": "f_7foa2mioix",
+            "name": "Discovery+",
+            "originalName": "Discovery+",
+            "displayName": "Discovery+",
+            "hidden": false
+          },
+          {
+            "order": 60,
+            "key": "f_luvmo8ioix",
+            "name": "Globoplay + Canais Globo",
+            "originalName": "Globoplay + Canais Globo",
+            "displayName": "Globoplay + Canais Globo",
+            "hidden": false
+          },
+          {
+            "order": 61,
+            "key": "f_eo0aq4ioix",
+            "name": "Letra - A",
+            "originalName": "Letra - A",
+            "displayName": "Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 62,
+            "key": "f_4qqgp2ioiy",
+            "name": "Animes | Letra - A",
+            "originalName": "Animes | Letra - A",
+            "displayName": "Animes | Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 63,
+            "key": "f_e5c8rjioiy",
+            "name": "Desenhos | Letra - A",
+            "originalName": "Desenhos | Letra - A",
+            "displayName": "Desenhos | Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 64,
+            "key": "f_wj1mzzioiy",
+            "name": "Novelas | Letra - A",
+            "originalName": "Novelas | Letra - A",
+            "displayName": "Novelas | Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 65,
+            "key": "f_r67ed9ioiy",
+            "name": "Letra - B",
+            "originalName": "Letra - B",
+            "displayName": "Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 66,
+            "key": "f_46i0wpioiy",
+            "name": "Animes | Letra - B",
+            "originalName": "Animes | Letra - B",
+            "displayName": "Animes | Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 67,
+            "key": "f_nvg91mioiy",
+            "name": "Desenhos | Letra - B",
+            "originalName": "Desenhos | Letra - B",
+            "displayName": "Desenhos | Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 68,
+            "key": "f_34yai4ioiy",
+            "name": "Novelas | Letra - B",
+            "originalName": "Novelas | Letra - B",
+            "displayName": "Novelas | Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 69,
+            "key": "f_kpb7o4ioiy",
+            "name": "Letra - C",
+            "originalName": "Letra - C",
+            "displayName": "Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 70,
+            "key": "f_gt8kslioiy",
+            "name": "Animes | Letra - C",
+            "originalName": "Animes | Letra - C",
+            "displayName": "Animes | Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 71,
+            "key": "f_qvmg28ioiy",
+            "name": "Desenhos | Letra - C",
+            "originalName": "Desenhos | Letra - C",
+            "displayName": "Desenhos | Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 72,
+            "key": "f_rpsrgaioiy",
+            "name": "Novelas | Letra - C",
+            "originalName": "Novelas | Letra - C",
+            "displayName": "Novelas | Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 73,
+            "key": "f_74prwdioiy",
+            "name": "Letra - D",
+            "originalName": "Letra - D",
+            "displayName": "Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 74,
+            "key": "f_3h2167ioiy",
+            "name": "Animes | Letra - D",
+            "originalName": "Animes | Letra - D",
+            "displayName": "Animes | Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 75,
+            "key": "f_5fxifqioiy",
+            "name": "Desenhos | Letra - D",
+            "originalName": "Desenhos | Letra - D",
+            "displayName": "Desenhos | Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 76,
+            "key": "f_pf3enfioiy",
+            "name": "Novelas | Letra - D",
+            "originalName": "Novelas | Letra - D",
+            "displayName": "Novelas | Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 77,
+            "key": "f_qi1iyiioiy",
+            "name": "Letra - E",
+            "originalName": "Letra - E",
+            "displayName": "Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 78,
+            "key": "f_6ybsooioiy",
+            "name": "Animes | Letra - E",
+            "originalName": "Animes | Letra - E",
+            "displayName": "Animes | Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 79,
+            "key": "f_amlj9sioiy",
+            "name": "Desenhos | Letra - E",
+            "originalName": "Desenhos | Letra - E",
+            "displayName": "Desenhos | Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 80,
+            "key": "f_h4doqaioiy",
+            "name": "Novelas | Letra - E",
+            "originalName": "Novelas | Letra - E",
+            "displayName": "Novelas | Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 81,
+            "key": "f_15gezqioiy",
+            "name": "Letra - F",
+            "originalName": "Letra - F",
+            "displayName": "Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 82,
+            "key": "f_t1pw73ioiy",
+            "name": "Animes | Letra - F",
+            "originalName": "Animes | Letra - F",
+            "displayName": "Animes | Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 83,
+            "key": "f_xqiijuioiy",
+            "name": "Desenhos | Letra - F",
+            "originalName": "Desenhos | Letra - F",
+            "displayName": "Desenhos | Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 84,
+            "key": "f_b1u513ioiy",
+            "name": "Novelas | Letra - F",
+            "originalName": "Novelas | Letra - F",
+            "displayName": "Novelas | Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 85,
+            "key": "f_ob2nnsioiy",
+            "name": "Letra - G",
+            "originalName": "Letra - G",
+            "displayName": "Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 86,
+            "key": "f_vdc9pkioiy",
+            "name": "Animes | Letra - G",
+            "originalName": "Animes | Letra - G",
+            "displayName": "Animes | Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 87,
+            "key": "f_ho0rezioiy",
+            "name": "Desenhos | Letra - G",
+            "originalName": "Desenhos | Letra - G",
+            "displayName": "Desenhos | Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 88,
+            "key": "f_0hi87gioiy",
+            "name": "Novelas | Letra - G",
+            "originalName": "Novelas | Letra - G",
+            "displayName": "Novelas | Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 89,
+            "key": "f_w2giupioiy",
+            "name": "Letra - H",
+            "originalName": "Letra - H",
+            "displayName": "Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 90,
+            "key": "f_2hamnwioiy",
+            "name": "Animes | Letra - H",
+            "originalName": "Animes | Letra - H",
+            "displayName": "Animes | Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 91,
+            "key": "f_h6idbtioiy",
+            "name": "Desenhos | Letra - H",
+            "originalName": "Desenhos | Letra - H",
+            "displayName": "Desenhos | Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 92,
+            "key": "f_3b7dbtioiy",
+            "name": "Novelas | Letra - H",
+            "originalName": "Novelas | Letra - H",
+            "displayName": "Novelas | Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 93,
+            "key": "f_keo44gioiy",
+            "name": "Letra - I",
+            "originalName": "Letra - I",
+            "displayName": "Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 94,
+            "key": "f_6hunsxioiy",
+            "name": "Animes | Letra - I",
+            "originalName": "Animes | Letra - I",
+            "displayName": "Animes | Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 95,
+            "key": "f_ah8445ioiy",
+            "name": "Desenhos | Letra - I",
+            "originalName": "Desenhos | Letra - I",
+            "displayName": "Desenhos | Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 96,
+            "key": "f_8kn3pkioiy",
+            "name": "Novelas | Letra - I",
+            "originalName": "Novelas | Letra - I",
+            "displayName": "Novelas | Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 97,
+            "key": "f_wmacekioiy",
+            "name": "Letra - J",
+            "originalName": "Letra - J",
+            "displayName": "Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 98,
+            "key": "f_m8yy9dioiy",
+            "name": "Animes | Letra - J",
+            "originalName": "Animes | Letra - J",
+            "displayName": "Animes | Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 99,
+            "key": "f_1wq2esioiy",
+            "name": "Desenhos | Letra - J",
+            "originalName": "Desenhos | Letra - J",
+            "displayName": "Desenhos | Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 100,
+            "key": "f_8bjs66ioiy",
+            "name": "Novelas | Letra - J",
+            "originalName": "Novelas | Letra - J",
+            "displayName": "Novelas | Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 101,
+            "key": "f_yi2rtmioiy",
+            "name": "Letra - K",
+            "originalName": "Letra - K",
+            "displayName": "Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 102,
+            "key": "f_2yxd9mioiy",
+            "name": "Animes | Letra - K",
+            "originalName": "Animes | Letra - K",
+            "displayName": "Animes | Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 103,
+            "key": "f_wlrzlvioiy",
+            "name": "Desenhos | Letra - K",
+            "originalName": "Desenhos | Letra - K",
+            "displayName": "Desenhos | Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 104,
+            "key": "f_q6df8vioiy",
+            "name": "Novelas | Letra - K",
+            "originalName": "Novelas | Letra - K",
+            "displayName": "Novelas | Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 105,
+            "key": "f_o8u5grioiy",
+            "name": "Letra - L",
+            "originalName": "Letra - L",
+            "displayName": "Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 106,
+            "key": "f_7ndenvioiy",
+            "name": "Animes | Letra - L",
+            "originalName": "Animes | Letra - L",
+            "displayName": "Animes | Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 107,
+            "key": "f_lwdihdioiy",
+            "name": "Desenhos | Letra - L",
+            "originalName": "Desenhos | Letra - L",
+            "displayName": "Desenhos | Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 108,
+            "key": "f_yr3eonioiy",
+            "name": "Novelas | Letra - L",
+            "originalName": "Novelas | Letra - L",
+            "displayName": "Novelas | Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 109,
+            "key": "f_wawcvdioiy",
+            "name": "Letra - M",
+            "originalName": "Letra - M",
+            "displayName": "Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 110,
+            "key": "f_aui8pyioiy",
+            "name": "Animes | Letra - M",
+            "originalName": "Animes | Letra - M",
+            "displayName": "Animes | Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 111,
+            "key": "f_hherxrioiy",
+            "name": "Desenhos | Letra - M",
+            "originalName": "Desenhos | Letra - M",
+            "displayName": "Desenhos | Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 112,
+            "key": "f_nlnv9gioiy",
+            "name": "Novelas | Letra - M",
+            "originalName": "Novelas | Letra - M",
+            "displayName": "Novelas | Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 113,
+            "key": "f_8lnfqhioiy",
+            "name": "Letra - N",
+            "originalName": "Letra - N",
+            "displayName": "Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 114,
+            "key": "f_4bgtgaioiy",
+            "name": "Animes | Letra - N",
+            "originalName": "Animes | Letra - N",
+            "displayName": "Animes | Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 115,
+            "key": "f_l5w81jioiy",
+            "name": "Desenhos | Letra - N",
+            "originalName": "Desenhos | Letra - N",
+            "displayName": "Desenhos | Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 116,
+            "key": "f_98d6c0ioiy",
+            "name": "Novelas | Letra - N",
+            "originalName": "Novelas | Letra - N",
+            "displayName": "Novelas | Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 117,
+            "key": "f_cbduy2ioiy",
+            "name": "Letra - O",
+            "originalName": "Letra - O",
+            "displayName": "Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 118,
+            "key": "f_mh53a5ioiy",
+            "name": "Animes | Letra - O",
+            "originalName": "Animes | Letra - O",
+            "displayName": "Animes | Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 119,
+            "key": "f_camzekioiy",
+            "name": "Desenhos | Letra - O",
+            "originalName": "Desenhos | Letra - O",
+            "displayName": "Desenhos | Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 120,
+            "key": "f_wz4bgnioiy",
+            "name": "Novelas | Letra - O",
+            "originalName": "Novelas | Letra - O",
+            "displayName": "Novelas | Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 121,
+            "key": "f_dxcni4ioiy",
+            "name": "Letra - P",
+            "originalName": "Letra - P",
+            "displayName": "Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 122,
+            "key": "f_ecjv5zioiy",
+            "name": "Animes | Letra - P",
+            "originalName": "Animes | Letra - P",
+            "displayName": "Animes | Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 123,
+            "key": "f_tzq64oioiy",
+            "name": "Desenhos | Letra - P",
+            "originalName": "Desenhos | Letra - P",
+            "displayName": "Desenhos | Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 124,
+            "key": "f_uib7wfioiy",
+            "name": "Novelas | Letra - P",
+            "originalName": "Novelas | Letra - P",
+            "displayName": "Novelas | Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 125,
+            "key": "f_79g5wwioiy",
+            "name": "Letra - Q",
+            "originalName": "Letra - Q",
+            "displayName": "Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 126,
+            "key": "f_n6ws9fioiy",
+            "name": "Animes | Letra - Q",
+            "originalName": "Animes | Letra - Q",
+            "displayName": "Animes | Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 127,
+            "key": "f_znqvsdioiy",
+            "name": "Desenhos | Letra - Q",
+            "originalName": "Desenhos | Letra - Q",
+            "displayName": "Desenhos | Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 128,
+            "key": "f_786ke1ioiy",
+            "name": "Novelas | Letra - Q",
+            "originalName": "Novelas | Letra - Q",
+            "displayName": "Novelas | Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 129,
+            "key": "f_e986zuioiy",
+            "name": "Letra - R",
+            "originalName": "Letra - R",
+            "displayName": "Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 130,
+            "key": "f_uzv4e6ioiy",
+            "name": "Animes | Letra - R",
+            "originalName": "Animes | Letra - R",
+            "displayName": "Animes | Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 131,
+            "key": "f_brw7qzioiy",
+            "name": "Desenhos | Letra - R",
+            "originalName": "Desenhos | Letra - R",
+            "displayName": "Desenhos | Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 132,
+            "key": "f_zfg1hpioiy",
+            "name": "Novelas | Letra - R",
+            "originalName": "Novelas | Letra - R",
+            "displayName": "Novelas | Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 133,
+            "key": "f_1a5a3dioiy",
+            "name": "Letra - S",
+            "originalName": "Letra - S",
+            "displayName": "Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 134,
+            "key": "f_d23jomioiy",
+            "name": "Animes | Letra - S",
+            "originalName": "Animes | Letra - S",
+            "displayName": "Animes | Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 135,
+            "key": "f_4b2zcjioiy",
+            "name": "Desenhos | Letra - S",
+            "originalName": "Desenhos | Letra - S",
+            "displayName": "Desenhos | Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 136,
+            "key": "f_ly82wiioiy",
+            "name": "Novelas | Letra - S",
+            "originalName": "Novelas | Letra - S",
+            "displayName": "Novelas | Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 137,
+            "key": "f_1b5wvrioiy",
+            "name": "Letra - T",
+            "originalName": "Letra - T",
+            "displayName": "Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 138,
+            "key": "f_dekduuioiy",
+            "name": "Animes | Letra - T",
+            "originalName": "Animes | Letra - T",
+            "displayName": "Animes | Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 139,
+            "key": "f_mmyxcnioiy",
+            "name": "Desenhos | Letra - T",
+            "originalName": "Desenhos | Letra - T",
+            "displayName": "Desenhos | Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 140,
+            "key": "f_mva07kioiy",
+            "name": "Novelas | Letra - T",
+            "originalName": "Novelas | Letra - T",
+            "displayName": "Novelas | Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 141,
+            "key": "f_k5m1c6ioiy",
+            "name": "Letra - U",
+            "originalName": "Letra - U",
+            "displayName": "Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 142,
+            "key": "f_rwf3qhioiy",
+            "name": "Animes | Letra - U",
+            "originalName": "Animes | Letra - U",
+            "displayName": "Animes | Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 143,
+            "key": "f_p64eqaioiy",
+            "name": "Desenhos | Letra - U",
+            "originalName": "Desenhos | Letra - U",
+            "displayName": "Desenhos | Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 144,
+            "key": "f_nolfqtioiy",
+            "name": "Novelas | Letra - U",
+            "originalName": "Novelas | Letra - U",
+            "displayName": "Novelas | Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 145,
+            "key": "f_u33pskioiy",
+            "name": "Letra - V",
+            "originalName": "Letra - V",
+            "displayName": "Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 146,
+            "key": "f_yckkcmioiy",
+            "name": "Animes | Letra - V",
+            "originalName": "Animes | Letra - V",
+            "displayName": "Animes | Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 147,
+            "key": "f_2cmgmkioiy",
+            "name": "Desenhos | Letra - V",
+            "originalName": "Desenhos | Letra - V",
+            "displayName": "Desenhos | Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 148,
+            "key": "f_pjdl26ioiy",
+            "name": "Novelas | Letra - V",
+            "originalName": "Novelas | Letra - V",
+            "displayName": "Novelas | Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 149,
+            "key": "f_ezvqejioiy",
+            "name": "Letra - W",
+            "originalName": "Letra - W",
+            "displayName": "Letra - W",
+            "hidden": false
+          },
+          {
+            "order": 150,
+            "key": "f_uu7bwdioiy",
+            "name": "Animes | Letra - W",
+            "originalName": "Animes | Letra - W",
+            "displayName": "Animes | Letra - W",
+            "hidden": false
+          },
+          {
+            "order": 151,
+            "key": "f_niqo55ioiy",
+            "name": "Desenhos | Letra - W",
+            "originalName": "Desenhos | Letra - W",
+            "displayName": "Desenhos | Letra - W",
+            "hidden": false
+          },
+          {
+            "order": 152,
+            "key": "f_91mfyiioiy",
+            "name": "Letra - X",
+            "originalName": "Letra - X",
+            "displayName": "Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 153,
+            "key": "f_wbnk3tioiy",
+            "name": "Animes | Letra - X",
+            "originalName": "Animes | Letra - X",
+            "displayName": "Animes | Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 154,
+            "key": "f_p7naowioiy",
+            "name": "Desenhos | Letra - X",
+            "originalName": "Desenhos | Letra - X",
+            "displayName": "Desenhos | Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 155,
+            "key": "f_ns77xvioiy",
+            "name": "Novelas | Letra - X",
+            "originalName": "Novelas | Letra - X",
+            "displayName": "Novelas | Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 156,
+            "key": "f_vkx5azioiy",
+            "name": "Letra - Y",
+            "originalName": "Letra - Y",
+            "displayName": "Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 157,
+            "key": "f_y3i31yioiy",
+            "name": "Animes | Letra - Y",
+            "originalName": "Animes | Letra - Y",
+            "displayName": "Animes | Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 158,
+            "key": "f_sh9wq3ioiy",
+            "name": "Desenhos | Letra - Y",
+            "originalName": "Desenhos | Letra - Y",
+            "displayName": "Desenhos | Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 159,
+            "key": "f_h2iml6ioiy",
+            "name": "Novelas | Letra - Y",
+            "originalName": "Novelas | Letra - Y",
+            "displayName": "Novelas | Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 160,
+            "key": "f_fwudr4ioiy",
+            "name": "Letra - Z",
+            "originalName": "Letra - Z",
+            "displayName": "Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 161,
+            "key": "f_6i7ee5ioiy",
+            "name": "Animes | Letra - Z",
+            "originalName": "Animes | Letra - Z",
+            "displayName": "Animes | Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 162,
+            "key": "f_jno1nfioiy",
+            "name": "Desenhos | Letra - Z",
+            "originalName": "Desenhos | Letra - Z",
+            "displayName": "Desenhos | Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 163,
+            "key": "f_mfs53cioiy",
+            "name": "Novelas | Letra - Z",
+            "originalName": "Novelas | Letra - Z",
+            "displayName": "Novelas | Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 164,
+            "key": "f_5xmm23ioiy",
+            "name": "Números & Símbolos",
+            "originalName": "Números & Símbolos",
+            "displayName": "Números & Símbolos",
+            "hidden": false
+          },
+          {
+            "order": 165,
+            "key": "f_3gf638ioiy",
+            "name": "Animes | Números & Símbolos",
+            "originalName": "Animes | Números & Símbolos",
+            "displayName": "Animes | Números & Símbolos",
+            "hidden": false
+          },
+          {
+            "order": 166,
+            "key": "f_wntqr4ioiy",
+            "name": "Desenhos | Números & Símbolos",
+            "originalName": "Desenhos | Números & Símbolos",
+            "displayName": "Desenhos | Números & Símbolos",
             "hidden": false
           }
         ],
@@ -4485,6 +5837,30 @@
             "originalName": "〽️ 24H SÉRIES",
             "displayName": "〽️ 24H SÉRIES",
             "hidden": false
+          },
+          {
+            "order": 62,
+            "key": "f_rzc9mpioiy",
+            "name": "★RC | Filmes",
+            "originalName": "★RC | Filmes",
+            "displayName": "★RC | Filmes",
+            "hidden": false
+          },
+          {
+            "order": 63,
+            "key": "f_tge0saioiy",
+            "name": "★RC | Música",
+            "originalName": "★RC | Música",
+            "displayName": "★RC | Música",
+            "hidden": false
+          },
+          {
+            "order": 64,
+            "key": "f_xhzelzioiy",
+            "name": "★RC | Séries",
+            "originalName": "★RC | Séries",
+            "displayName": "★RC | Séries",
+            "hidden": false
           }
         ]
       },
@@ -4561,7 +5937,68 @@
         "〽️Infantis",
         "〽️Nacionais",
         "〽️Natalino",
-        "〽️Legendados"
+        "〽️Legendados",
+        "Filmes de 2025",
+        "Filmes de 2024",
+        "Filmes de 2023",
+        "Filmes de 2022",
+        "Filmes de 2021",
+        "Biografia",
+        "Comédia Romântica",
+        "Erótico",
+        "Extras",
+        "Histórico",
+        "Musical",
+        "Policial",
+        "Religioso",
+        "Show",
+        "Épico",
+        "Legendado | Animação",
+        "Legendado | Anime",
+        "Legendado | Aventura",
+        "Legendado | Ação",
+        "Legendado | Biografia",
+        "Legendado | Comédia",
+        "Legendado | Comédia Romântica",
+        "Legendado | Documentário",
+        "Legendado | Drama",
+        "Legendado | Erótico",
+        "Legendado | Fantasia",
+        "Legendado | Faroeste",
+        "Legendado | Ficção Científica",
+        "Legendado | Guerra",
+        "Legendado | Histórico",
+        "Legendado | Musical",
+        "Legendado | Romance",
+        "Legendado | Show",
+        "Legendado | Suspense",
+        "Legendado | Terror",
+        "Nacional | Animação",
+        "Nacional | Aventura",
+        "Nacional | Ação",
+        "Nacional | Biografia",
+        "Nacional | Comédia",
+        "Nacional | Documentário",
+        "Nacional | Drama",
+        "Nacional | Erótico",
+        "Nacional | Família",
+        "Nacional | Fantasia",
+        "Nacional | Faroeste",
+        "Nacional | Ficção Científica",
+        "Nacional | Guerra",
+        "Nacional | Histórico",
+        "Nacional | Musical",
+        "Nacional | Policial",
+        "Nacional | Religioso",
+        "Nacional | Romance",
+        "Nacional | Suspense",
+        "Nacional | Terror",
+        "Nacional | Épico",
+        "Amazon Prime Video",
+        "Discovery+",
+        "Globoplay + Canais Globo",
+        "Lionsgate+",
+        "Doramas"
       ],
       "orderedSeriesCategories": [
         "Lançamentos",
@@ -4622,7 +6059,115 @@
         "〽️ DirecTV",
         "〽️ AMC Plus",
         "〽️ Legendadas",
-        "〽️ Outras Produtoras"
+        "〽️ Outras Produtoras",
+        "Discovery+",
+        "Globoplay + Canais Globo",
+        "Letra - A",
+        "Animes | Letra - A",
+        "Desenhos | Letra - A",
+        "Novelas | Letra - A",
+        "Letra - B",
+        "Animes | Letra - B",
+        "Desenhos | Letra - B",
+        "Novelas | Letra - B",
+        "Letra - C",
+        "Animes | Letra - C",
+        "Desenhos | Letra - C",
+        "Novelas | Letra - C",
+        "Letra - D",
+        "Animes | Letra - D",
+        "Desenhos | Letra - D",
+        "Novelas | Letra - D",
+        "Letra - E",
+        "Animes | Letra - E",
+        "Desenhos | Letra - E",
+        "Novelas | Letra - E",
+        "Letra - F",
+        "Animes | Letra - F",
+        "Desenhos | Letra - F",
+        "Novelas | Letra - F",
+        "Letra - G",
+        "Animes | Letra - G",
+        "Desenhos | Letra - G",
+        "Novelas | Letra - G",
+        "Letra - H",
+        "Animes | Letra - H",
+        "Desenhos | Letra - H",
+        "Novelas | Letra - H",
+        "Letra - I",
+        "Animes | Letra - I",
+        "Desenhos | Letra - I",
+        "Novelas | Letra - I",
+        "Letra - J",
+        "Animes | Letra - J",
+        "Desenhos | Letra - J",
+        "Novelas | Letra - J",
+        "Letra - K",
+        "Animes | Letra - K",
+        "Desenhos | Letra - K",
+        "Novelas | Letra - K",
+        "Letra - L",
+        "Animes | Letra - L",
+        "Desenhos | Letra - L",
+        "Novelas | Letra - L",
+        "Letra - M",
+        "Animes | Letra - M",
+        "Desenhos | Letra - M",
+        "Novelas | Letra - M",
+        "Letra - N",
+        "Animes | Letra - N",
+        "Desenhos | Letra - N",
+        "Novelas | Letra - N",
+        "Letra - O",
+        "Animes | Letra - O",
+        "Desenhos | Letra - O",
+        "Novelas | Letra - O",
+        "Letra - P",
+        "Animes | Letra - P",
+        "Desenhos | Letra - P",
+        "Novelas | Letra - P",
+        "Letra - Q",
+        "Animes | Letra - Q",
+        "Desenhos | Letra - Q",
+        "Novelas | Letra - Q",
+        "Letra - R",
+        "Animes | Letra - R",
+        "Desenhos | Letra - R",
+        "Novelas | Letra - R",
+        "Letra - S",
+        "Animes | Letra - S",
+        "Desenhos | Letra - S",
+        "Novelas | Letra - S",
+        "Letra - T",
+        "Animes | Letra - T",
+        "Desenhos | Letra - T",
+        "Novelas | Letra - T",
+        "Letra - U",
+        "Animes | Letra - U",
+        "Desenhos | Letra - U",
+        "Novelas | Letra - U",
+        "Letra - V",
+        "Animes | Letra - V",
+        "Desenhos | Letra - V",
+        "Novelas | Letra - V",
+        "Letra - W",
+        "Animes | Letra - W",
+        "Desenhos | Letra - W",
+        "Letra - X",
+        "Animes | Letra - X",
+        "Desenhos | Letra - X",
+        "Novelas | Letra - X",
+        "Letra - Y",
+        "Animes | Letra - Y",
+        "Desenhos | Letra - Y",
+        "Novelas | Letra - Y",
+        "Letra - Z",
+        "Animes | Letra - Z",
+        "Desenhos | Letra - Z",
+        "Novelas | Letra - Z",
+        "Números & Símbolos",
+        "Animes | Números & Símbolos",
+        "Desenhos | Números & Símbolos"
       ],
       "orderedLiveCategories": [
         "24h Animes",
@@ -4686,7 +6231,10 @@
         "〽️ 24H CHAVES",
         "〽️ 24H LOUVOR",
         "〽️  24H UFC",
-        "〽️ 24H SÉRIES"
+        "〽️ 24H SÉRIES",
+        "★RC | Filmes",
+        "★RC | Música",
+        "★RC | Séries"
       ]
     },
     "onez1.site": {
@@ -5803,7 +7351,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1797117757664,
+    "updatedAt": 1797132905008,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -5838,7 +7386,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797117757664,
+      "updatedAt": 1797132905008,
       "folders": {
         "movies": [
           {
@@ -8110,7 +9658,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797117757664,
+      "updatedAt": 1797132905008,
       "folders": {
         "movies": [
           {
@@ -8446,7 +9994,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797117757664,
+      "updatedAt": 1797132905008,
       "folders": {
         "movies": [
           {
@@ -8909,6 +10457,494 @@
             "name": "〽️Legendados",
             "originalName": "〽️Legendados",
             "displayName": "〽️Legendados",
+            "hidden": false
+          },
+          {
+            "order": 47,
+            "key": "f_1sj43aioix",
+            "name": "Filmes de 2025",
+            "originalName": "Filmes de 2025",
+            "displayName": "Filmes de 2025",
+            "hidden": false
+          },
+          {
+            "order": 48,
+            "key": "f_c1w6nzioix",
+            "name": "Filmes de 2024",
+            "originalName": "Filmes de 2024",
+            "displayName": "Filmes de 2024",
+            "hidden": false
+          },
+          {
+            "order": 49,
+            "key": "f_cxko49ioix",
+            "name": "Filmes de 2023",
+            "originalName": "Filmes de 2023",
+            "displayName": "Filmes de 2023",
+            "hidden": false
+          },
+          {
+            "order": 50,
+            "key": "f_6hwnjhioix",
+            "name": "Filmes de 2022",
+            "originalName": "Filmes de 2022",
+            "displayName": "Filmes de 2022",
+            "hidden": false
+          },
+          {
+            "order": 51,
+            "key": "f_xz4qekioix",
+            "name": "Filmes de 2021",
+            "originalName": "Filmes de 2021",
+            "displayName": "Filmes de 2021",
+            "hidden": false
+          },
+          {
+            "order": 52,
+            "key": "f_fi0m43ioix",
+            "name": "Biografia",
+            "originalName": "Biografia",
+            "displayName": "Biografia",
+            "hidden": false
+          },
+          {
+            "order": 53,
+            "key": "f_w6gtooioix",
+            "name": "Comédia Romântica",
+            "originalName": "Comédia Romântica",
+            "displayName": "Comédia Romântica",
+            "hidden": false
+          },
+          {
+            "order": 54,
+            "key": "f_8ng9w9ioix",
+            "name": "Erótico",
+            "originalName": "Erótico",
+            "displayName": "Erótico",
+            "hidden": false
+          },
+          {
+            "order": 55,
+            "key": "f_y6hupgioix",
+            "name": "Extras",
+            "originalName": "Extras",
+            "displayName": "Extras",
+            "hidden": false
+          },
+          {
+            "order": 56,
+            "key": "f_ec4nuxioix",
+            "name": "Histórico",
+            "originalName": "Histórico",
+            "displayName": "Histórico",
+            "hidden": false
+          },
+          {
+            "order": 57,
+            "key": "f_89db46ioix",
+            "name": "Musical",
+            "originalName": "Musical",
+            "displayName": "Musical",
+            "hidden": false
+          },
+          {
+            "order": 58,
+            "key": "f_qf373uioix",
+            "name": "Policial",
+            "originalName": "Policial",
+            "displayName": "Policial",
+            "hidden": false
+          },
+          {
+            "order": 59,
+            "key": "f_rdkugzioix",
+            "name": "Religioso",
+            "originalName": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false
+          },
+          {
+            "order": 60,
+            "key": "f_myy9oyioix",
+            "name": "Show",
+            "originalName": "Show",
+            "displayName": "Show",
+            "hidden": false
+          },
+          {
+            "order": 61,
+            "key": "f_hg7oeoioix",
+            "name": "Épico",
+            "originalName": "Épico",
+            "displayName": "Épico",
+            "hidden": false
+          },
+          {
+            "order": 62,
+            "key": "f_9wqmoaioix",
+            "name": "Legendado | Animação",
+            "originalName": "Legendado | Animação",
+            "displayName": "Legendado | Animação",
+            "hidden": false
+          },
+          {
+            "order": 63,
+            "key": "f_kikxjgioix",
+            "name": "Legendado | Anime",
+            "originalName": "Legendado | Anime",
+            "displayName": "Legendado | Anime",
+            "hidden": false
+          },
+          {
+            "order": 64,
+            "key": "f_79wgriioix",
+            "name": "Legendado | Aventura",
+            "originalName": "Legendado | Aventura",
+            "displayName": "Legendado | Aventura",
+            "hidden": false
+          },
+          {
+            "order": 65,
+            "key": "f_d0hdf9ioix",
+            "name": "Legendado | Ação",
+            "originalName": "Legendado | Ação",
+            "displayName": "Legendado | Ação",
+            "hidden": false
+          },
+          {
+            "order": 66,
+            "key": "f_klmzmyioix",
+            "name": "Legendado | Biografia",
+            "originalName": "Legendado | Biografia",
+            "displayName": "Legendado | Biografia",
+            "hidden": false
+          },
+          {
+            "order": 67,
+            "key": "f_3ztam8ioix",
+            "name": "Legendado | Comédia",
+            "originalName": "Legendado | Comédia",
+            "displayName": "Legendado | Comédia",
+            "hidden": false
+          },
+          {
+            "order": 68,
+            "key": "f_h5ycx3ioix",
+            "name": "Legendado | Comédia Romântica",
+            "originalName": "Legendado | Comédia Romântica",
+            "displayName": "Legendado | Comédia Romântica",
+            "hidden": false
+          },
+          {
+            "order": 69,
+            "key": "f_dce4jnioix",
+            "name": "Legendado | Documentário",
+            "originalName": "Legendado | Documentário",
+            "displayName": "Legendado | Documentário",
+            "hidden": false
+          },
+          {
+            "order": 70,
+            "key": "f_ycpr5oioix",
+            "name": "Legendado | Drama",
+            "originalName": "Legendado | Drama",
+            "displayName": "Legendado | Drama",
+            "hidden": false
+          },
+          {
+            "order": 71,
+            "key": "f_sz593wioix",
+            "name": "Legendado | Erótico",
+            "originalName": "Legendado | Erótico",
+            "displayName": "Legendado | Erótico",
+            "hidden": false
+          },
+          {
+            "order": 72,
+            "key": "f_wuffylioix",
+            "name": "Legendado | Fantasia",
+            "originalName": "Legendado | Fantasia",
+            "displayName": "Legendado | Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 73,
+            "key": "f_f25h00ioix",
+            "name": "Legendado | Faroeste",
+            "originalName": "Legendado | Faroeste",
+            "displayName": "Legendado | Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 74,
+            "key": "f_n7p0ruioix",
+            "name": "Legendado | Ficção Científica",
+            "originalName": "Legendado | Ficção Científica",
+            "displayName": "Legendado | Ficção Científica",
+            "hidden": false
+          },
+          {
+            "order": 75,
+            "key": "f_u7k2hdioix",
+            "name": "Legendado | Guerra",
+            "originalName": "Legendado | Guerra",
+            "displayName": "Legendado | Guerra",
+            "hidden": false
+          },
+          {
+            "order": 76,
+            "key": "f_1yjk4aioix",
+            "name": "Legendado | Histórico",
+            "originalName": "Legendado | Histórico",
+            "displayName": "Legendado | Histórico",
+            "hidden": false
+          },
+          {
+            "order": 77,
+            "key": "f_cr59jtioix",
+            "name": "Legendado | Musical",
+            "originalName": "Legendado | Musical",
+            "displayName": "Legendado | Musical",
+            "hidden": false
+          },
+          {
+            "order": 78,
+            "key": "f_bliu0tioix",
+            "name": "Legendado | Romance",
+            "originalName": "Legendado | Romance",
+            "displayName": "Legendado | Romance",
+            "hidden": false
+          },
+          {
+            "order": 79,
+            "key": "f_zdgyxdioix",
+            "name": "Legendado | Show",
+            "originalName": "Legendado | Show",
+            "displayName": "Legendado | Show",
+            "hidden": false
+          },
+          {
+            "order": 80,
+            "key": "f_zdpszpioix",
+            "name": "Legendado | Suspense",
+            "originalName": "Legendado | Suspense",
+            "displayName": "Legendado | Suspense",
+            "hidden": false
+          },
+          {
+            "order": 81,
+            "key": "f_ru0vshioix",
+            "name": "Legendado | Terror",
+            "originalName": "Legendado | Terror",
+            "displayName": "Legendado | Terror",
+            "hidden": false
+          },
+          {
+            "order": 82,
+            "key": "f_hknh11ioix",
+            "name": "Nacional | Animação",
+            "originalName": "Nacional | Animação",
+            "displayName": "Nacional | Animação",
+            "hidden": false
+          },
+          {
+            "order": 83,
+            "key": "f_7wktgkioix",
+            "name": "Nacional | Aventura",
+            "originalName": "Nacional | Aventura",
+            "displayName": "Nacional | Aventura",
+            "hidden": false
+          },
+          {
+            "order": 84,
+            "key": "f_evgzyyioix",
+            "name": "Nacional | Ação",
+            "originalName": "Nacional | Ação",
+            "displayName": "Nacional | Ação",
+            "hidden": false
+          },
+          {
+            "order": 85,
+            "key": "f_m60r77ioix",
+            "name": "Nacional | Biografia",
+            "originalName": "Nacional | Biografia",
+            "displayName": "Nacional | Biografia",
+            "hidden": false
+          },
+          {
+            "order": 86,
+            "key": "f_x67pnoioix",
+            "name": "Nacional | Comédia",
+            "originalName": "Nacional | Comédia",
+            "displayName": "Nacional | Comédia",
+            "hidden": false
+          },
+          {
+            "order": 87,
+            "key": "f_sbg1ccioix",
+            "name": "Nacional | Documentário",
+            "originalName": "Nacional | Documentário",
+            "displayName": "Nacional | Documentário",
+            "hidden": false
+          },
+          {
+            "order": 88,
+            "key": "f_iufzrwioix",
+            "name": "Nacional | Drama",
+            "originalName": "Nacional | Drama",
+            "displayName": "Nacional | Drama",
+            "hidden": false
+          },
+          {
+            "order": 89,
+            "key": "f_npap2eioix",
+            "name": "Nacional | Erótico",
+            "originalName": "Nacional | Erótico",
+            "displayName": "Nacional | Erótico",
+            "hidden": false
+          },
+          {
+            "order": 90,
+            "key": "f_95ag24ioix",
+            "name": "Nacional | Família",
+            "originalName": "Nacional | Família",
+            "displayName": "Nacional | Família",
+            "hidden": false
+          },
+          {
+            "order": 91,
+            "key": "f_40q4o2ioix",
+            "name": "Nacional | Fantasia",
+            "originalName": "Nacional | Fantasia",
+            "displayName": "Nacional | Fantasia",
+            "hidden": false
+          },
+          {
+            "order": 92,
+            "key": "f_h77gojioix",
+            "name": "Nacional | Faroeste",
+            "originalName": "Nacional | Faroeste",
+            "displayName": "Nacional | Faroeste",
+            "hidden": false
+          },
+          {
+            "order": 93,
+            "key": "f_u1hcbfioix",
+            "name": "Nacional | Ficção Científica",
+            "originalName": "Nacional | Ficção Científica",
+            "displayName": "Nacional | Ficção Científica",
+            "hidden": false
+          },
+          {
+            "order": 94,
+            "key": "f_wfvn3iioix",
+            "name": "Nacional | Guerra",
+            "originalName": "Nacional | Guerra",
+            "displayName": "Nacional | Guerra",
+            "hidden": false
+          },
+          {
+            "order": 95,
+            "key": "f_xg584lioix",
+            "name": "Nacional | Histórico",
+            "originalName": "Nacional | Histórico",
+            "displayName": "Nacional | Histórico",
+            "hidden": false
+          },
+          {
+            "order": 96,
+            "key": "f_5xefowioix",
+            "name": "Nacional | Musical",
+            "originalName": "Nacional | Musical",
+            "displayName": "Nacional | Musical",
+            "hidden": false
+          },
+          {
+            "order": 97,
+            "key": "f_7sgvknioix",
+            "name": "Nacional | Policial",
+            "originalName": "Nacional | Policial",
+            "displayName": "Nacional | Policial",
+            "hidden": false
+          },
+          {
+            "order": 98,
+            "key": "f_pmf9cmioix",
+            "name": "Nacional | Religioso",
+            "originalName": "Nacional | Religioso",
+            "displayName": "Nacional | Religioso",
+            "hidden": false
+          },
+          {
+            "order": 99,
+            "key": "f_e9ag20ioix",
+            "name": "Nacional | Romance",
+            "originalName": "Nacional | Romance",
+            "displayName": "Nacional | Romance",
+            "hidden": false
+          },
+          {
+            "order": 100,
+            "key": "f_ixe08rioix",
+            "name": "Nacional | Suspense",
+            "originalName": "Nacional | Suspense",
+            "displayName": "Nacional | Suspense",
+            "hidden": false
+          },
+          {
+            "order": 101,
+            "key": "f_y57qyzioix",
+            "name": "Nacional | Terror",
+            "originalName": "Nacional | Terror",
+            "displayName": "Nacional | Terror",
+            "hidden": false
+          },
+          {
+            "order": 102,
+            "key": "f_3zdc0rioix",
+            "name": "Nacional | Épico",
+            "originalName": "Nacional | Épico",
+            "displayName": "Nacional | Épico",
+            "hidden": false
+          },
+          {
+            "order": 103,
+            "key": "f_4yfd2lioix",
+            "name": "Amazon Prime Video",
+            "originalName": "Amazon Prime Video",
+            "displayName": "Amazon Prime Video",
+            "hidden": false
+          },
+          {
+            "order": 104,
+            "key": "f_an0qaqioix",
+            "name": "Discovery+",
+            "originalName": "Discovery+",
+            "displayName": "Discovery+",
+            "hidden": false
+          },
+          {
+            "order": 105,
+            "key": "f_7m6g0iioix",
+            "name": "Globoplay + Canais Globo",
+            "originalName": "Globoplay + Canais Globo",
+            "displayName": "Globoplay + Canais Globo",
+            "hidden": false
+          },
+          {
+            "order": 106,
+            "key": "f_7ginxsioix",
+            "name": "Lionsgate+",
+            "originalName": "Lionsgate+",
+            "displayName": "Lionsgate+",
+            "hidden": false
+          },
+          {
+            "order": 107,
+            "key": "f_8393t2ioix",
+            "name": "Doramas",
+            "originalName": "Doramas",
+            "displayName": "Doramas",
             "hidden": false
           }
         ],
@@ -9469,6 +11505,870 @@
             "name": "〽️ Outras Produtoras",
             "originalName": "〽️ Outras Produtoras",
             "displayName": "〽️ Outras Produtoras",
+            "hidden": false
+          },
+          {
+            "order": 59,
+            "key": "f_7foa2mioix",
+            "name": "Discovery+",
+            "originalName": "Discovery+",
+            "displayName": "Discovery+",
+            "hidden": false
+          },
+          {
+            "order": 60,
+            "key": "f_luvmo8ioix",
+            "name": "Globoplay + Canais Globo",
+            "originalName": "Globoplay + Canais Globo",
+            "displayName": "Globoplay + Canais Globo",
+            "hidden": false
+          },
+          {
+            "order": 61,
+            "key": "f_eo0aq4ioix",
+            "name": "Letra - A",
+            "originalName": "Letra - A",
+            "displayName": "Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 62,
+            "key": "f_4qqgp2ioiy",
+            "name": "Animes | Letra - A",
+            "originalName": "Animes | Letra - A",
+            "displayName": "Animes | Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 63,
+            "key": "f_e5c8rjioiy",
+            "name": "Desenhos | Letra - A",
+            "originalName": "Desenhos | Letra - A",
+            "displayName": "Desenhos | Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 64,
+            "key": "f_wj1mzzioiy",
+            "name": "Novelas | Letra - A",
+            "originalName": "Novelas | Letra - A",
+            "displayName": "Novelas | Letra - A",
+            "hidden": false
+          },
+          {
+            "order": 65,
+            "key": "f_r67ed9ioiy",
+            "name": "Letra - B",
+            "originalName": "Letra - B",
+            "displayName": "Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 66,
+            "key": "f_46i0wpioiy",
+            "name": "Animes | Letra - B",
+            "originalName": "Animes | Letra - B",
+            "displayName": "Animes | Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 67,
+            "key": "f_nvg91mioiy",
+            "name": "Desenhos | Letra - B",
+            "originalName": "Desenhos | Letra - B",
+            "displayName": "Desenhos | Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 68,
+            "key": "f_34yai4ioiy",
+            "name": "Novelas | Letra - B",
+            "originalName": "Novelas | Letra - B",
+            "displayName": "Novelas | Letra - B",
+            "hidden": false
+          },
+          {
+            "order": 69,
+            "key": "f_kpb7o4ioiy",
+            "name": "Letra - C",
+            "originalName": "Letra - C",
+            "displayName": "Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 70,
+            "key": "f_gt8kslioiy",
+            "name": "Animes | Letra - C",
+            "originalName": "Animes | Letra - C",
+            "displayName": "Animes | Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 71,
+            "key": "f_qvmg28ioiy",
+            "name": "Desenhos | Letra - C",
+            "originalName": "Desenhos | Letra - C",
+            "displayName": "Desenhos | Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 72,
+            "key": "f_rpsrgaioiy",
+            "name": "Novelas | Letra - C",
+            "originalName": "Novelas | Letra - C",
+            "displayName": "Novelas | Letra - C",
+            "hidden": false
+          },
+          {
+            "order": 73,
+            "key": "f_74prwdioiy",
+            "name": "Letra - D",
+            "originalName": "Letra - D",
+            "displayName": "Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 74,
+            "key": "f_3h2167ioiy",
+            "name": "Animes | Letra - D",
+            "originalName": "Animes | Letra - D",
+            "displayName": "Animes | Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 75,
+            "key": "f_5fxifqioiy",
+            "name": "Desenhos | Letra - D",
+            "originalName": "Desenhos | Letra - D",
+            "displayName": "Desenhos | Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 76,
+            "key": "f_pf3enfioiy",
+            "name": "Novelas | Letra - D",
+            "originalName": "Novelas | Letra - D",
+            "displayName": "Novelas | Letra - D",
+            "hidden": false
+          },
+          {
+            "order": 77,
+            "key": "f_qi1iyiioiy",
+            "name": "Letra - E",
+            "originalName": "Letra - E",
+            "displayName": "Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 78,
+            "key": "f_6ybsooioiy",
+            "name": "Animes | Letra - E",
+            "originalName": "Animes | Letra - E",
+            "displayName": "Animes | Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 79,
+            "key": "f_amlj9sioiy",
+            "name": "Desenhos | Letra - E",
+            "originalName": "Desenhos | Letra - E",
+            "displayName": "Desenhos | Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 80,
+            "key": "f_h4doqaioiy",
+            "name": "Novelas | Letra - E",
+            "originalName": "Novelas | Letra - E",
+            "displayName": "Novelas | Letra - E",
+            "hidden": false
+          },
+          {
+            "order": 81,
+            "key": "f_15gezqioiy",
+            "name": "Letra - F",
+            "originalName": "Letra - F",
+            "displayName": "Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 82,
+            "key": "f_t1pw73ioiy",
+            "name": "Animes | Letra - F",
+            "originalName": "Animes | Letra - F",
+            "displayName": "Animes | Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 83,
+            "key": "f_xqiijuioiy",
+            "name": "Desenhos | Letra - F",
+            "originalName": "Desenhos | Letra - F",
+            "displayName": "Desenhos | Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 84,
+            "key": "f_b1u513ioiy",
+            "name": "Novelas | Letra - F",
+            "originalName": "Novelas | Letra - F",
+            "displayName": "Novelas | Letra - F",
+            "hidden": false
+          },
+          {
+            "order": 85,
+            "key": "f_ob2nnsioiy",
+            "name": "Letra - G",
+            "originalName": "Letra - G",
+            "displayName": "Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 86,
+            "key": "f_vdc9pkioiy",
+            "name": "Animes | Letra - G",
+            "originalName": "Animes | Letra - G",
+            "displayName": "Animes | Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 87,
+            "key": "f_ho0rezioiy",
+            "name": "Desenhos | Letra - G",
+            "originalName": "Desenhos | Letra - G",
+            "displayName": "Desenhos | Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 88,
+            "key": "f_0hi87gioiy",
+            "name": "Novelas | Letra - G",
+            "originalName": "Novelas | Letra - G",
+            "displayName": "Novelas | Letra - G",
+            "hidden": false
+          },
+          {
+            "order": 89,
+            "key": "f_w2giupioiy",
+            "name": "Letra - H",
+            "originalName": "Letra - H",
+            "displayName": "Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 90,
+            "key": "f_2hamnwioiy",
+            "name": "Animes | Letra - H",
+            "originalName": "Animes | Letra - H",
+            "displayName": "Animes | Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 91,
+            "key": "f_h6idbtioiy",
+            "name": "Desenhos | Letra - H",
+            "originalName": "Desenhos | Letra - H",
+            "displayName": "Desenhos | Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 92,
+            "key": "f_3b7dbtioiy",
+            "name": "Novelas | Letra - H",
+            "originalName": "Novelas | Letra - H",
+            "displayName": "Novelas | Letra - H",
+            "hidden": false
+          },
+          {
+            "order": 93,
+            "key": "f_keo44gioiy",
+            "name": "Letra - I",
+            "originalName": "Letra - I",
+            "displayName": "Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 94,
+            "key": "f_6hunsxioiy",
+            "name": "Animes | Letra - I",
+            "originalName": "Animes | Letra - I",
+            "displayName": "Animes | Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 95,
+            "key": "f_ah8445ioiy",
+            "name": "Desenhos | Letra - I",
+            "originalName": "Desenhos | Letra - I",
+            "displayName": "Desenhos | Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 96,
+            "key": "f_8kn3pkioiy",
+            "name": "Novelas | Letra - I",
+            "originalName": "Novelas | Letra - I",
+            "displayName": "Novelas | Letra - I",
+            "hidden": false
+          },
+          {
+            "order": 97,
+            "key": "f_wmacekioiy",
+            "name": "Letra - J",
+            "originalName": "Letra - J",
+            "displayName": "Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 98,
+            "key": "f_m8yy9dioiy",
+            "name": "Animes | Letra - J",
+            "originalName": "Animes | Letra - J",
+            "displayName": "Animes | Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 99,
+            "key": "f_1wq2esioiy",
+            "name": "Desenhos | Letra - J",
+            "originalName": "Desenhos | Letra - J",
+            "displayName": "Desenhos | Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 100,
+            "key": "f_8bjs66ioiy",
+            "name": "Novelas | Letra - J",
+            "originalName": "Novelas | Letra - J",
+            "displayName": "Novelas | Letra - J",
+            "hidden": false
+          },
+          {
+            "order": 101,
+            "key": "f_yi2rtmioiy",
+            "name": "Letra - K",
+            "originalName": "Letra - K",
+            "displayName": "Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 102,
+            "key": "f_2yxd9mioiy",
+            "name": "Animes | Letra - K",
+            "originalName": "Animes | Letra - K",
+            "displayName": "Animes | Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 103,
+            "key": "f_wlrzlvioiy",
+            "name": "Desenhos | Letra - K",
+            "originalName": "Desenhos | Letra - K",
+            "displayName": "Desenhos | Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 104,
+            "key": "f_q6df8vioiy",
+            "name": "Novelas | Letra - K",
+            "originalName": "Novelas | Letra - K",
+            "displayName": "Novelas | Letra - K",
+            "hidden": false
+          },
+          {
+            "order": 105,
+            "key": "f_o8u5grioiy",
+            "name": "Letra - L",
+            "originalName": "Letra - L",
+            "displayName": "Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 106,
+            "key": "f_7ndenvioiy",
+            "name": "Animes | Letra - L",
+            "originalName": "Animes | Letra - L",
+            "displayName": "Animes | Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 107,
+            "key": "f_lwdihdioiy",
+            "name": "Desenhos | Letra - L",
+            "originalName": "Desenhos | Letra - L",
+            "displayName": "Desenhos | Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 108,
+            "key": "f_yr3eonioiy",
+            "name": "Novelas | Letra - L",
+            "originalName": "Novelas | Letra - L",
+            "displayName": "Novelas | Letra - L",
+            "hidden": false
+          },
+          {
+            "order": 109,
+            "key": "f_wawcvdioiy",
+            "name": "Letra - M",
+            "originalName": "Letra - M",
+            "displayName": "Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 110,
+            "key": "f_aui8pyioiy",
+            "name": "Animes | Letra - M",
+            "originalName": "Animes | Letra - M",
+            "displayName": "Animes | Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 111,
+            "key": "f_hherxrioiy",
+            "name": "Desenhos | Letra - M",
+            "originalName": "Desenhos | Letra - M",
+            "displayName": "Desenhos | Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 112,
+            "key": "f_nlnv9gioiy",
+            "name": "Novelas | Letra - M",
+            "originalName": "Novelas | Letra - M",
+            "displayName": "Novelas | Letra - M",
+            "hidden": false
+          },
+          {
+            "order": 113,
+            "key": "f_8lnfqhioiy",
+            "name": "Letra - N",
+            "originalName": "Letra - N",
+            "displayName": "Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 114,
+            "key": "f_4bgtgaioiy",
+            "name": "Animes | Letra - N",
+            "originalName": "Animes | Letra - N",
+            "displayName": "Animes | Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 115,
+            "key": "f_l5w81jioiy",
+            "name": "Desenhos | Letra - N",
+            "originalName": "Desenhos | Letra - N",
+            "displayName": "Desenhos | Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 116,
+            "key": "f_98d6c0ioiy",
+            "name": "Novelas | Letra - N",
+            "originalName": "Novelas | Letra - N",
+            "displayName": "Novelas | Letra - N",
+            "hidden": false
+          },
+          {
+            "order": 117,
+            "key": "f_cbduy2ioiy",
+            "name": "Letra - O",
+            "originalName": "Letra - O",
+            "displayName": "Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 118,
+            "key": "f_mh53a5ioiy",
+            "name": "Animes | Letra - O",
+            "originalName": "Animes | Letra - O",
+            "displayName": "Animes | Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 119,
+            "key": "f_camzekioiy",
+            "name": "Desenhos | Letra - O",
+            "originalName": "Desenhos | Letra - O",
+            "displayName": "Desenhos | Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 120,
+            "key": "f_wz4bgnioiy",
+            "name": "Novelas | Letra - O",
+            "originalName": "Novelas | Letra - O",
+            "displayName": "Novelas | Letra - O",
+            "hidden": false
+          },
+          {
+            "order": 121,
+            "key": "f_dxcni4ioiy",
+            "name": "Letra - P",
+            "originalName": "Letra - P",
+            "displayName": "Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 122,
+            "key": "f_ecjv5zioiy",
+            "name": "Animes | Letra - P",
+            "originalName": "Animes | Letra - P",
+            "displayName": "Animes | Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 123,
+            "key": "f_tzq64oioiy",
+            "name": "Desenhos | Letra - P",
+            "originalName": "Desenhos | Letra - P",
+            "displayName": "Desenhos | Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 124,
+            "key": "f_uib7wfioiy",
+            "name": "Novelas | Letra - P",
+            "originalName": "Novelas | Letra - P",
+            "displayName": "Novelas | Letra - P",
+            "hidden": false
+          },
+          {
+            "order": 125,
+            "key": "f_79g5wwioiy",
+            "name": "Letra - Q",
+            "originalName": "Letra - Q",
+            "displayName": "Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 126,
+            "key": "f_n6ws9fioiy",
+            "name": "Animes | Letra - Q",
+            "originalName": "Animes | Letra - Q",
+            "displayName": "Animes | Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 127,
+            "key": "f_znqvsdioiy",
+            "name": "Desenhos | Letra - Q",
+            "originalName": "Desenhos | Letra - Q",
+            "displayName": "Desenhos | Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 128,
+            "key": "f_786ke1ioiy",
+            "name": "Novelas | Letra - Q",
+            "originalName": "Novelas | Letra - Q",
+            "displayName": "Novelas | Letra - Q",
+            "hidden": false
+          },
+          {
+            "order": 129,
+            "key": "f_e986zuioiy",
+            "name": "Letra - R",
+            "originalName": "Letra - R",
+            "displayName": "Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 130,
+            "key": "f_uzv4e6ioiy",
+            "name": "Animes | Letra - R",
+            "originalName": "Animes | Letra - R",
+            "displayName": "Animes | Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 131,
+            "key": "f_brw7qzioiy",
+            "name": "Desenhos | Letra - R",
+            "originalName": "Desenhos | Letra - R",
+            "displayName": "Desenhos | Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 132,
+            "key": "f_zfg1hpioiy",
+            "name": "Novelas | Letra - R",
+            "originalName": "Novelas | Letra - R",
+            "displayName": "Novelas | Letra - R",
+            "hidden": false
+          },
+          {
+            "order": 133,
+            "key": "f_1a5a3dioiy",
+            "name": "Letra - S",
+            "originalName": "Letra - S",
+            "displayName": "Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 134,
+            "key": "f_d23jomioiy",
+            "name": "Animes | Letra - S",
+            "originalName": "Animes | Letra - S",
+            "displayName": "Animes | Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 135,
+            "key": "f_4b2zcjioiy",
+            "name": "Desenhos | Letra - S",
+            "originalName": "Desenhos | Letra - S",
+            "displayName": "Desenhos | Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 136,
+            "key": "f_ly82wiioiy",
+            "name": "Novelas | Letra - S",
+            "originalName": "Novelas | Letra - S",
+            "displayName": "Novelas | Letra - S",
+            "hidden": false
+          },
+          {
+            "order": 137,
+            "key": "f_1b5wvrioiy",
+            "name": "Letra - T",
+            "originalName": "Letra - T",
+            "displayName": "Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 138,
+            "key": "f_dekduuioiy",
+            "name": "Animes | Letra - T",
+            "originalName": "Animes | Letra - T",
+            "displayName": "Animes | Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 139,
+            "key": "f_mmyxcnioiy",
+            "name": "Desenhos | Letra - T",
+            "originalName": "Desenhos | Letra - T",
+            "displayName": "Desenhos | Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 140,
+            "key": "f_mva07kioiy",
+            "name": "Novelas | Letra - T",
+            "originalName": "Novelas | Letra - T",
+            "displayName": "Novelas | Letra - T",
+            "hidden": false
+          },
+          {
+            "order": 141,
+            "key": "f_k5m1c6ioiy",
+            "name": "Letra - U",
+            "originalName": "Letra - U",
+            "displayName": "Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 142,
+            "key": "f_rwf3qhioiy",
+            "name": "Animes | Letra - U",
+            "originalName": "Animes | Letra - U",
+            "displayName": "Animes | Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 143,
+            "key": "f_p64eqaioiy",
+            "name": "Desenhos | Letra - U",
+            "originalName": "Desenhos | Letra - U",
+            "displayName": "Desenhos | Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 144,
+            "key": "f_nolfqtioiy",
+            "name": "Novelas | Letra - U",
+            "originalName": "Novelas | Letra - U",
+            "displayName": "Novelas | Letra - U",
+            "hidden": false
+          },
+          {
+            "order": 145,
+            "key": "f_u33pskioiy",
+            "name": "Letra - V",
+            "originalName": "Letra - V",
+            "displayName": "Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 146,
+            "key": "f_yckkcmioiy",
+            "name": "Animes | Letra - V",
+            "originalName": "Animes | Letra - V",
+            "displayName": "Animes | Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 147,
+            "key": "f_2cmgmkioiy",
+            "name": "Desenhos | Letra - V",
+            "originalName": "Desenhos | Letra - V",
+            "displayName": "Desenhos | Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 148,
+            "key": "f_pjdl26ioiy",
+            "name": "Novelas | Letra - V",
+            "originalName": "Novelas | Letra - V",
+            "displayName": "Novelas | Letra - V",
+            "hidden": false
+          },
+          {
+            "order": 149,
+            "key": "f_ezvqejioiy",
+            "name": "Letra - W",
+            "originalName": "Letra - W",
+            "displayName": "Letra - W",
+            "hidden": false
+          },
+          {
+            "order": 150,
+            "key": "f_uu7bwdioiy",
+            "name": "Animes | Letra - W",
+            "originalName": "Animes | Letra - W",
+            "displayName": "Animes | Letra - W",
+            "hidden": false
+          },
+          {
+            "order": 151,
+            "key": "f_niqo55ioiy",
+            "name": "Desenhos | Letra - W",
+            "originalName": "Desenhos | Letra - W",
+            "displayName": "Desenhos | Letra - W",
+            "hidden": false
+          },
+          {
+            "order": 152,
+            "key": "f_91mfyiioiy",
+            "name": "Letra - X",
+            "originalName": "Letra - X",
+            "displayName": "Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 153,
+            "key": "f_wbnk3tioiy",
+            "name": "Animes | Letra - X",
+            "originalName": "Animes | Letra - X",
+            "displayName": "Animes | Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 154,
+            "key": "f_p7naowioiy",
+            "name": "Desenhos | Letra - X",
+            "originalName": "Desenhos | Letra - X",
+            "displayName": "Desenhos | Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 155,
+            "key": "f_ns77xvioiy",
+            "name": "Novelas | Letra - X",
+            "originalName": "Novelas | Letra - X",
+            "displayName": "Novelas | Letra - X",
+            "hidden": false
+          },
+          {
+            "order": 156,
+            "key": "f_vkx5azioiy",
+            "name": "Letra - Y",
+            "originalName": "Letra - Y",
+            "displayName": "Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 157,
+            "key": "f_y3i31yioiy",
+            "name": "Animes | Letra - Y",
+            "originalName": "Animes | Letra - Y",
+            "displayName": "Animes | Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 158,
+            "key": "f_sh9wq3ioiy",
+            "name": "Desenhos | Letra - Y",
+            "originalName": "Desenhos | Letra - Y",
+            "displayName": "Desenhos | Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 159,
+            "key": "f_h2iml6ioiy",
+            "name": "Novelas | Letra - Y",
+            "originalName": "Novelas | Letra - Y",
+            "displayName": "Novelas | Letra - Y",
+            "hidden": false
+          },
+          {
+            "order": 160,
+            "key": "f_fwudr4ioiy",
+            "name": "Letra - Z",
+            "originalName": "Letra - Z",
+            "displayName": "Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 161,
+            "key": "f_6i7ee5ioiy",
+            "name": "Animes | Letra - Z",
+            "originalName": "Animes | Letra - Z",
+            "displayName": "Animes | Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 162,
+            "key": "f_jno1nfioiy",
+            "name": "Desenhos | Letra - Z",
+            "originalName": "Desenhos | Letra - Z",
+            "displayName": "Desenhos | Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 163,
+            "key": "f_mfs53cioiy",
+            "name": "Novelas | Letra - Z",
+            "originalName": "Novelas | Letra - Z",
+            "displayName": "Novelas | Letra - Z",
+            "hidden": false
+          },
+          {
+            "order": 164,
+            "key": "f_5xmm23ioiy",
+            "name": "Números & Símbolos",
+            "originalName": "Números & Símbolos",
+            "displayName": "Números & Símbolos",
+            "hidden": false
+          },
+          {
+            "order": 165,
+            "key": "f_3gf638ioiy",
+            "name": "Animes | Números & Símbolos",
+            "originalName": "Animes | Números & Símbolos",
+            "displayName": "Animes | Números & Símbolos",
+            "hidden": false
+          },
+          {
+            "order": 166,
+            "key": "f_wntqr4ioiy",
+            "name": "Desenhos | Números & Símbolos",
+            "originalName": "Desenhos | Números & Símbolos",
+            "displayName": "Desenhos | Números & Símbolos",
             "hidden": false
           }
         ],
@@ -10056,6 +12956,30 @@
             "originalName": "〽️ 24H SÉRIES",
             "displayName": "〽️ 24H SÉRIES",
             "hidden": false
+          },
+          {
+            "order": 62,
+            "key": "f_rzc9mpioiy",
+            "name": "★RC | Filmes",
+            "originalName": "★RC | Filmes",
+            "displayName": "★RC | Filmes",
+            "hidden": false
+          },
+          {
+            "order": 63,
+            "key": "f_tge0saioiy",
+            "name": "★RC | Música",
+            "originalName": "★RC | Música",
+            "displayName": "★RC | Música",
+            "hidden": false
+          },
+          {
+            "order": 64,
+            "key": "f_xhzelzioiy",
+            "name": "★RC | Séries",
+            "originalName": "★RC | Séries",
+            "displayName": "★RC | Séries",
+            "hidden": false
           }
         ]
       }
@@ -10070,7 +12994,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797117757664,
+      "updatedAt": 1797132905008,
       "folders": {
         "movies": [
           {
@@ -11038,20 +13962,20 @@
     {
       "mac": "00:DB:DB:FA:E2:FF",
       "status": "allowed",
-      "username": "djol@i9.com",
+      "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1796952514742
+      "updatedAt": 1797119398052
     },
     {
       "mac": "E8:35:59:A9:59:3E",
-      "status": "allowed",
-      "username": "julio293@i9.com",
-      "serverUrl": "http://ooo.fo",
-      "serverHost": "ooo.fo",
+      "status": "blocked",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1796952969252
+      "updatedAt": 1797119525012
     },
     {
       "mac": "AC:43:50:27:9A:52",
@@ -11069,7 +13993,7 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
-      "updatedAt": 1797116759406
+      "updatedAt": 1797132658868
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
