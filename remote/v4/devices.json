@@ -1,15 +1,15 @@
 {
   "schema": 4,
-  "updatedAt": 1797132938609,
+  "updatedAt": 1797355958619,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
       "status": "allowed",
-      "username": "Tela de Login",
+      "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1797119398052
+      "updatedAt": 1797131126650
     },
     {
       "mac": "E8:35:59:A9:59:3E",
@@ -18,7 +18,7 @@
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1797119525012
+      "updatedAt": 1797134079658
     },
     {
       "mac": "AC:43:50:27:9A:52",
@@ -36,17 +36,17 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
-      "updatedAt": 1797132658868
+      "updatedAt": 1797355856117
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
-      "username": "teste@i9.com",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "updatedAt": 1797105901777
+      "username": "Tela de Login",
+      "serverUrl": "http://ooo.fo",
+      "serverHost": "ooo.fo",
+      "updatedAt": 1797210862379
     },
     {
       "mac": "B0:B7:4C:43:2C:57",
@@ -55,6 +55,46 @@
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "updatedAt": 1796952806735
+    },
+    {
+      "mac": "FA:7C:E4:0F:C0:8D",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "lucas802@i9.com",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1797297310951
+    },
+    {
+      "mac": "08:F0:91:56:87:21",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1797298636781
+    },
+    {
+      "mac": "20:1B:98:5B:44:9A",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1797300306799
+    },
+    {
+      "mac": "76:76:4E:D0:47:EE",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://ooo.fo",
+      "serverHost": "ooo.fo",
+      "updatedAt": 1797354324620
     }
   ]
 }
