@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1797394550481,
+  "updatedAt": 1797394644821,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -7761,7 +7761,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1797394550481,
+    "updatedAt": 1797394644821,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -7796,7 +7796,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797394550481,
+      "updatedAt": 1797394644821,
       "folders": {
         "movies": [
           {
@@ -10068,7 +10068,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797394550481,
+      "updatedAt": 1797394644821,
       "folders": {
         "movies": [
           {
@@ -10404,7 +10404,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797394550481,
+      "updatedAt": 1797394644821,
       "folders": {
         "movies": [
           {
@@ -13778,7 +13778,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797394550481,
+      "updatedAt": 1797394644821,
       "folders": {
         "movies": [
           {
@@ -14775,9 +14775,9 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "i9play",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "updatedAt": 1797392718844
+      "serverUrl": "http://ooo.fo",
+      "serverHost": "ooo.fo",
+      "updatedAt": 1797394595752
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
