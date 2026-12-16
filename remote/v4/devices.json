@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797395135573,
+  "updatedAt": 1797395242119,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -36,7 +36,7 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
-      "updatedAt": 1797394595752
+      "updatedAt": 1797395194198
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
