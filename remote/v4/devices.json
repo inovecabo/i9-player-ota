@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797394644821,
+  "updatedAt": 1797395135573,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -34,8 +34,8 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "i9play",
-      "serverUrl": "http://ooo.fo",
-      "serverHost": "ooo.fo",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
       "updatedAt": 1797394595752
     },
     {
@@ -92,8 +92,8 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "Tela de Login",
-      "serverUrl": "http://ooo.fo",
-      "serverHost": "ooo.fo",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
       "updatedAt": 1797394365158
     }
   ]
