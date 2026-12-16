@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1797392224317,
+  "updatedAt": 1797392549174,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -2890,15 +2890,6 @@
           },
           {
             "order": 1,
-            "key": "f_snsrw714l6",
-            "id": "153",
-            "name": "Filmes | Lancamentos 2025",
-            "originalName": "Filmes | Lancamentos 2025",
-            "displayName": "Filmes | Lancamentos 2025",
-            "hidden": true
-          },
-          {
-            "order": 2,
             "key": "f_3zrm9114l6",
             "id": "122",
             "name": "Filmes | Prime Video",
@@ -2909,7 +2900,7 @@
             "mergedGroupId": "grp_wwc5jvk2fb"
           },
           {
-            "order": 3,
+            "order": 2,
             "key": "f_jmbg1piu8e",
             "name": "Amazon Prime Video",
             "originalName": "Amazon Prime Video",
@@ -2919,7 +2910,7 @@
             "mergedGroupId": "grp_wwc5jvk2fb"
           },
           {
-            "order": 4,
+            "order": 3,
             "key": "f_kb4zub14l6",
             "id": "145",
             "name": "Filmes | Apple Tv+",
@@ -2929,21 +2920,29 @@
             "hidden": false
           },
           {
+            "order": 4,
+            "key": "f_xlr44jiuf6",
+            "name": "Discovery+",
+            "originalName": "Discovery+",
+            "displayName": "Discovery+",
+            "hidden": false
+          },
+          {
             "order": 5,
+            "key": "f_rouhg0ivp7",
+            "name": "Doramas",
+            "originalName": "Doramas",
+            "displayName": "Doramas",
+            "hidden": false
+          },
+          {
+            "order": 6,
             "key": "f_s9afp214l6",
             "id": "116",
             "name": "Filmes | Disney",
             "originalName": "Filmes | Disney",
             "alias": "Disney",
             "displayName": "Disney",
-            "hidden": false
-          },
-          {
-            "order": 6,
-            "key": "f_xlr44jiuf6",
-            "name": "Discovery+",
-            "originalName": "Discovery+",
-            "displayName": "Discovery+",
             "hidden": false
           },
           {
@@ -2979,20 +2978,20 @@
           },
           {
             "order": 10,
+            "key": "f_ol6hiaiv1z",
+            "name": "Lionsgate+",
+            "originalName": "Lionsgate+",
+            "displayName": "Lionsgate+",
+            "hidden": false
+          },
+          {
+            "order": 11,
             "key": "f_xf1cvo14l6",
             "id": "118",
             "name": "Filmes | Looke",
             "originalName": "Filmes | Looke",
             "alias": "Looke",
             "displayName": "Looke",
-            "hidden": false
-          },
-          {
-            "order": 11,
-            "key": "f_ol6hiaiv1z",
-            "name": "Lionsgate+",
-            "originalName": "Lionsgate+",
-            "displayName": "Lionsgate+",
             "hidden": false
           },
           {
@@ -3017,6 +3016,30 @@
           },
           {
             "order": 14,
+            "key": "f_e020m1iky3",
+            "name": "〽️ Dramas Curtos",
+            "originalName": "〽️ Dramas Curtos",
+            "displayName": "〽️ Dramas Curtos",
+            "hidden": true
+          },
+          {
+            "order": 15,
+            "key": "f_i53n5uijgl",
+            "name": "〽️ Reels Shorts",
+            "originalName": "〽️ Reels Shorts",
+            "displayName": "〽️ Reels Shorts",
+            "hidden": true
+          },
+          {
+            "order": 16,
+            "key": "f_8z4fzxilef",
+            "name": "〽️Natalino",
+            "originalName": "〽️Natalino",
+            "displayName": "〽️Natalino",
+            "hidden": true
+          },
+          {
+            "order": 17,
             "key": "f_6bjtip14l6",
             "id": "152",
             "name": "Filmes | 4K",
@@ -3026,7 +3049,7 @@
             "hidden": true
           },
           {
-            "order": 15,
+            "order": 18,
             "key": "f_ict50014l6",
             "id": "114",
             "name": "Filmes | Acao",
@@ -3037,7 +3060,7 @@
             "mergedGroupId": "grp_1ytk5ateel"
           },
           {
-            "order": 16,
+            "order": 19,
             "key": "f_2afqutirc4",
             "name": "Nacional | Ação",
             "originalName": "Nacional | Ação",
@@ -3047,7 +3070,7 @@
             "mergedGroupId": "grp_1ytk5ateel"
           },
           {
-            "order": 17,
+            "order": 20,
             "key": "f_8pqkel14l6",
             "id": "130",
             "name": "Filmes | Animacao",
@@ -3058,7 +3081,7 @@
             "mergedGroupId": "grp_gywjhbnehp"
           },
           {
-            "order": 18,
+            "order": 21,
             "key": "f_jjwjiciqxd",
             "name": "Nacional | Animação",
             "originalName": "Nacional | Animação",
@@ -3068,7 +3091,7 @@
             "mergedGroupId": "grp_gywjhbnehp"
           },
           {
-            "order": 19,
+            "order": 22,
             "key": "f_5h2c4814l6",
             "id": "139",
             "name": "Filmes | Anime",
@@ -3079,7 +3102,7 @@
             "mergedGroupId": "grp_4ady3mvv86"
           },
           {
-            "order": 20,
+            "order": 23,
             "key": "f_vuplde14l6",
             "id": "124",
             "name": "Filmes | Crunchyroll",
@@ -3090,7 +3113,7 @@
             "mergedGroupId": "grp_4ady3mvv86"
           },
           {
-            "order": 21,
+            "order": 24,
             "key": "f_x4bwj514l6",
             "id": "133",
             "name": "Filmes | Aventura",
@@ -3101,7 +3124,7 @@
             "mergedGroupId": "grp_cqavdcnqlo"
           },
           {
-            "order": 22,
+            "order": 25,
             "key": "f_sx12l7ir30",
             "name": "Nacional | Aventura",
             "originalName": "Nacional | Aventura",
@@ -3111,7 +3134,27 @@
             "mergedGroupId": "grp_cqavdcnqlo"
           },
           {
-            "order": 23,
+            "order": 26,
+            "key": "f_696vm1imh0",
+            "name": "Biografia",
+            "originalName": "Biografia",
+            "alias": "Biografia",
+            "displayName": "Biografia",
+            "hidden": false,
+            "mergedGroupId": "grp_myc9avtyoe"
+          },
+          {
+            "order": 27,
+            "key": "f_yvlc0tirhj",
+            "name": "Nacional | Biografia",
+            "originalName": "Nacional | Biografia",
+            "alias": "Biografia",
+            "displayName": "Biografia",
+            "hidden": false,
+            "mergedGroupId": "grp_myc9avtyoe"
+          },
+          {
+            "order": 28,
             "key": "f_6b3zs514l6",
             "id": "123",
             "name": "Filmes | Cinema",
@@ -3121,7 +3164,7 @@
             "hidden": false
           },
           {
-            "order": 24,
+            "order": 29,
             "key": "f_540zlt14l6",
             "id": "120",
             "name": "Filmes | Classicos",
@@ -3131,7 +3174,7 @@
             "hidden": false
           },
           {
-            "order": 25,
+            "order": 30,
             "key": "f_3pbg7h14l6",
             "id": "125",
             "name": "Filmes | Comedia",
@@ -3142,7 +3185,7 @@
             "mergedGroupId": "grp_vyvfzlubef"
           },
           {
-            "order": 26,
+            "order": 31,
             "key": "f_m2fcn6irnm",
             "name": "Nacional | Comédia",
             "originalName": "Nacional | Comédia",
@@ -3152,7 +3195,15 @@
             "mergedGroupId": "grp_vyvfzlubef"
           },
           {
-            "order": 27,
+            "order": 32,
+            "key": "f_0y19voimll",
+            "name": "Comédia Romântica",
+            "originalName": "Comédia Romântica",
+            "displayName": "Comédia Romântica",
+            "hidden": false
+          },
+          {
+            "order": 33,
             "key": "f_9t59e714l6",
             "id": "129",
             "name": "Filmes | Crime",
@@ -3163,7 +3214,7 @@
             "mergedGroupId": "grp_kom5hhyq6i"
           },
           {
-            "order": 28,
+            "order": 34,
             "key": "f_oo9pu014l6",
             "id": "149",
             "name": "Filmes | Crimes",
@@ -3174,7 +3225,7 @@
             "mergedGroupId": "grp_kom5hhyq6i"
           },
           {
-            "order": 29,
+            "order": 35,
             "key": "f_dy79wk14l6",
             "id": "137",
             "name": "Filmes | Documentario",
@@ -3185,7 +3236,7 @@
             "mergedGroupId": "grp_q49jyfuj8c"
           },
           {
-            "order": 30,
+            "order": 36,
             "key": "f_tykrmzirsf",
             "name": "Nacional | Documentário",
             "originalName": "Nacional | Documentário",
@@ -3195,15 +3246,7 @@
             "mergedGroupId": "grp_q49jyfuj8c"
           },
           {
-            "order": 31,
-            "key": "f_rouhg0ivp7",
-            "name": "Doramas",
-            "originalName": "Doramas",
-            "displayName": "Doramas",
-            "hidden": false
-          },
-          {
-            "order": 32,
+            "order": 37,
             "key": "f_fjnhnb14l6",
             "id": "138",
             "name": "Filmes | Drama",
@@ -3214,7 +3257,7 @@
             "mergedGroupId": "grp_o179r4v3u7"
           },
           {
-            "order": 33,
+            "order": 38,
             "key": "f_2w1oytiryq",
             "name": "Nacional | Drama",
             "originalName": "Nacional | Drama",
@@ -3224,7 +3267,55 @@
             "mergedGroupId": "grp_o179r4v3u7"
           },
           {
-            "order": 34,
+            "order": 39,
+            "key": "f_o19r5tinop",
+            "name": "Épico",
+            "originalName": "Épico",
+            "alias": "Épico",
+            "displayName": "Épico",
+            "hidden": false,
+            "mergedGroupId": "grp_nxk49swk2l"
+          },
+          {
+            "order": 40,
+            "key": "f_xofxjhiu2s",
+            "name": "Nacional | Épico",
+            "originalName": "Nacional | Épico",
+            "alias": "Épico",
+            "displayName": "Épico",
+            "hidden": false,
+            "mergedGroupId": "grp_nxk49swk2l"
+          },
+          {
+            "order": 41,
+            "key": "f_nvcfiyimpy",
+            "name": "Erótico",
+            "originalName": "Erótico",
+            "alias": "Erótico",
+            "displayName": "Erótico",
+            "hidden": false,
+            "mergedGroupId": "grp_4xnc6hvbdt"
+          },
+          {
+            "order": 42,
+            "key": "f_wafrhwis3z",
+            "name": "Nacional | Erótico",
+            "originalName": "Nacional | Erótico",
+            "alias": "Erótico",
+            "displayName": "Erótico",
+            "hidden": false,
+            "mergedGroupId": "grp_4xnc6hvbdt"
+          },
+          {
+            "order": 43,
+            "key": "f_idi6dqimv4",
+            "name": "Extras",
+            "originalName": "Extras",
+            "displayName": "Extras",
+            "hidden": false
+          },
+          {
+            "order": 44,
             "key": "f_sdjnaf14l6",
             "id": "141",
             "name": "Filmes | Familia",
@@ -3235,7 +3326,7 @@
             "mergedGroupId": "grp_b5m3k1vj5v"
           },
           {
-            "order": 35,
+            "order": 45,
             "key": "f_vn38ouis9u",
             "name": "Nacional | Família",
             "originalName": "Nacional | Família",
@@ -3245,7 +3336,7 @@
             "mergedGroupId": "grp_b5m3k1vj5v"
           },
           {
-            "order": 36,
+            "order": 46,
             "key": "f_7cfqex14l6",
             "id": "142",
             "name": "Filmes | Fantasia",
@@ -3256,7 +3347,7 @@
             "mergedGroupId": "grp_6yjfwdwbmo"
           },
           {
-            "order": 37,
+            "order": 47,
             "key": "f_p2xpxbised",
             "name": "Nacional | Fantasia",
             "originalName": "Nacional | Fantasia",
@@ -3266,7 +3357,7 @@
             "mergedGroupId": "grp_6yjfwdwbmo"
           },
           {
-            "order": 38,
+            "order": 48,
             "key": "f_k7r9h614l6",
             "id": "127",
             "name": "Filmes | Faroeste",
@@ -3277,7 +3368,7 @@
             "mergedGroupId": "grp_rsgziuvtmj"
           },
           {
-            "order": 39,
+            "order": 49,
             "key": "f_jv6f0sisjl",
             "name": "Nacional | Faroeste",
             "originalName": "Nacional | Faroeste",
@@ -3287,7 +3378,7 @@
             "mergedGroupId": "grp_rsgziuvtmj"
           },
           {
-            "order": 40,
+            "order": 50,
             "key": "f_c1s7u614l6",
             "id": "115",
             "name": "Filmes | Ficao Científica",
@@ -3298,7 +3389,7 @@
             "mergedGroupId": "grp_ihwoyew3ff"
           },
           {
-            "order": 41,
+            "order": 51,
             "key": "f_0iq1z514l6",
             "id": "150",
             "name": "Filmes | Ficcao",
@@ -3309,7 +3400,7 @@
             "mergedGroupId": "grp_ihwoyew3ff"
           },
           {
-            "order": 42,
+            "order": 52,
             "key": "f_ezebdyisp5",
             "name": "Nacional | Ficção Científica",
             "originalName": "Nacional | Ficção Científica",
@@ -3319,7 +3410,56 @@
             "mergedGroupId": "grp_ihwoyew3ff"
           },
           {
-            "order": 43,
+            "order": 53,
+            "key": "f_snsrw714l6",
+            "id": "153",
+            "name": "Filmes | Lancamentos 2025",
+            "originalName": "Filmes | Lancamentos 2025",
+            "displayName": "Filmes | Lancamentos 2025",
+            "hidden": true
+          },
+          {
+            "order": 54,
+            "key": "f_1obyzhimbb",
+            "name": "Filmes de 2021",
+            "originalName": "Filmes de 2021",
+            "displayName": "Filmes de 2021",
+            "hidden": true
+          },
+          {
+            "order": 55,
+            "key": "f_7fkbmtim6v",
+            "name": "Filmes de 2022",
+            "originalName": "Filmes de 2022",
+            "displayName": "Filmes de 2022",
+            "hidden": true
+          },
+          {
+            "order": 56,
+            "key": "f_35uufqim1m",
+            "name": "Filmes de 2023",
+            "originalName": "Filmes de 2023",
+            "displayName": "Filmes de 2023",
+            "hidden": true
+          },
+          {
+            "order": 57,
+            "key": "f_l6q8quilx7",
+            "name": "Filmes de 2024",
+            "originalName": "Filmes de 2024",
+            "displayName": "Filmes de 2024",
+            "hidden": true
+          },
+          {
+            "order": 58,
+            "key": "f_jfo45hilsv",
+            "name": "Filmes de 2025",
+            "originalName": "Filmes de 2025",
+            "displayName": "Filmes de 2025",
+            "hidden": true
+          },
+          {
+            "order": 59,
             "key": "f_yh18f314l6",
             "id": "117",
             "name": "Filmes | Guerra",
@@ -3330,7 +3470,7 @@
             "mergedGroupId": "grp_5575kkt1ik"
           },
           {
-            "order": 44,
+            "order": 60,
             "key": "f_kvyc9uisvb",
             "name": "Nacional | Guerra",
             "originalName": "Nacional | Guerra",
@@ -3340,17 +3480,47 @@
             "mergedGroupId": "grp_5575kkt1ik"
           },
           {
-            "order": 45,
+            "order": 61,
             "key": "f_u39deo14l6",
             "id": "134",
             "name": "Filmes | Historia",
             "originalName": "Filmes | Historia",
             "alias": "História",
             "displayName": "História",
+            "hidden": false,
+            "mergedGroupId": "grp_e9tmsh1prq"
+          },
+          {
+            "order": 62,
+            "key": "f_ptk7hmimzk",
+            "name": "Histórico",
+            "originalName": "Histórico",
+            "alias": "História",
+            "displayName": "História",
+            "hidden": false,
+            "mergedGroupId": "grp_e9tmsh1prq"
+          },
+          {
+            "order": 63,
+            "key": "f_qpoun9it0g",
+            "name": "Nacional | Histórico",
+            "originalName": "Nacional | Histórico",
+            "alias": "História",
+            "displayName": "História",
+            "hidden": false,
+            "mergedGroupId": "grp_e9tmsh1prq"
+          },
+          {
+            "order": 64,
+            "key": "f_0lwhxail47",
+            "name": "〽️Infantis",
+            "originalName": "〽️Infantis",
+            "alias": "Infantil",
+            "displayName": "Infantil",
             "hidden": false
           },
           {
-            "order": 46,
+            "order": 65,
             "key": "f_ypna0q14l6",
             "id": "132",
             "name": "Filmes | Misterio",
@@ -3360,28 +3530,47 @@
             "hidden": false
           },
           {
-            "order": 47,
+            "order": 66,
             "key": "f_9tqlfi14l6",
             "id": "119",
             "name": "Filmes | Musica",
             "originalName": "Filmes | Musica",
-            "alias": "Música",
-            "displayName": "Música",
+            "alias": "Musical",
+            "displayName": "Musical",
             "hidden": false,
-            "mergedGroupId": "grp_n8kvzvsa9z"
+            "mergedGroupId": "grp_bq7ifrznim"
           },
           {
-            "order": 48,
+            "order": 67,
             "key": "f_sry39vit6s",
             "name": "Nacional | Musical",
             "originalName": "Nacional | Musical",
-            "alias": "Música",
-            "displayName": "Música",
+            "alias": "Musical",
+            "displayName": "Musical",
             "hidden": false,
-            "mergedGroupId": "grp_n8kvzvsa9z"
+            "mergedGroupId": "grp_bq7ifrznim"
           },
           {
-            "order": 49,
+            "order": 68,
+            "key": "f_ldw7moin58",
+            "name": "Musical",
+            "originalName": "Musical",
+            "alias": "Musical",
+            "displayName": "Musical",
+            "hidden": false,
+            "mergedGroupId": "grp_bq7ifrznim"
+          },
+          {
+            "order": 69,
+            "key": "f_cssrf2il9i",
+            "name": "〽️Nacionais",
+            "originalName": "〽️Nacionais",
+            "alias": "Nacional",
+            "displayName": "Nacional",
+            "hidden": false
+          },
+          {
+            "order": 70,
             "key": "f_7dwlxl14l6",
             "id": "192",
             "name": "Filmes | Pedidos",
@@ -3391,17 +3580,58 @@
             "hidden": true
           },
           {
-            "order": 50,
+            "order": 71,
+            "key": "f_hsf8odinax",
+            "name": "Policial",
+            "originalName": "Policial",
+            "alias": "Policial",
+            "displayName": "Policial",
+            "hidden": false,
+            "mergedGroupId": "grp_q8iglcs09y"
+          },
+          {
+            "order": 72,
+            "key": "f_hjs19sitbc",
+            "name": "Nacional | Policial",
+            "originalName": "Nacional | Policial",
+            "alias": "Policial",
+            "displayName": "Policial",
+            "hidden": false,
+            "mergedGroupId": "grp_q8iglcs09y"
+          },
+          {
+            "order": 73,
+            "key": "f_hveqj2infd",
+            "name": "Religioso",
+            "originalName": "Religioso",
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false,
+            "mergedGroupId": "grp_zft02qyxg7"
+          },
+          {
+            "order": 74,
+            "key": "f_ekh0kiithe",
+            "name": "Nacional | Religioso",
+            "originalName": "Nacional | Religioso",
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false,
+            "mergedGroupId": "grp_zft02qyxg7"
+          },
+          {
+            "order": 75,
             "key": "f_8485l714l6",
             "id": "146",
             "name": "Filmes | Religiosos",
             "originalName": "Filmes | Religiosos",
-            "alias": "Religiosos",
-            "displayName": "Religiosos",
-            "hidden": false
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false,
+            "mergedGroupId": "grp_zft02qyxg7"
           },
           {
-            "order": 51,
+            "order": 76,
             "key": "f_0qc82014l6",
             "id": "144",
             "name": "Filmes | Romance",
@@ -3412,7 +3642,7 @@
             "mergedGroupId": "grp_vn5lyjrgbl"
           },
           {
-            "order": 52,
+            "order": 77,
             "key": "f_iqaej1itn9",
             "name": "Nacional | Romance",
             "originalName": "Nacional | Romance",
@@ -3422,17 +3652,28 @@
             "mergedGroupId": "grp_vn5lyjrgbl"
           },
           {
-            "order": 53,
+            "order": 78,
+            "key": "f_u97d4zinjj",
+            "name": "Show",
+            "originalName": "Show",
+            "alias": "Show",
+            "displayName": "Show",
+            "hidden": false,
+            "mergedGroupId": "grp_wfdx3lyldx"
+          },
+          {
+            "order": 79,
             "key": "f_99lkq814l6",
             "id": "148",
             "name": "Filmes | Shows",
             "originalName": "Filmes | Shows",
-            "alias": "Shows",
-            "displayName": "Shows",
-            "hidden": false
+            "alias": "Show",
+            "displayName": "Show",
+            "hidden": false,
+            "mergedGroupId": "grp_wfdx3lyldx"
           },
           {
-            "order": 54,
+            "order": 80,
             "key": "f_upqtzj14l6",
             "id": "147",
             "name": "Filmes | Suspense",
@@ -3443,7 +3684,7 @@
             "mergedGroupId": "grp_iwsyz8qv44"
           },
           {
-            "order": 55,
+            "order": 81,
             "key": "f_a645mbits1",
             "name": "Nacional | Suspense",
             "originalName": "Nacional | Suspense",
@@ -3453,7 +3694,7 @@
             "mergedGroupId": "grp_iwsyz8qv44"
           },
           {
-            "order": 56,
+            "order": 82,
             "key": "f_642k3x14l6",
             "id": "131",
             "name": "Filmes | Terror",
@@ -3464,7 +3705,7 @@
             "mergedGroupId": "grp_wmkrlpqhig"
           },
           {
-            "order": 57,
+            "order": 83,
             "key": "f_n0qfg7itxz",
             "name": "Nacional | Terror",
             "originalName": "Nacional | Terror",
@@ -3474,7 +3715,7 @@
             "mergedGroupId": "grp_wmkrlpqhig"
           },
           {
-            "order": 58,
+            "order": 84,
             "key": "f_yr65c314l6",
             "id": "126",
             "name": "Filmes | Thriller",
@@ -3484,7 +3725,207 @@
             "hidden": false
           },
           {
-            "order": 59,
+            "order": 85,
+            "key": "f_d0k1giinxg",
+            "name": "Legendado | Animação",
+            "originalName": "Legendado | Animação",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 86,
+            "key": "f_x21i9rio39",
+            "name": "Legendado | Anime",
+            "originalName": "Legendado | Anime",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 87,
+            "key": "f_81putsio8m",
+            "name": "Legendado | Aventura",
+            "originalName": "Legendado | Aventura",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 88,
+            "key": "f_cuxfppiodr",
+            "name": "Legendado | Ação",
+            "originalName": "Legendado | Ação",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 89,
+            "key": "f_0kl44iioin",
+            "name": "Legendado | Biografia",
+            "originalName": "Legendado | Biografia",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 90,
+            "key": "f_fy7euyionu",
+            "name": "Legendado | Comédia",
+            "originalName": "Legendado | Comédia",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 91,
+            "key": "f_2bptqmiotq",
+            "name": "Legendado | Comédia Romântica",
+            "originalName": "Legendado | Comédia Romântica",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 92,
+            "key": "f_zbix8sioyk",
+            "name": "Legendado | Documentário",
+            "originalName": "Legendado | Documentário",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 93,
+            "key": "f_e4hq5oip2w",
+            "name": "Legendado | Drama",
+            "originalName": "Legendado | Drama",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 94,
+            "key": "f_stzl9tip7s",
+            "name": "Legendado | Erótico",
+            "originalName": "Legendado | Erótico",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 95,
+            "key": "f_tcup3bipdu",
+            "name": "Legendado | Fantasia",
+            "originalName": "Legendado | Fantasia",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 96,
+            "key": "f_7h6qs0ipj8",
+            "name": "Legendado | Faroeste",
+            "originalName": "Legendado | Faroeste",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 97,
+            "key": "f_wwd0pgipsy",
+            "name": "Legendado | Ficção Científica",
+            "originalName": "Legendado | Ficção Científica",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 98,
+            "key": "f_eaa213ipy7",
+            "name": "Legendado | Guerra",
+            "originalName": "Legendado | Guerra",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 99,
+            "key": "f_1rjhb6iq3n",
+            "name": "Legendado | Histórico",
+            "originalName": "Legendado | Histórico",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 100,
+            "key": "f_m22ry3iq8k",
+            "name": "Legendado | Musical",
+            "originalName": "Legendado | Musical",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 101,
+            "key": "f_3y5hcyiqem",
+            "name": "Legendado | Romance",
+            "originalName": "Legendado | Romance",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 102,
+            "key": "f_uelt6oiqjm",
+            "name": "Legendado | Show",
+            "originalName": "Legendado | Show",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 103,
+            "key": "f_zpmhw9iqo1",
+            "name": "Legendado | Suspense",
+            "originalName": "Legendado | Suspense",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 104,
+            "key": "f_xcaumpiqse",
+            "name": "Legendado | Terror",
+            "originalName": "Legendado | Terror",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 105,
             "key": "f_irhn0s14l6",
             "id": "121",
             "name": "Filmes | Legendado",
@@ -3492,451 +3933,17 @@
             "alias": "Legendado",
             "displayName": "Legendado",
             "hidden": false,
-            "mergedGroupId": "grp_98ufa5p3hq"
+            "mergedGroupId": "grp_zml8oz18fn"
           },
           {
-            "order": 60,
+            "order": 106,
             "key": "f_cq3ryiilnz",
             "name": "〽️Legendados",
             "originalName": "〽️Legendados",
             "alias": "Legendado",
             "displayName": "Legendado",
             "hidden": false,
-            "mergedGroupId": "grp_98ufa5p3hq"
-          },
-          {
-            "order": 61,
-            "key": "f_i53n5uijgl",
-            "name": "〽️ Reels Shorts",
-            "originalName": "〽️ Reels Shorts",
-            "displayName": "〽️ Reels Shorts",
-            "hidden": true
-          },
-          {
-            "order": 62,
-            "key": "f_e020m1iky3",
-            "name": "〽️ Dramas Curtos",
-            "originalName": "〽️ Dramas Curtos",
-            "displayName": "〽️ Dramas Curtos",
-            "hidden": true
-          },
-          {
-            "order": 63,
-            "key": "f_0lwhxail47",
-            "name": "〽️Infantis",
-            "originalName": "〽️Infantis",
-            "alias": "Infantil",
-            "displayName": "Infantil",
-            "hidden": false
-          },
-          {
-            "order": 64,
-            "key": "f_cssrf2il9i",
-            "name": "〽️Nacionais",
-            "originalName": "〽️Nacionais",
-            "alias": "Nacional",
-            "displayName": "Nacional",
-            "hidden": false
-          },
-          {
-            "order": 65,
-            "key": "f_8z4fzxilef",
-            "name": "〽️Natalino",
-            "originalName": "〽️Natalino",
-            "displayName": "〽️Natalino",
-            "hidden": true
-          },
-          {
-            "order": 66,
-            "key": "f_jfo45hilsv",
-            "name": "Filmes de 2025",
-            "originalName": "Filmes de 2025",
-            "displayName": "Filmes de 2025",
-            "hidden": true
-          },
-          {
-            "order": 67,
-            "key": "f_l6q8quilx7",
-            "name": "Filmes de 2024",
-            "originalName": "Filmes de 2024",
-            "displayName": "Filmes de 2024",
-            "hidden": true
-          },
-          {
-            "order": 68,
-            "key": "f_35uufqim1m",
-            "name": "Filmes de 2023",
-            "originalName": "Filmes de 2023",
-            "displayName": "Filmes de 2023",
-            "hidden": true
-          },
-          {
-            "order": 69,
-            "key": "f_7fkbmtim6v",
-            "name": "Filmes de 2022",
-            "originalName": "Filmes de 2022",
-            "displayName": "Filmes de 2022",
-            "hidden": true
-          },
-          {
-            "order": 70,
-            "key": "f_1obyzhimbb",
-            "name": "Filmes de 2021",
-            "originalName": "Filmes de 2021",
-            "displayName": "Filmes de 2021",
-            "hidden": true
-          },
-          {
-            "order": 71,
-            "key": "f_696vm1imh0",
-            "name": "Biografia",
-            "originalName": "Biografia",
-            "alias": "Biografia",
-            "displayName": "Biografia",
-            "hidden": false,
-            "mergedGroupId": "grp_myc9avtyoe"
-          },
-          {
-            "order": 72,
-            "key": "f_yvlc0tirhj",
-            "name": "Nacional | Biografia",
-            "originalName": "Nacional | Biografia",
-            "alias": "Biografia",
-            "displayName": "Biografia",
-            "hidden": false,
-            "mergedGroupId": "grp_myc9avtyoe"
-          },
-          {
-            "order": 73,
-            "key": "f_0y19voimll",
-            "name": "Comédia Romântica",
-            "originalName": "Comédia Romântica",
-            "displayName": "Comédia Romântica",
-            "hidden": false
-          },
-          {
-            "order": 74,
-            "key": "f_nvcfiyimpy",
-            "name": "Erótico",
-            "originalName": "Erótico",
-            "alias": "Erótico",
-            "displayName": "Erótico",
-            "hidden": false,
-            "mergedGroupId": "grp_4xnc6hvbdt"
-          },
-          {
-            "order": 75,
-            "key": "f_wafrhwis3z",
-            "name": "Nacional | Erótico",
-            "originalName": "Nacional | Erótico",
-            "alias": "Erótico",
-            "displayName": "Erótico",
-            "hidden": false,
-            "mergedGroupId": "grp_4xnc6hvbdt"
-          },
-          {
-            "order": 76,
-            "key": "f_idi6dqimv4",
-            "name": "Extras",
-            "originalName": "Extras",
-            "displayName": "Extras",
-            "hidden": false
-          },
-          {
-            "order": 77,
-            "key": "f_ptk7hmimzk",
-            "name": "Histórico",
-            "originalName": "Histórico",
-            "alias": "Histórico",
-            "displayName": "Histórico",
-            "hidden": false,
-            "mergedGroupId": "grp_h1cnmcslah"
-          },
-          {
-            "order": 78,
-            "key": "f_qpoun9it0g",
-            "name": "Nacional | Histórico",
-            "originalName": "Nacional | Histórico",
-            "alias": "Histórico",
-            "displayName": "Histórico",
-            "hidden": false,
-            "mergedGroupId": "grp_h1cnmcslah"
-          },
-          {
-            "order": 79,
-            "key": "f_ldw7moin58",
-            "name": "Musical",
-            "originalName": "Musical",
-            "displayName": "Musical",
-            "hidden": false
-          },
-          {
-            "order": 80,
-            "key": "f_hsf8odinax",
-            "name": "Policial",
-            "originalName": "Policial",
-            "alias": "Policial",
-            "displayName": "Policial",
-            "hidden": false,
-            "mergedGroupId": "grp_q8iglcs09y"
-          },
-          {
-            "order": 81,
-            "key": "f_hjs19sitbc",
-            "name": "Nacional | Policial",
-            "originalName": "Nacional | Policial",
-            "alias": "Policial",
-            "displayName": "Policial",
-            "hidden": false,
-            "mergedGroupId": "grp_q8iglcs09y"
-          },
-          {
-            "order": 82,
-            "key": "f_hveqj2infd",
-            "name": "Religioso",
-            "originalName": "Religioso",
-            "alias": "Religioso",
-            "displayName": "Religioso",
-            "hidden": false,
-            "mergedGroupId": "grp_yie6bkrrei"
-          },
-          {
-            "order": 83,
-            "key": "f_ekh0kiithe",
-            "name": "Nacional | Religioso",
-            "originalName": "Nacional | Religioso",
-            "alias": "Religioso",
-            "displayName": "Religioso",
-            "hidden": false,
-            "mergedGroupId": "grp_yie6bkrrei"
-          },
-          {
-            "order": 84,
-            "key": "f_u97d4zinjj",
-            "name": "Show",
-            "originalName": "Show",
-            "displayName": "Show",
-            "hidden": false
-          },
-          {
-            "order": 85,
-            "key": "f_o19r5tinop",
-            "name": "Épico",
-            "originalName": "Épico",
-            "alias": "Épico",
-            "displayName": "Épico",
-            "hidden": false,
-            "mergedGroupId": "grp_nxk49swk2l"
-          },
-          {
-            "order": 86,
-            "key": "f_xofxjhiu2s",
-            "name": "Nacional | Épico",
-            "originalName": "Nacional | Épico",
-            "alias": "Épico",
-            "displayName": "Épico",
-            "hidden": false,
-            "mergedGroupId": "grp_nxk49swk2l"
-          },
-          {
-            "order": 87,
-            "key": "f_d0k1giinxg",
-            "name": "Legendado | Animação",
-            "originalName": "Legendado | Animação",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 88,
-            "key": "f_x21i9rio39",
-            "name": "Legendado | Anime",
-            "originalName": "Legendado | Anime",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 89,
-            "key": "f_81putsio8m",
-            "name": "Legendado | Aventura",
-            "originalName": "Legendado | Aventura",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 90,
-            "key": "f_cuxfppiodr",
-            "name": "Legendado | Ação",
-            "originalName": "Legendado | Ação",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 91,
-            "key": "f_0kl44iioin",
-            "name": "Legendado | Biografia",
-            "originalName": "Legendado | Biografia",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 92,
-            "key": "f_fy7euyionu",
-            "name": "Legendado | Comédia",
-            "originalName": "Legendado | Comédia",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 93,
-            "key": "f_2bptqmiotq",
-            "name": "Legendado | Comédia Romântica",
-            "originalName": "Legendado | Comédia Romântica",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 94,
-            "key": "f_zbix8sioyk",
-            "name": "Legendado | Documentário",
-            "originalName": "Legendado | Documentário",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 95,
-            "key": "f_e4hq5oip2w",
-            "name": "Legendado | Drama",
-            "originalName": "Legendado | Drama",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 96,
-            "key": "f_stzl9tip7s",
-            "name": "Legendado | Erótico",
-            "originalName": "Legendado | Erótico",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 97,
-            "key": "f_tcup3bipdu",
-            "name": "Legendado | Fantasia",
-            "originalName": "Legendado | Fantasia",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 98,
-            "key": "f_7h6qs0ipj8",
-            "name": "Legendado | Faroeste",
-            "originalName": "Legendado | Faroeste",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 99,
-            "key": "f_wwd0pgipsy",
-            "name": "Legendado | Ficção Científica",
-            "originalName": "Legendado | Ficção Científica",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 100,
-            "key": "f_eaa213ipy7",
-            "name": "Legendado | Guerra",
-            "originalName": "Legendado | Guerra",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 101,
-            "key": "f_1rjhb6iq3n",
-            "name": "Legendado | Histórico",
-            "originalName": "Legendado | Histórico",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 102,
-            "key": "f_m22ry3iq8k",
-            "name": "Legendado | Musical",
-            "originalName": "Legendado | Musical",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 103,
-            "key": "f_3y5hcyiqem",
-            "name": "Legendado | Romance",
-            "originalName": "Legendado | Romance",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 104,
-            "key": "f_uelt6oiqjm",
-            "name": "Legendado | Show",
-            "originalName": "Legendado | Show",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 105,
-            "key": "f_zpmhw9iqo1",
-            "name": "Legendado | Suspense",
-            "originalName": "Legendado | Suspense",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 106,
-            "key": "f_xcaumpiqse",
-            "name": "Legendado | Terror",
-            "originalName": "Legendado | Terror",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
+            "mergedGroupId": "grp_zml8oz18fn"
           }
         ],
         "series": [
@@ -5975,17 +5982,17 @@
         ]
       },
       "hiddenMovieCategories": [
-        "Filmes | Lancamentos 2025",
-        "4K",
-        "Pedidos",
-        "〽️ Reels Shorts",
         "〽️ Dramas Curtos",
+        "〽️ Reels Shorts",
         "〽️Natalino",
-        "Filmes de 2025",
-        "Filmes de 2024",
-        "Filmes de 2023",
+        "4K",
+        "Filmes | Lancamentos 2025",
+        "Filmes de 2021",
         "Filmes de 2022",
-        "Filmes de 2021"
+        "Filmes de 2023",
+        "Filmes de 2024",
+        "Filmes de 2025",
+        "Pedidos"
       ],
       "hiddenSeriesCategories": [
         "Pedidos"
@@ -6009,19 +6016,22 @@
       ],
       "orderedMovieCategories": [
         "Lançamentos",
-        "Filmes | Lancamentos 2025",
         "Amazon Prime",
         "Amazon Prime",
         "Apple Tv+",
-        "Disney",
         "Discovery+",
+        "Doramas",
+        "Disney",
         "Globoplay",
         "Globoplay",
         "HBO Max",
-        "Looke",
         "Lionsgate+",
+        "Looke",
         "Netflix",
         "Paramount",
+        "〽️ Dramas Curtos",
+        "〽️ Reels Shorts",
+        "〽️Natalino",
         "4K",
         "Ação",
         "Ação",
@@ -6031,17 +6041,24 @@
         "Anime",
         "Aventura",
         "Aventura",
+        "Biografia",
+        "Biografia",
         "Cinema",
         "Clássicos",
         "Comédia",
         "Comédia",
+        "Comédia Romântica",
         "Crimes",
         "Crimes",
         "Documentário",
         "Documentário",
-        "Doramas",
         "Drama",
         "Drama",
+        "Épico",
+        "Épico",
+        "Erótico",
+        "Erótico",
+        "Extras",
         "Família",
         "Família",
         "Fantasia",
@@ -6051,17 +6068,33 @@
         "Ficção Científica",
         "Ficção Científica",
         "Ficção Científica",
+        "Filmes | Lancamentos 2025",
+        "Filmes de 2021",
+        "Filmes de 2022",
+        "Filmes de 2023",
+        "Filmes de 2024",
+        "Filmes de 2025",
         "Guerra",
         "Guerra",
         "História",
+        "História",
+        "História",
+        "Infantil",
         "Mistério",
-        "Música",
-        "Música",
+        "Musical",
+        "Musical",
+        "Musical",
+        "Nacional",
         "Pedidos",
-        "Religiosos",
+        "Policial",
+        "Policial",
+        "Religioso",
+        "Religioso",
+        "Religioso",
         "Romance",
         "Romance",
-        "Shows",
+        "Show",
+        "Show",
         "Suspense",
         "Suspense",
         "Terror",
@@ -6069,32 +6102,6 @@
         "Thriller",
         "Legendado",
         "Legendado",
-        "〽️ Reels Shorts",
-        "〽️ Dramas Curtos",
-        "Infantil",
-        "Nacional",
-        "〽️Natalino",
-        "Filmes de 2025",
-        "Filmes de 2024",
-        "Filmes de 2023",
-        "Filmes de 2022",
-        "Filmes de 2021",
-        "Biografia",
-        "Biografia",
-        "Comédia Romântica",
-        "Erótico",
-        "Erótico",
-        "Extras",
-        "Histórico",
-        "Histórico",
-        "Musical",
-        "Policial",
-        "Policial",
-        "Religioso",
-        "Religioso",
-        "Show",
-        "Épico",
-        "Épico",
         "Legendado",
         "Legendado",
         "Legendado",
@@ -7467,7 +7474,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1797392224317,
+    "updatedAt": 1797392549174,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -7502,7 +7509,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392224317,
+      "updatedAt": 1797392549174,
       "folders": {
         "movies": [
           {
@@ -9774,7 +9781,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797392224317,
+      "updatedAt": 1797392549174,
       "folders": {
         "movies": [
           {
@@ -10110,7 +10117,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797392224317,
+      "updatedAt": 1797392549174,
       "folders": {
         "movies": [
           {
@@ -10125,15 +10132,6 @@
           },
           {
             "order": 1,
-            "key": "f_snsrw714l6",
-            "id": "153",
-            "name": "Filmes | Lancamentos 2025",
-            "originalName": "Filmes | Lancamentos 2025",
-            "displayName": "Filmes | Lancamentos 2025",
-            "hidden": true
-          },
-          {
-            "order": 2,
             "key": "f_3zrm9114l6",
             "id": "122",
             "name": "Filmes | Prime Video",
@@ -10144,7 +10142,7 @@
             "mergedGroupId": "grp_wwc5jvk2fb"
           },
           {
-            "order": 3,
+            "order": 2,
             "key": "f_jmbg1piu8e",
             "name": "Amazon Prime Video",
             "originalName": "Amazon Prime Video",
@@ -10154,7 +10152,7 @@
             "mergedGroupId": "grp_wwc5jvk2fb"
           },
           {
-            "order": 4,
+            "order": 3,
             "key": "f_kb4zub14l6",
             "id": "145",
             "name": "Filmes | Apple Tv+",
@@ -10164,21 +10162,29 @@
             "hidden": false
           },
           {
+            "order": 4,
+            "key": "f_xlr44jiuf6",
+            "name": "Discovery+",
+            "originalName": "Discovery+",
+            "displayName": "Discovery+",
+            "hidden": false
+          },
+          {
             "order": 5,
+            "key": "f_rouhg0ivp7",
+            "name": "Doramas",
+            "originalName": "Doramas",
+            "displayName": "Doramas",
+            "hidden": false
+          },
+          {
+            "order": 6,
             "key": "f_s9afp214l6",
             "id": "116",
             "name": "Filmes | Disney",
             "originalName": "Filmes | Disney",
             "alias": "Disney",
             "displayName": "Disney",
-            "hidden": false
-          },
-          {
-            "order": 6,
-            "key": "f_xlr44jiuf6",
-            "name": "Discovery+",
-            "originalName": "Discovery+",
-            "displayName": "Discovery+",
             "hidden": false
           },
           {
@@ -10214,20 +10220,20 @@
           },
           {
             "order": 10,
+            "key": "f_ol6hiaiv1z",
+            "name": "Lionsgate+",
+            "originalName": "Lionsgate+",
+            "displayName": "Lionsgate+",
+            "hidden": false
+          },
+          {
+            "order": 11,
             "key": "f_xf1cvo14l6",
             "id": "118",
             "name": "Filmes | Looke",
             "originalName": "Filmes | Looke",
             "alias": "Looke",
             "displayName": "Looke",
-            "hidden": false
-          },
-          {
-            "order": 11,
-            "key": "f_ol6hiaiv1z",
-            "name": "Lionsgate+",
-            "originalName": "Lionsgate+",
-            "displayName": "Lionsgate+",
             "hidden": false
           },
           {
@@ -10252,6 +10258,30 @@
           },
           {
             "order": 14,
+            "key": "f_e020m1iky3",
+            "name": "〽️ Dramas Curtos",
+            "originalName": "〽️ Dramas Curtos",
+            "displayName": "〽️ Dramas Curtos",
+            "hidden": true
+          },
+          {
+            "order": 15,
+            "key": "f_i53n5uijgl",
+            "name": "〽️ Reels Shorts",
+            "originalName": "〽️ Reels Shorts",
+            "displayName": "〽️ Reels Shorts",
+            "hidden": true
+          },
+          {
+            "order": 16,
+            "key": "f_8z4fzxilef",
+            "name": "〽️Natalino",
+            "originalName": "〽️Natalino",
+            "displayName": "〽️Natalino",
+            "hidden": true
+          },
+          {
+            "order": 17,
             "key": "f_6bjtip14l6",
             "id": "152",
             "name": "Filmes | 4K",
@@ -10261,7 +10291,7 @@
             "hidden": true
           },
           {
-            "order": 15,
+            "order": 18,
             "key": "f_ict50014l6",
             "id": "114",
             "name": "Filmes | Acao",
@@ -10272,7 +10302,7 @@
             "mergedGroupId": "grp_1ytk5ateel"
           },
           {
-            "order": 16,
+            "order": 19,
             "key": "f_2afqutirc4",
             "name": "Nacional | Ação",
             "originalName": "Nacional | Ação",
@@ -10282,7 +10312,7 @@
             "mergedGroupId": "grp_1ytk5ateel"
           },
           {
-            "order": 17,
+            "order": 20,
             "key": "f_8pqkel14l6",
             "id": "130",
             "name": "Filmes | Animacao",
@@ -10293,7 +10323,7 @@
             "mergedGroupId": "grp_gywjhbnehp"
           },
           {
-            "order": 18,
+            "order": 21,
             "key": "f_jjwjiciqxd",
             "name": "Nacional | Animação",
             "originalName": "Nacional | Animação",
@@ -10303,7 +10333,7 @@
             "mergedGroupId": "grp_gywjhbnehp"
           },
           {
-            "order": 19,
+            "order": 22,
             "key": "f_5h2c4814l6",
             "id": "139",
             "name": "Filmes | Anime",
@@ -10314,7 +10344,7 @@
             "mergedGroupId": "grp_4ady3mvv86"
           },
           {
-            "order": 20,
+            "order": 23,
             "key": "f_vuplde14l6",
             "id": "124",
             "name": "Filmes | Crunchyroll",
@@ -10325,7 +10355,7 @@
             "mergedGroupId": "grp_4ady3mvv86"
           },
           {
-            "order": 21,
+            "order": 24,
             "key": "f_x4bwj514l6",
             "id": "133",
             "name": "Filmes | Aventura",
@@ -10336,7 +10366,7 @@
             "mergedGroupId": "grp_cqavdcnqlo"
           },
           {
-            "order": 22,
+            "order": 25,
             "key": "f_sx12l7ir30",
             "name": "Nacional | Aventura",
             "originalName": "Nacional | Aventura",
@@ -10346,7 +10376,27 @@
             "mergedGroupId": "grp_cqavdcnqlo"
           },
           {
-            "order": 23,
+            "order": 26,
+            "key": "f_696vm1imh0",
+            "name": "Biografia",
+            "originalName": "Biografia",
+            "alias": "Biografia",
+            "displayName": "Biografia",
+            "hidden": false,
+            "mergedGroupId": "grp_myc9avtyoe"
+          },
+          {
+            "order": 27,
+            "key": "f_yvlc0tirhj",
+            "name": "Nacional | Biografia",
+            "originalName": "Nacional | Biografia",
+            "alias": "Biografia",
+            "displayName": "Biografia",
+            "hidden": false,
+            "mergedGroupId": "grp_myc9avtyoe"
+          },
+          {
+            "order": 28,
             "key": "f_6b3zs514l6",
             "id": "123",
             "name": "Filmes | Cinema",
@@ -10356,7 +10406,7 @@
             "hidden": false
           },
           {
-            "order": 24,
+            "order": 29,
             "key": "f_540zlt14l6",
             "id": "120",
             "name": "Filmes | Classicos",
@@ -10366,7 +10416,7 @@
             "hidden": false
           },
           {
-            "order": 25,
+            "order": 30,
             "key": "f_3pbg7h14l6",
             "id": "125",
             "name": "Filmes | Comedia",
@@ -10377,7 +10427,7 @@
             "mergedGroupId": "grp_vyvfzlubef"
           },
           {
-            "order": 26,
+            "order": 31,
             "key": "f_m2fcn6irnm",
             "name": "Nacional | Comédia",
             "originalName": "Nacional | Comédia",
@@ -10387,7 +10437,15 @@
             "mergedGroupId": "grp_vyvfzlubef"
           },
           {
-            "order": 27,
+            "order": 32,
+            "key": "f_0y19voimll",
+            "name": "Comédia Romântica",
+            "originalName": "Comédia Romântica",
+            "displayName": "Comédia Romântica",
+            "hidden": false
+          },
+          {
+            "order": 33,
             "key": "f_9t59e714l6",
             "id": "129",
             "name": "Filmes | Crime",
@@ -10398,7 +10456,7 @@
             "mergedGroupId": "grp_kom5hhyq6i"
           },
           {
-            "order": 28,
+            "order": 34,
             "key": "f_oo9pu014l6",
             "id": "149",
             "name": "Filmes | Crimes",
@@ -10409,7 +10467,7 @@
             "mergedGroupId": "grp_kom5hhyq6i"
           },
           {
-            "order": 29,
+            "order": 35,
             "key": "f_dy79wk14l6",
             "id": "137",
             "name": "Filmes | Documentario",
@@ -10420,7 +10478,7 @@
             "mergedGroupId": "grp_q49jyfuj8c"
           },
           {
-            "order": 30,
+            "order": 36,
             "key": "f_tykrmzirsf",
             "name": "Nacional | Documentário",
             "originalName": "Nacional | Documentário",
@@ -10430,15 +10488,7 @@
             "mergedGroupId": "grp_q49jyfuj8c"
           },
           {
-            "order": 31,
-            "key": "f_rouhg0ivp7",
-            "name": "Doramas",
-            "originalName": "Doramas",
-            "displayName": "Doramas",
-            "hidden": false
-          },
-          {
-            "order": 32,
+            "order": 37,
             "key": "f_fjnhnb14l6",
             "id": "138",
             "name": "Filmes | Drama",
@@ -10449,7 +10499,7 @@
             "mergedGroupId": "grp_o179r4v3u7"
           },
           {
-            "order": 33,
+            "order": 38,
             "key": "f_2w1oytiryq",
             "name": "Nacional | Drama",
             "originalName": "Nacional | Drama",
@@ -10459,7 +10509,55 @@
             "mergedGroupId": "grp_o179r4v3u7"
           },
           {
-            "order": 34,
+            "order": 39,
+            "key": "f_o19r5tinop",
+            "name": "Épico",
+            "originalName": "Épico",
+            "alias": "Épico",
+            "displayName": "Épico",
+            "hidden": false,
+            "mergedGroupId": "grp_nxk49swk2l"
+          },
+          {
+            "order": 40,
+            "key": "f_xofxjhiu2s",
+            "name": "Nacional | Épico",
+            "originalName": "Nacional | Épico",
+            "alias": "Épico",
+            "displayName": "Épico",
+            "hidden": false,
+            "mergedGroupId": "grp_nxk49swk2l"
+          },
+          {
+            "order": 41,
+            "key": "f_nvcfiyimpy",
+            "name": "Erótico",
+            "originalName": "Erótico",
+            "alias": "Erótico",
+            "displayName": "Erótico",
+            "hidden": false,
+            "mergedGroupId": "grp_4xnc6hvbdt"
+          },
+          {
+            "order": 42,
+            "key": "f_wafrhwis3z",
+            "name": "Nacional | Erótico",
+            "originalName": "Nacional | Erótico",
+            "alias": "Erótico",
+            "displayName": "Erótico",
+            "hidden": false,
+            "mergedGroupId": "grp_4xnc6hvbdt"
+          },
+          {
+            "order": 43,
+            "key": "f_idi6dqimv4",
+            "name": "Extras",
+            "originalName": "Extras",
+            "displayName": "Extras",
+            "hidden": false
+          },
+          {
+            "order": 44,
             "key": "f_sdjnaf14l6",
             "id": "141",
             "name": "Filmes | Familia",
@@ -10470,7 +10568,7 @@
             "mergedGroupId": "grp_b5m3k1vj5v"
           },
           {
-            "order": 35,
+            "order": 45,
             "key": "f_vn38ouis9u",
             "name": "Nacional | Família",
             "originalName": "Nacional | Família",
@@ -10480,7 +10578,7 @@
             "mergedGroupId": "grp_b5m3k1vj5v"
           },
           {
-            "order": 36,
+            "order": 46,
             "key": "f_7cfqex14l6",
             "id": "142",
             "name": "Filmes | Fantasia",
@@ -10491,7 +10589,7 @@
             "mergedGroupId": "grp_6yjfwdwbmo"
           },
           {
-            "order": 37,
+            "order": 47,
             "key": "f_p2xpxbised",
             "name": "Nacional | Fantasia",
             "originalName": "Nacional | Fantasia",
@@ -10501,7 +10599,7 @@
             "mergedGroupId": "grp_6yjfwdwbmo"
           },
           {
-            "order": 38,
+            "order": 48,
             "key": "f_k7r9h614l6",
             "id": "127",
             "name": "Filmes | Faroeste",
@@ -10512,7 +10610,7 @@
             "mergedGroupId": "grp_rsgziuvtmj"
           },
           {
-            "order": 39,
+            "order": 49,
             "key": "f_jv6f0sisjl",
             "name": "Nacional | Faroeste",
             "originalName": "Nacional | Faroeste",
@@ -10522,7 +10620,7 @@
             "mergedGroupId": "grp_rsgziuvtmj"
           },
           {
-            "order": 40,
+            "order": 50,
             "key": "f_c1s7u614l6",
             "id": "115",
             "name": "Filmes | Ficao Científica",
@@ -10533,7 +10631,7 @@
             "mergedGroupId": "grp_ihwoyew3ff"
           },
           {
-            "order": 41,
+            "order": 51,
             "key": "f_0iq1z514l6",
             "id": "150",
             "name": "Filmes | Ficcao",
@@ -10544,7 +10642,7 @@
             "mergedGroupId": "grp_ihwoyew3ff"
           },
           {
-            "order": 42,
+            "order": 52,
             "key": "f_ezebdyisp5",
             "name": "Nacional | Ficção Científica",
             "originalName": "Nacional | Ficção Científica",
@@ -10554,7 +10652,56 @@
             "mergedGroupId": "grp_ihwoyew3ff"
           },
           {
-            "order": 43,
+            "order": 53,
+            "key": "f_snsrw714l6",
+            "id": "153",
+            "name": "Filmes | Lancamentos 2025",
+            "originalName": "Filmes | Lancamentos 2025",
+            "displayName": "Filmes | Lancamentos 2025",
+            "hidden": true
+          },
+          {
+            "order": 54,
+            "key": "f_1obyzhimbb",
+            "name": "Filmes de 2021",
+            "originalName": "Filmes de 2021",
+            "displayName": "Filmes de 2021",
+            "hidden": true
+          },
+          {
+            "order": 55,
+            "key": "f_7fkbmtim6v",
+            "name": "Filmes de 2022",
+            "originalName": "Filmes de 2022",
+            "displayName": "Filmes de 2022",
+            "hidden": true
+          },
+          {
+            "order": 56,
+            "key": "f_35uufqim1m",
+            "name": "Filmes de 2023",
+            "originalName": "Filmes de 2023",
+            "displayName": "Filmes de 2023",
+            "hidden": true
+          },
+          {
+            "order": 57,
+            "key": "f_l6q8quilx7",
+            "name": "Filmes de 2024",
+            "originalName": "Filmes de 2024",
+            "displayName": "Filmes de 2024",
+            "hidden": true
+          },
+          {
+            "order": 58,
+            "key": "f_jfo45hilsv",
+            "name": "Filmes de 2025",
+            "originalName": "Filmes de 2025",
+            "displayName": "Filmes de 2025",
+            "hidden": true
+          },
+          {
+            "order": 59,
             "key": "f_yh18f314l6",
             "id": "117",
             "name": "Filmes | Guerra",
@@ -10565,7 +10712,7 @@
             "mergedGroupId": "grp_5575kkt1ik"
           },
           {
-            "order": 44,
+            "order": 60,
             "key": "f_kvyc9uisvb",
             "name": "Nacional | Guerra",
             "originalName": "Nacional | Guerra",
@@ -10575,17 +10722,47 @@
             "mergedGroupId": "grp_5575kkt1ik"
           },
           {
-            "order": 45,
+            "order": 61,
             "key": "f_u39deo14l6",
             "id": "134",
             "name": "Filmes | Historia",
             "originalName": "Filmes | Historia",
             "alias": "História",
             "displayName": "História",
+            "hidden": false,
+            "mergedGroupId": "grp_e9tmsh1prq"
+          },
+          {
+            "order": 62,
+            "key": "f_ptk7hmimzk",
+            "name": "Histórico",
+            "originalName": "Histórico",
+            "alias": "História",
+            "displayName": "História",
+            "hidden": false,
+            "mergedGroupId": "grp_e9tmsh1prq"
+          },
+          {
+            "order": 63,
+            "key": "f_qpoun9it0g",
+            "name": "Nacional | Histórico",
+            "originalName": "Nacional | Histórico",
+            "alias": "História",
+            "displayName": "História",
+            "hidden": false,
+            "mergedGroupId": "grp_e9tmsh1prq"
+          },
+          {
+            "order": 64,
+            "key": "f_0lwhxail47",
+            "name": "〽️Infantis",
+            "originalName": "〽️Infantis",
+            "alias": "Infantil",
+            "displayName": "Infantil",
             "hidden": false
           },
           {
-            "order": 46,
+            "order": 65,
             "key": "f_ypna0q14l6",
             "id": "132",
             "name": "Filmes | Misterio",
@@ -10595,28 +10772,47 @@
             "hidden": false
           },
           {
-            "order": 47,
+            "order": 66,
             "key": "f_9tqlfi14l6",
             "id": "119",
             "name": "Filmes | Musica",
             "originalName": "Filmes | Musica",
-            "alias": "Música",
-            "displayName": "Música",
+            "alias": "Musical",
+            "displayName": "Musical",
             "hidden": false,
-            "mergedGroupId": "grp_n8kvzvsa9z"
+            "mergedGroupId": "grp_bq7ifrznim"
           },
           {
-            "order": 48,
+            "order": 67,
             "key": "f_sry39vit6s",
             "name": "Nacional | Musical",
             "originalName": "Nacional | Musical",
-            "alias": "Música",
-            "displayName": "Música",
+            "alias": "Musical",
+            "displayName": "Musical",
             "hidden": false,
-            "mergedGroupId": "grp_n8kvzvsa9z"
+            "mergedGroupId": "grp_bq7ifrznim"
           },
           {
-            "order": 49,
+            "order": 68,
+            "key": "f_ldw7moin58",
+            "name": "Musical",
+            "originalName": "Musical",
+            "alias": "Musical",
+            "displayName": "Musical",
+            "hidden": false,
+            "mergedGroupId": "grp_bq7ifrznim"
+          },
+          {
+            "order": 69,
+            "key": "f_cssrf2il9i",
+            "name": "〽️Nacionais",
+            "originalName": "〽️Nacionais",
+            "alias": "Nacional",
+            "displayName": "Nacional",
+            "hidden": false
+          },
+          {
+            "order": 70,
             "key": "f_7dwlxl14l6",
             "id": "192",
             "name": "Filmes | Pedidos",
@@ -10626,17 +10822,58 @@
             "hidden": true
           },
           {
-            "order": 50,
+            "order": 71,
+            "key": "f_hsf8odinax",
+            "name": "Policial",
+            "originalName": "Policial",
+            "alias": "Policial",
+            "displayName": "Policial",
+            "hidden": false,
+            "mergedGroupId": "grp_q8iglcs09y"
+          },
+          {
+            "order": 72,
+            "key": "f_hjs19sitbc",
+            "name": "Nacional | Policial",
+            "originalName": "Nacional | Policial",
+            "alias": "Policial",
+            "displayName": "Policial",
+            "hidden": false,
+            "mergedGroupId": "grp_q8iglcs09y"
+          },
+          {
+            "order": 73,
+            "key": "f_hveqj2infd",
+            "name": "Religioso",
+            "originalName": "Religioso",
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false,
+            "mergedGroupId": "grp_zft02qyxg7"
+          },
+          {
+            "order": 74,
+            "key": "f_ekh0kiithe",
+            "name": "Nacional | Religioso",
+            "originalName": "Nacional | Religioso",
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false,
+            "mergedGroupId": "grp_zft02qyxg7"
+          },
+          {
+            "order": 75,
             "key": "f_8485l714l6",
             "id": "146",
             "name": "Filmes | Religiosos",
             "originalName": "Filmes | Religiosos",
-            "alias": "Religiosos",
-            "displayName": "Religiosos",
-            "hidden": false
+            "alias": "Religioso",
+            "displayName": "Religioso",
+            "hidden": false,
+            "mergedGroupId": "grp_zft02qyxg7"
           },
           {
-            "order": 51,
+            "order": 76,
             "key": "f_0qc82014l6",
             "id": "144",
             "name": "Filmes | Romance",
@@ -10647,7 +10884,7 @@
             "mergedGroupId": "grp_vn5lyjrgbl"
           },
           {
-            "order": 52,
+            "order": 77,
             "key": "f_iqaej1itn9",
             "name": "Nacional | Romance",
             "originalName": "Nacional | Romance",
@@ -10657,17 +10894,28 @@
             "mergedGroupId": "grp_vn5lyjrgbl"
           },
           {
-            "order": 53,
+            "order": 78,
+            "key": "f_u97d4zinjj",
+            "name": "Show",
+            "originalName": "Show",
+            "alias": "Show",
+            "displayName": "Show",
+            "hidden": false,
+            "mergedGroupId": "grp_wfdx3lyldx"
+          },
+          {
+            "order": 79,
             "key": "f_99lkq814l6",
             "id": "148",
             "name": "Filmes | Shows",
             "originalName": "Filmes | Shows",
-            "alias": "Shows",
-            "displayName": "Shows",
-            "hidden": false
+            "alias": "Show",
+            "displayName": "Show",
+            "hidden": false,
+            "mergedGroupId": "grp_wfdx3lyldx"
           },
           {
-            "order": 54,
+            "order": 80,
             "key": "f_upqtzj14l6",
             "id": "147",
             "name": "Filmes | Suspense",
@@ -10678,7 +10926,7 @@
             "mergedGroupId": "grp_iwsyz8qv44"
           },
           {
-            "order": 55,
+            "order": 81,
             "key": "f_a645mbits1",
             "name": "Nacional | Suspense",
             "originalName": "Nacional | Suspense",
@@ -10688,7 +10936,7 @@
             "mergedGroupId": "grp_iwsyz8qv44"
           },
           {
-            "order": 56,
+            "order": 82,
             "key": "f_642k3x14l6",
             "id": "131",
             "name": "Filmes | Terror",
@@ -10699,7 +10947,7 @@
             "mergedGroupId": "grp_wmkrlpqhig"
           },
           {
-            "order": 57,
+            "order": 83,
             "key": "f_n0qfg7itxz",
             "name": "Nacional | Terror",
             "originalName": "Nacional | Terror",
@@ -10709,7 +10957,7 @@
             "mergedGroupId": "grp_wmkrlpqhig"
           },
           {
-            "order": 58,
+            "order": 84,
             "key": "f_yr65c314l6",
             "id": "126",
             "name": "Filmes | Thriller",
@@ -10719,7 +10967,207 @@
             "hidden": false
           },
           {
-            "order": 59,
+            "order": 85,
+            "key": "f_d0k1giinxg",
+            "name": "Legendado | Animação",
+            "originalName": "Legendado | Animação",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 86,
+            "key": "f_x21i9rio39",
+            "name": "Legendado | Anime",
+            "originalName": "Legendado | Anime",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 87,
+            "key": "f_81putsio8m",
+            "name": "Legendado | Aventura",
+            "originalName": "Legendado | Aventura",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 88,
+            "key": "f_cuxfppiodr",
+            "name": "Legendado | Ação",
+            "originalName": "Legendado | Ação",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 89,
+            "key": "f_0kl44iioin",
+            "name": "Legendado | Biografia",
+            "originalName": "Legendado | Biografia",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 90,
+            "key": "f_fy7euyionu",
+            "name": "Legendado | Comédia",
+            "originalName": "Legendado | Comédia",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 91,
+            "key": "f_2bptqmiotq",
+            "name": "Legendado | Comédia Romântica",
+            "originalName": "Legendado | Comédia Romântica",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 92,
+            "key": "f_zbix8sioyk",
+            "name": "Legendado | Documentário",
+            "originalName": "Legendado | Documentário",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 93,
+            "key": "f_e4hq5oip2w",
+            "name": "Legendado | Drama",
+            "originalName": "Legendado | Drama",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 94,
+            "key": "f_stzl9tip7s",
+            "name": "Legendado | Erótico",
+            "originalName": "Legendado | Erótico",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 95,
+            "key": "f_tcup3bipdu",
+            "name": "Legendado | Fantasia",
+            "originalName": "Legendado | Fantasia",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 96,
+            "key": "f_7h6qs0ipj8",
+            "name": "Legendado | Faroeste",
+            "originalName": "Legendado | Faroeste",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 97,
+            "key": "f_wwd0pgipsy",
+            "name": "Legendado | Ficção Científica",
+            "originalName": "Legendado | Ficção Científica",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 98,
+            "key": "f_eaa213ipy7",
+            "name": "Legendado | Guerra",
+            "originalName": "Legendado | Guerra",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 99,
+            "key": "f_1rjhb6iq3n",
+            "name": "Legendado | Histórico",
+            "originalName": "Legendado | Histórico",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 100,
+            "key": "f_m22ry3iq8k",
+            "name": "Legendado | Musical",
+            "originalName": "Legendado | Musical",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 101,
+            "key": "f_3y5hcyiqem",
+            "name": "Legendado | Romance",
+            "originalName": "Legendado | Romance",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 102,
+            "key": "f_uelt6oiqjm",
+            "name": "Legendado | Show",
+            "originalName": "Legendado | Show",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 103,
+            "key": "f_zpmhw9iqo1",
+            "name": "Legendado | Suspense",
+            "originalName": "Legendado | Suspense",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 104,
+            "key": "f_xcaumpiqse",
+            "name": "Legendado | Terror",
+            "originalName": "Legendado | Terror",
+            "alias": "Legendado",
+            "displayName": "Legendado",
+            "hidden": false,
+            "mergedGroupId": "grp_zml8oz18fn"
+          },
+          {
+            "order": 105,
             "key": "f_irhn0s14l6",
             "id": "121",
             "name": "Filmes | Legendado",
@@ -10727,451 +11175,17 @@
             "alias": "Legendado",
             "displayName": "Legendado",
             "hidden": false,
-            "mergedGroupId": "grp_98ufa5p3hq"
+            "mergedGroupId": "grp_zml8oz18fn"
           },
           {
-            "order": 60,
+            "order": 106,
             "key": "f_cq3ryiilnz",
             "name": "〽️Legendados",
             "originalName": "〽️Legendados",
             "alias": "Legendado",
             "displayName": "Legendado",
             "hidden": false,
-            "mergedGroupId": "grp_98ufa5p3hq"
-          },
-          {
-            "order": 61,
-            "key": "f_i53n5uijgl",
-            "name": "〽️ Reels Shorts",
-            "originalName": "〽️ Reels Shorts",
-            "displayName": "〽️ Reels Shorts",
-            "hidden": true
-          },
-          {
-            "order": 62,
-            "key": "f_e020m1iky3",
-            "name": "〽️ Dramas Curtos",
-            "originalName": "〽️ Dramas Curtos",
-            "displayName": "〽️ Dramas Curtos",
-            "hidden": true
-          },
-          {
-            "order": 63,
-            "key": "f_0lwhxail47",
-            "name": "〽️Infantis",
-            "originalName": "〽️Infantis",
-            "alias": "Infantil",
-            "displayName": "Infantil",
-            "hidden": false
-          },
-          {
-            "order": 64,
-            "key": "f_cssrf2il9i",
-            "name": "〽️Nacionais",
-            "originalName": "〽️Nacionais",
-            "alias": "Nacional",
-            "displayName": "Nacional",
-            "hidden": false
-          },
-          {
-            "order": 65,
-            "key": "f_8z4fzxilef",
-            "name": "〽️Natalino",
-            "originalName": "〽️Natalino",
-            "displayName": "〽️Natalino",
-            "hidden": true
-          },
-          {
-            "order": 66,
-            "key": "f_jfo45hilsv",
-            "name": "Filmes de 2025",
-            "originalName": "Filmes de 2025",
-            "displayName": "Filmes de 2025",
-            "hidden": true
-          },
-          {
-            "order": 67,
-            "key": "f_l6q8quilx7",
-            "name": "Filmes de 2024",
-            "originalName": "Filmes de 2024",
-            "displayName": "Filmes de 2024",
-            "hidden": true
-          },
-          {
-            "order": 68,
-            "key": "f_35uufqim1m",
-            "name": "Filmes de 2023",
-            "originalName": "Filmes de 2023",
-            "displayName": "Filmes de 2023",
-            "hidden": true
-          },
-          {
-            "order": 69,
-            "key": "f_7fkbmtim6v",
-            "name": "Filmes de 2022",
-            "originalName": "Filmes de 2022",
-            "displayName": "Filmes de 2022",
-            "hidden": true
-          },
-          {
-            "order": 70,
-            "key": "f_1obyzhimbb",
-            "name": "Filmes de 2021",
-            "originalName": "Filmes de 2021",
-            "displayName": "Filmes de 2021",
-            "hidden": true
-          },
-          {
-            "order": 71,
-            "key": "f_696vm1imh0",
-            "name": "Biografia",
-            "originalName": "Biografia",
-            "alias": "Biografia",
-            "displayName": "Biografia",
-            "hidden": false,
-            "mergedGroupId": "grp_myc9avtyoe"
-          },
-          {
-            "order": 72,
-            "key": "f_yvlc0tirhj",
-            "name": "Nacional | Biografia",
-            "originalName": "Nacional | Biografia",
-            "alias": "Biografia",
-            "displayName": "Biografia",
-            "hidden": false,
-            "mergedGroupId": "grp_myc9avtyoe"
-          },
-          {
-            "order": 73,
-            "key": "f_0y19voimll",
-            "name": "Comédia Romântica",
-            "originalName": "Comédia Romântica",
-            "displayName": "Comédia Romântica",
-            "hidden": false
-          },
-          {
-            "order": 74,
-            "key": "f_nvcfiyimpy",
-            "name": "Erótico",
-            "originalName": "Erótico",
-            "alias": "Erótico",
-            "displayName": "Erótico",
-            "hidden": false,
-            "mergedGroupId": "grp_4xnc6hvbdt"
-          },
-          {
-            "order": 75,
-            "key": "f_wafrhwis3z",
-            "name": "Nacional | Erótico",
-            "originalName": "Nacional | Erótico",
-            "alias": "Erótico",
-            "displayName": "Erótico",
-            "hidden": false,
-            "mergedGroupId": "grp_4xnc6hvbdt"
-          },
-          {
-            "order": 76,
-            "key": "f_idi6dqimv4",
-            "name": "Extras",
-            "originalName": "Extras",
-            "displayName": "Extras",
-            "hidden": false
-          },
-          {
-            "order": 77,
-            "key": "f_ptk7hmimzk",
-            "name": "Histórico",
-            "originalName": "Histórico",
-            "alias": "Histórico",
-            "displayName": "Histórico",
-            "hidden": false,
-            "mergedGroupId": "grp_h1cnmcslah"
-          },
-          {
-            "order": 78,
-            "key": "f_qpoun9it0g",
-            "name": "Nacional | Histórico",
-            "originalName": "Nacional | Histórico",
-            "alias": "Histórico",
-            "displayName": "Histórico",
-            "hidden": false,
-            "mergedGroupId": "grp_h1cnmcslah"
-          },
-          {
-            "order": 79,
-            "key": "f_ldw7moin58",
-            "name": "Musical",
-            "originalName": "Musical",
-            "displayName": "Musical",
-            "hidden": false
-          },
-          {
-            "order": 80,
-            "key": "f_hsf8odinax",
-            "name": "Policial",
-            "originalName": "Policial",
-            "alias": "Policial",
-            "displayName": "Policial",
-            "hidden": false,
-            "mergedGroupId": "grp_q8iglcs09y"
-          },
-          {
-            "order": 81,
-            "key": "f_hjs19sitbc",
-            "name": "Nacional | Policial",
-            "originalName": "Nacional | Policial",
-            "alias": "Policial",
-            "displayName": "Policial",
-            "hidden": false,
-            "mergedGroupId": "grp_q8iglcs09y"
-          },
-          {
-            "order": 82,
-            "key": "f_hveqj2infd",
-            "name": "Religioso",
-            "originalName": "Religioso",
-            "alias": "Religioso",
-            "displayName": "Religioso",
-            "hidden": false,
-            "mergedGroupId": "grp_yie6bkrrei"
-          },
-          {
-            "order": 83,
-            "key": "f_ekh0kiithe",
-            "name": "Nacional | Religioso",
-            "originalName": "Nacional | Religioso",
-            "alias": "Religioso",
-            "displayName": "Religioso",
-            "hidden": false,
-            "mergedGroupId": "grp_yie6bkrrei"
-          },
-          {
-            "order": 84,
-            "key": "f_u97d4zinjj",
-            "name": "Show",
-            "originalName": "Show",
-            "displayName": "Show",
-            "hidden": false
-          },
-          {
-            "order": 85,
-            "key": "f_o19r5tinop",
-            "name": "Épico",
-            "originalName": "Épico",
-            "alias": "Épico",
-            "displayName": "Épico",
-            "hidden": false,
-            "mergedGroupId": "grp_nxk49swk2l"
-          },
-          {
-            "order": 86,
-            "key": "f_xofxjhiu2s",
-            "name": "Nacional | Épico",
-            "originalName": "Nacional | Épico",
-            "alias": "Épico",
-            "displayName": "Épico",
-            "hidden": false,
-            "mergedGroupId": "grp_nxk49swk2l"
-          },
-          {
-            "order": 87,
-            "key": "f_d0k1giinxg",
-            "name": "Legendado | Animação",
-            "originalName": "Legendado | Animação",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 88,
-            "key": "f_x21i9rio39",
-            "name": "Legendado | Anime",
-            "originalName": "Legendado | Anime",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 89,
-            "key": "f_81putsio8m",
-            "name": "Legendado | Aventura",
-            "originalName": "Legendado | Aventura",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 90,
-            "key": "f_cuxfppiodr",
-            "name": "Legendado | Ação",
-            "originalName": "Legendado | Ação",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 91,
-            "key": "f_0kl44iioin",
-            "name": "Legendado | Biografia",
-            "originalName": "Legendado | Biografia",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 92,
-            "key": "f_fy7euyionu",
-            "name": "Legendado | Comédia",
-            "originalName": "Legendado | Comédia",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 93,
-            "key": "f_2bptqmiotq",
-            "name": "Legendado | Comédia Romântica",
-            "originalName": "Legendado | Comédia Romântica",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 94,
-            "key": "f_zbix8sioyk",
-            "name": "Legendado | Documentário",
-            "originalName": "Legendado | Documentário",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 95,
-            "key": "f_e4hq5oip2w",
-            "name": "Legendado | Drama",
-            "originalName": "Legendado | Drama",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 96,
-            "key": "f_stzl9tip7s",
-            "name": "Legendado | Erótico",
-            "originalName": "Legendado | Erótico",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 97,
-            "key": "f_tcup3bipdu",
-            "name": "Legendado | Fantasia",
-            "originalName": "Legendado | Fantasia",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 98,
-            "key": "f_7h6qs0ipj8",
-            "name": "Legendado | Faroeste",
-            "originalName": "Legendado | Faroeste",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 99,
-            "key": "f_wwd0pgipsy",
-            "name": "Legendado | Ficção Científica",
-            "originalName": "Legendado | Ficção Científica",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 100,
-            "key": "f_eaa213ipy7",
-            "name": "Legendado | Guerra",
-            "originalName": "Legendado | Guerra",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 101,
-            "key": "f_1rjhb6iq3n",
-            "name": "Legendado | Histórico",
-            "originalName": "Legendado | Histórico",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 102,
-            "key": "f_m22ry3iq8k",
-            "name": "Legendado | Musical",
-            "originalName": "Legendado | Musical",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 103,
-            "key": "f_3y5hcyiqem",
-            "name": "Legendado | Romance",
-            "originalName": "Legendado | Romance",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 104,
-            "key": "f_uelt6oiqjm",
-            "name": "Legendado | Show",
-            "originalName": "Legendado | Show",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 105,
-            "key": "f_zpmhw9iqo1",
-            "name": "Legendado | Suspense",
-            "originalName": "Legendado | Suspense",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
-          },
-          {
-            "order": 106,
-            "key": "f_xcaumpiqse",
-            "name": "Legendado | Terror",
-            "originalName": "Legendado | Terror",
-            "alias": "Legendado",
-            "displayName": "Legendado",
-            "hidden": false,
-            "mergedGroupId": "grp_9sb88ymf3z"
+            "mergedGroupId": "grp_zml8oz18fn"
           }
         ],
         "series": [
@@ -13220,7 +13234,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392224317,
+      "updatedAt": 1797392549174,
       "folders": {
         "movies": [
           {
