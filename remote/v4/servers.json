@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797392611567,
+  "updatedAt": 1797393255965,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -7483,7 +7483,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392611567,
+      "updatedAt": 1797393255965,
       "folders": {
         "movies": [
           {
@@ -9755,7 +9755,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797392611567,
+      "updatedAt": 1797393255965,
       "folders": {
         "movies": [
           {
@@ -10091,7 +10091,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797392611567,
+      "updatedAt": 1797393255965,
       "folders": {
         "movies": [
           {
@@ -13208,7 +13208,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392611567,
+      "updatedAt": 1797393255965,
       "folders": {
         "movies": [
           {
