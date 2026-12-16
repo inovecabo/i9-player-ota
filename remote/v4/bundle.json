@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1797355958619,
+  "updatedAt": 1797391422295,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -7351,7 +7351,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1797355958619,
+    "updatedAt": 1797391422295,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -7386,7 +7386,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797355958619,
+      "updatedAt": 1797391422295,
       "folders": {
         "movies": [
           {
@@ -9658,7 +9658,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797355958619,
+      "updatedAt": 1797391422295,
       "folders": {
         "movies": [
           {
@@ -9994,7 +9994,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797355958619,
+      "updatedAt": 1797391422295,
       "folders": {
         "movies": [
           {
@@ -12994,7 +12994,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797355958619,
+      "updatedAt": 1797391422295,
       "folders": {
         "movies": [
           {
@@ -13966,16 +13966,16 @@
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1797131126650
+      "updatedAt": 1797391003995
     },
     {
       "mac": "E8:35:59:A9:59:3E",
       "status": "allowed",
-      "username": "Tela de Login",
+      "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1797134079658
+      "updatedAt": 1797391284033
     },
     {
       "mac": "AC:43:50:27:9A:52",
@@ -13991,9 +13991,9 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "i9play",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "updatedAt": 1797355856117
+      "serverUrl": "http://ooo.fo",
+      "serverHost": "ooo.fo",
+      "updatedAt": 1797389709871
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
