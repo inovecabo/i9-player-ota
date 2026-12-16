@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797392549174,
+  "updatedAt": 1797392611567,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -2915,8 +2915,8 @@
             "id": "145",
             "name": "Filmes | Apple Tv+",
             "originalName": "Filmes | Apple Tv+",
-            "alias": "Apple Tv+",
-            "displayName": "Apple Tv+",
+            "alias": "Apple TV+",
+            "displayName": "Apple TV+",
             "hidden": false
           },
           {
@@ -6018,7 +6018,7 @@
         "Lançamentos",
         "Amazon Prime",
         "Amazon Prime",
-        "Apple Tv+",
+        "Apple TV+",
         "Discovery+",
         "Doramas",
         "Disney",
@@ -7483,7 +7483,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -9755,7 +9755,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -10091,7 +10091,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -10131,8 +10131,8 @@
             "id": "145",
             "name": "Filmes | Apple Tv+",
             "originalName": "Filmes | Apple Tv+",
-            "alias": "Apple Tv+",
-            "displayName": "Apple Tv+",
+            "alias": "Apple TV+",
+            "displayName": "Apple TV+",
             "hidden": false
           },
           {
@@ -13208,7 +13208,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
