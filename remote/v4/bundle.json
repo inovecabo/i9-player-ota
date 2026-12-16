@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1797392549174,
+  "updatedAt": 1797392611567,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -2915,8 +2915,8 @@
             "id": "145",
             "name": "Filmes | Apple Tv+",
             "originalName": "Filmes | Apple Tv+",
-            "alias": "Apple Tv+",
-            "displayName": "Apple Tv+",
+            "alias": "Apple TV+",
+            "displayName": "Apple TV+",
             "hidden": false
           },
           {
@@ -6018,7 +6018,7 @@
         "Lançamentos",
         "Amazon Prime",
         "Amazon Prime",
-        "Apple Tv+",
+        "Apple TV+",
         "Discovery+",
         "Doramas",
         "Disney",
@@ -7474,7 +7474,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1797392549174,
+    "updatedAt": 1797392611567,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -7509,7 +7509,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -9781,7 +9781,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -10117,7 +10117,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -10157,8 +10157,8 @@
             "id": "145",
             "name": "Filmes | Apple Tv+",
             "originalName": "Filmes | Apple Tv+",
-            "alias": "Apple Tv+",
-            "displayName": "Apple Tv+",
+            "alias": "Apple TV+",
+            "displayName": "Apple TV+",
             "hidden": false
           },
           {
@@ -13234,7 +13234,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797392549174,
+      "updatedAt": 1797392611567,
       "folders": {
         "movies": [
           {
@@ -14231,9 +14231,9 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "i9play",
-      "serverUrl": "http://ooo.fo",
-      "serverHost": "ooo.fo",
-      "updatedAt": 1797389709871
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1797392598052
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
