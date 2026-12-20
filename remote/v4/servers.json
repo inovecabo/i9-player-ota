@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797395858460,
+  "updatedAt": 1797807179348,
   "filterOwnerHost": "gboom.sbs",
   "filtersByServer": {
     "ooo.fo": {
@@ -7757,6 +7757,23 @@
         "〽️ 24H SÉRIES",
         "〽️  24H ANIMES"
       ]
+    },
+    "demo.i9player.app": {
+      "serverId": "srv_9n6zd6g705",
+      "host": "demo.i9player.app",
+      "name": "demo.i9player.app",
+      "enabled": true,
+      "folders": {
+        "movies": [],
+        "series": [],
+        "live": []
+      },
+      "hiddenMovieCategories": [],
+      "hiddenSeriesCategories": [],
+      "hiddenLiveCategories": [],
+      "orderedMovieCategories": [],
+      "orderedSeriesCategories": [],
+      "orderedLiveCategories": []
     }
   },
   "servers": [
@@ -7770,7 +7787,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797395858460,
+      "updatedAt": 1797807179348,
       "folders": {
         "movies": [
           {
@@ -10042,7 +10059,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1797395858460,
+      "updatedAt": 1797807179348,
       "folders": {
         "movies": [
           {
@@ -10378,7 +10395,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1797395858460,
+      "updatedAt": 1797807179348,
       "folders": {
         "movies": [
           {
@@ -13752,7 +13769,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1797395858460,
+      "updatedAt": 1797807179348,
       "folders": {
         "movies": [
           {
@@ -14713,6 +14730,23 @@
             "hidden": true
           }
         ]
+      }
+    },
+    {
+      "id": "srv_9n6zd6g705",
+      "name": "demo.i9player.app",
+      "url": "https://demo.i9player.app",
+      "hostKey": "demo.i9player.app",
+      "host": "demo.i9player.app",
+      "active": true,
+      "enabled": true,
+      "isOpenServer": false,
+      "lockFolders": true,
+      "updatedAt": 1797807179348,
+      "folders": {
+        "movies": [],
+        "series": [],
+        "live": []
       }
     }
   ]
