@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797395858460,
+  "updatedAt": 1797807179348,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -95,6 +95,16 @@
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "updatedAt": 1797394365158
+    },
+    {
+      "mac": "C2:61:2B:4B:C8:93",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "review@i9player.com",
+      "serverUrl": "https://demo.i9player.app",
+      "serverHost": "demo.i9player.app",
+      "updatedAt": 1797603590144
     }
   ]
 }
