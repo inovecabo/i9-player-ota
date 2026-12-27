@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1798334096236,
+  "updatedAt": 1798334211757,
   "filterOwnerHost": "metap1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -8698,6 +8698,23 @@
         "〽️ 24H SÉRIES",
         "〽️  24H ANIMES"
       ]
+    },
+    "metapro.site": {
+      "serverId": "srv_rdelz9r83t",
+      "host": "metapro.site",
+      "name": "metapro.site",
+      "enabled": true,
+      "folders": {
+        "movies": [],
+        "series": [],
+        "live": []
+      },
+      "hiddenMovieCategories": [],
+      "hiddenSeriesCategories": [],
+      "hiddenLiveCategories": [],
+      "orderedMovieCategories": [],
+      "orderedSeriesCategories": [],
+      "orderedLiveCategories": []
     }
   },
   "servers": [
@@ -8711,7 +8728,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -10983,7 +11000,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -11319,7 +11336,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -14702,7 +14719,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -15675,7 +15692,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [],
         "series": [],
@@ -15692,7 +15709,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -16492,6 +16509,23 @@
             "hidden": false
           }
         ]
+      }
+    },
+    {
+      "id": "srv_rdelz9r83t",
+      "name": "metapro.site",
+      "url": "http://metapro.site",
+      "hostKey": "metapro.site",
+      "host": "metapro.site",
+      "active": true,
+      "enabled": true,
+      "isOpenServer": false,
+      "lockFolders": true,
+      "updatedAt": 1798334211757,
+      "folders": {
+        "movies": [],
+        "series": [],
+        "live": []
       }
     }
   ]
