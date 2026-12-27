@@ -1,32 +1,35 @@
 {
   "schema": 4,
-  "updatedAt": 1798333677652,
+  "updatedAt": 1798333698147,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
       "status": "allowed",
+      "adminOverrideAt": 1798333695473,
       "username": "i9play",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797392867748
     },
     {
       "mac": "E8:35:59:A9:59:3E",
       "status": "allowed",
+      "adminOverrideAt": 1798333695473,
       "username": "i9play",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1798240419994
     },
     {
       "mac": "AC:43:50:27:9A:52",
       "status": "allowed",
+      "adminOverrideAt": 1798333695473,
       "username": "i9play",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1796727380849
     },
     {
@@ -34,10 +37,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "i9play",
       "serverUrl": "http://metap1.site",
       "serverHost": "metap1.site",
-      "remoteCacheClearAt": 1798333674133,
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1798333605375
     },
     {
@@ -45,19 +49,21 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "teste@i9.com",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797395695996
     },
     {
       "mac": "B0:B7:4C:43:2C:57",
       "status": "allowed",
+      "adminOverrideAt": 1798333695473,
       "username": "djol@i9.com",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1796952806735
     },
     {
@@ -65,10 +71,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "lucas802@i9.com",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797297310951
     },
     {
@@ -76,10 +83,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797298636781
     },
     {
@@ -87,10 +95,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797300306799
     },
     {
@@ -98,10 +107,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797394365158
     },
     {
@@ -109,10 +119,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "review@i9player.com",
-      "serverUrl": "https://demo.i9player.app",
-      "serverHost": "demo.i9player.app",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797603590144
     },
     {
@@ -120,10 +131,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797818982458
     },
     {
@@ -131,10 +143,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1797820533080
     },
     {
@@ -142,10 +155,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1798113289200
     },
     {
@@ -153,10 +167,11 @@
       "status": "allowed",
       "connectionMode": "credentials",
       "mode": "credentials",
+      "adminOverrideAt": 1798333695473,
       "username": "Tela de Login",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1798333674133,
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1798185269340
     }
   ]
