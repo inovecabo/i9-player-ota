@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1798333624370,
+  "updatedAt": 1798333677652,
   "filterOwnerHost": "metap1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -8702,7 +8702,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1798333624370,
+    "updatedAt": 1798333677652,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -8737,7 +8737,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333624370,
+      "updatedAt": 1798333677652,
       "folders": {
         "movies": [
           {
@@ -11009,7 +11009,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1798333624370,
+      "updatedAt": 1798333677652,
       "folders": {
         "movies": [
           {
@@ -11345,7 +11345,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1798333624370,
+      "updatedAt": 1798333677652,
       "folders": {
         "movies": [
           {
@@ -14728,7 +14728,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333624370,
+      "updatedAt": 1798333677652,
       "folders": {
         "movies": [
           {
@@ -15701,7 +15701,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333624370,
+      "updatedAt": 1798333677652,
       "folders": {
         "movies": [],
         "series": [],
@@ -15718,7 +15718,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333624370,
+      "updatedAt": 1798333677652,
       "folders": {
         "movies": [
           {
@@ -16528,7 +16528,7 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1796144469032,
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797392867748
     },
     {
@@ -16537,7 +16537,7 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
-      "remoteCacheClearAt": 1796144469032,
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1798240419994
     },
     {
@@ -16546,6 +16546,7 @@
       "username": "i9play",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1796727380849
     },
     {
@@ -16556,6 +16557,7 @@
       "username": "i9play",
       "serverUrl": "http://metap1.site",
       "serverHost": "metap1.site",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1798333605375
     },
     {
@@ -16566,6 +16568,7 @@
       "username": "teste@i9.com",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797395695996
     },
     {
@@ -16574,6 +16577,7 @@
       "username": "djol@i9.com",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1796952806735
     },
     {
@@ -16584,6 +16588,7 @@
       "username": "lucas802@i9.com",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797297310951
     },
     {
@@ -16594,6 +16599,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797298636781
     },
     {
@@ -16604,6 +16610,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797300306799
     },
     {
@@ -16614,6 +16621,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797394365158
     },
     {
@@ -16624,6 +16632,7 @@
       "username": "review@i9player.com",
       "serverUrl": "https://demo.i9player.app",
       "serverHost": "demo.i9player.app",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797603590144
     },
     {
@@ -16634,6 +16643,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797818982458
     },
     {
@@ -16644,6 +16654,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1797820533080
     },
     {
@@ -16654,6 +16665,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1798113289200
     },
     {
@@ -16664,6 +16676,7 @@
       "username": "Tela de Login",
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
+      "remoteCacheClearAt": 1798333674133,
       "updatedAt": 1798185269340
     }
   ],
