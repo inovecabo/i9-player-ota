@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1798333698147,
+  "updatedAt": 1798334059033,
   "filterOwnerHost": "metap1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -2873,7 +2873,7 @@
     "metap1.site": {
       "serverId": "srv_3isor413xm",
       "host": "metap1.site",
-      "name": "gboom.sbs",
+      "name": "metap1.site",
       "enabled": true,
       "isDefault": true,
       "folders": {
@@ -8702,7 +8702,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1798333698147,
+    "updatedAt": 1798334059033,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -8737,7 +8737,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333698147,
+      "updatedAt": 1798334059033,
       "folders": {
         "movies": [
           {
@@ -11009,7 +11009,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1798333698147,
+      "updatedAt": 1798334059033,
       "folders": {
         "movies": [
           {
@@ -11336,7 +11336,7 @@
     },
     {
       "id": "srv_3isor413xm",
-      "name": "gboom.sbs",
+      "name": "metap1.site",
       "url": "http://metap1.site",
       "hostKey": "metap1.site",
       "host": "metap1.site",
@@ -11345,7 +11345,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1798333698147,
+      "updatedAt": 1798334059033,
       "folders": {
         "movies": [
           {
@@ -14728,7 +14728,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333698147,
+      "updatedAt": 1798334059033,
       "folders": {
         "movies": [
           {
@@ -15701,7 +15701,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333698147,
+      "updatedAt": 1798334059033,
       "folders": {
         "movies": [],
         "series": [],
@@ -15718,7 +15718,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798333698147,
+      "updatedAt": 1798334059033,
       "folders": {
         "movies": [
           {
@@ -16562,7 +16562,7 @@
       "serverUrl": "http://metap1.site",
       "serverHost": "metap1.site",
       "remoteCacheClearAt": 1798333679972,
-      "updatedAt": 1798333605375
+      "updatedAt": 1798333906389
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
