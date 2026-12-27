@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1798333677652,
+  "updatedAt": 1798333698147,
   "appName": "i9 Player",
   "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
   "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -22,5 +22,5 @@
   "otaPublicRepo": "inovecabo/i9-player-ota",
   "otaPublicBaseUrl": "https://raw.githubusercontent.com/inovecabo/i9-player-ota/main/remote/v4",
   "defaultServerUrl": "http://metap1.site",
-  "remoteCacheClearAt": 1796144469032
+  "remoteCacheClearAt": 1798333679972
 }
