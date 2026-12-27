@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1798334096236,
+  "updatedAt": 1798334211757,
   "filterOwnerHost": "metap1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -8698,11 +8698,28 @@
         "〽️ 24H SÉRIES",
         "〽️  24H ANIMES"
       ]
+    },
+    "metapro.site": {
+      "serverId": "srv_rdelz9r83t",
+      "host": "metapro.site",
+      "name": "metapro.site",
+      "enabled": true,
+      "folders": {
+        "movies": [],
+        "series": [],
+        "live": []
+      },
+      "hiddenMovieCategories": [],
+      "hiddenSeriesCategories": [],
+      "hiddenLiveCategories": [],
+      "orderedMovieCategories": [],
+      "orderedSeriesCategories": [],
+      "orderedLiveCategories": []
     }
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1798334096236,
+    "updatedAt": 1798334211757,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -8737,7 +8754,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -11009,7 +11026,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -11345,7 +11362,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -14728,7 +14745,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -15701,7 +15718,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [],
         "series": [],
@@ -15718,7 +15735,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334096236,
+      "updatedAt": 1798334211757,
       "folders": {
         "movies": [
           {
@@ -16519,6 +16536,23 @@
           }
         ]
       }
+    },
+    {
+      "id": "srv_rdelz9r83t",
+      "name": "metapro.site",
+      "url": "http://metapro.site",
+      "hostKey": "metapro.site",
+      "host": "metapro.site",
+      "active": true,
+      "enabled": true,
+      "isOpenServer": false,
+      "lockFolders": true,
+      "updatedAt": 1798334211757,
+      "folders": {
+        "movies": [],
+        "series": [],
+        "live": []
+      }
     }
   ],
   "devices": [
@@ -16558,11 +16592,11 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "adminOverrideAt": 1798333695473,
-      "username": "i9play",
-      "serverUrl": "http://metap1.site",
-      "serverHost": "metap1.site",
+      "username": "i9play1",
+      "serverUrl": "http://metapro.site",
+      "serverHost": "metapro.site",
       "remoteCacheClearAt": 1798333679972,
-      "updatedAt": 1798333906389
+      "updatedAt": 1798334198705
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
