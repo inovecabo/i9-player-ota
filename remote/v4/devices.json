@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1797807179348,
+  "updatedAt": 1798333549376,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -18,7 +18,7 @@
       "serverUrl": "http://gboom.sbs",
       "serverHost": "gboom.sbs",
       "remoteCacheClearAt": 1796144469032,
-      "updatedAt": 1797391284033
+      "updatedAt": 1798240419994
     },
     {
       "mac": "AC:43:50:27:9A:52",
@@ -34,9 +34,9 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "username": "i9play",
-      "serverUrl": "http://gboom.sbs",
-      "serverHost": "gboom.sbs",
-      "updatedAt": 1797395194198
+      "serverUrl": "https://demo.i9player.app",
+      "serverHost": "demo.i9player.app",
+      "updatedAt": 1798333390286
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
@@ -105,6 +105,46 @@
       "serverUrl": "https://demo.i9player.app",
       "serverHost": "demo.i9player.app",
       "updatedAt": 1797603590144
+    },
+    {
+      "mac": "40:01:02:03:04:01",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1797818982458
+    },
+    {
+      "mac": "44:FB:D1:FD:80:63",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1797820533080
+    },
+    {
+      "mac": "0C:A3:73:F4:6C:99",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1798113289200
+    },
+    {
+      "mac": "3C:37:1B:D9:3E:17",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://gboom.sbs",
+      "serverHost": "gboom.sbs",
+      "updatedAt": 1798185269340
     }
   ]
 }
