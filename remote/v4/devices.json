@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1798334096236,
+  "updatedAt": 1798334211757,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -38,11 +38,11 @@
       "connectionMode": "credentials",
       "mode": "credentials",
       "adminOverrideAt": 1798333695473,
-      "username": "i9play",
-      "serverUrl": "http://metap1.site",
-      "serverHost": "metap1.site",
+      "username": "i9play1",
+      "serverUrl": "http://metapro.site",
+      "serverHost": "metapro.site",
       "remoteCacheClearAt": 1798333679972,
-      "updatedAt": 1798333906389
+      "updatedAt": 1798334198705
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
