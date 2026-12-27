@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": 1798334059033,
+  "updatedAt": 1798334096236,
   "filterOwnerHost": "metap1.site",
   "filtersByServer": {
     "ooo.fo": {
@@ -8702,7 +8702,7 @@
   },
   "settings": {
     "schema": 4,
-    "updatedAt": 1798334059033,
+    "updatedAt": 1798334096236,
     "appName": "i9 Player",
     "blockedMessage": "Aviso! Por gentileza, contate o administrador.",
     "pendingMessage": "Seu aparelho aguarda liberação do administrador.",
@@ -8737,7 +8737,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334059033,
+      "updatedAt": 1798334096236,
       "folders": {
         "movies": [
           {
@@ -11009,7 +11009,7 @@
       "enabled": true,
       "isOpenServer": true,
       "lockFolders": true,
-      "updatedAt": 1798334059033,
+      "updatedAt": 1798334096236,
       "folders": {
         "movies": [
           {
@@ -11345,7 +11345,7 @@
       "isDefault": true,
       "isOpenServer": false,
       "lockFolders": false,
-      "updatedAt": 1798334059033,
+      "updatedAt": 1798334096236,
       "folders": {
         "movies": [
           {
@@ -14728,7 +14728,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334059033,
+      "updatedAt": 1798334096236,
       "folders": {
         "movies": [
           {
@@ -15701,7 +15701,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334059033,
+      "updatedAt": 1798334096236,
       "folders": {
         "movies": [],
         "series": [],
@@ -15718,7 +15718,7 @@
       "enabled": true,
       "isOpenServer": false,
       "lockFolders": true,
-      "updatedAt": 1798334059033,
+      "updatedAt": 1798334096236,
       "folders": {
         "movies": [
           {
