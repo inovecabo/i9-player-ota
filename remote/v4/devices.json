@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1798334482411,
+  "updatedAt": 1798596363057,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -20,7 +20,7 @@
       "serverUrl": "http://metap1.site",
       "serverHost": "metap1.site",
       "remoteCacheClearAt": 1798333679972,
-      "updatedAt": 1798334425161
+      "updatedAt": 1798595985122
     },
     {
       "mac": "AC:43:50:27:9A:52",
@@ -30,7 +30,7 @@
       "serverUrl": "http://metap1.site",
       "serverHost": "metap1.site",
       "remoteCacheClearAt": 1798333679972,
-      "updatedAt": 1796727380849
+      "updatedAt": 1798595938748
     },
     {
       "mac": "00:E0:B4:9A:CB:8E",
