@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1798648115795,
+  "updatedAt": 1798650922276,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -173,6 +173,16 @@
       "serverHost": "metap1.site",
       "remoteCacheClearAt": 1798333679972,
       "updatedAt": 1798185269340
+    },
+    {
+      "mac": "1C:1C:F6:0C:2B:3F",
+      "status": "allowed",
+      "connectionMode": "credentials",
+      "mode": "credentials",
+      "username": "Tela de Login",
+      "serverUrl": "http://metap1.site",
+      "serverHost": "metap1.site",
+      "updatedAt": 1798650899607
     }
   ]
 }
