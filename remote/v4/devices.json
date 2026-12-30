@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "updatedAt": 1798596363057,
+  "updatedAt": 1798648115795,
   "devices": [
     {
       "mac": "00:DB:DB:FA:E2:FF",
@@ -42,7 +42,7 @@
       "serverUrl": "http://metap1.site",
       "serverHost": "metap1.site",
       "remoteCacheClearAt": 1798333679972,
-      "updatedAt": 1798334445704
+      "updatedAt": 1798648081484
     },
     {
       "mac": "00:E0:B4:3A:6E:2C",
